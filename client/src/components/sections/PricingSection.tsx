@@ -2,24 +2,32 @@
  * Design: Dark section with elegant pricing cards
  * 수정: 모바일에서 홀수(5개) 비어보이지 않게 세로 리스트로 변경
  */
+import { PriceNotice, PriceDelta } from "@/components/brand/PriceUpdate";
+import { CLASSIC_UPDATE, byKey } from "@/data/priceUpdate";
+
+const PU = { accent: "#c9a96e", text: "#f8f4ef", sub: "rgba(248,244,239,0.5)", serif: "'Playfair Display', 'Noto Serif KR', serif" };
+const nextOf = (key: string) => byKey(CLASSIC_UPDATE, key)!;
+
 export default function PricingSection() {
   const mainPrices = [
-    { name: "Piano Solo", desc: "피아노 독주", price: "100,000", popular: false },
-    { name: "Duo", desc: "2중주", price: "180,000", popular: false },
-    { name: "Trio", desc: "3중주", price: "230,000", popular: false },
-    { name: "Quartet", desc: "4중주", price: "300,000", popular: false },
-    { name: "Quintet", desc: "5중주", price: "370,000", popular: false },
+    { key: "solo", name: "Piano Solo", desc: "피아노 독주", price: "100,000", popular: false },
+    { key: "duo", name: "Duo", desc: "2중주", price: "180,000", popular: false },
+    { key: "trio", name: "Trio", desc: "3중주", price: "230,000", popular: false },
+    { key: "quartet", name: "Quartet", desc: "4중주", price: "300,000", popular: false },
+    { key: "quintet", name: "Quintet", desc: "5중주", price: "370,000", popular: false },
   ];
 
   // 프리미엄 풀 편성 라인업 (오케스트라 에디션)
   const orchestraEdition = [
     {
+      key: "sextet",
       sub: "Sextet · 6중주",
       instruments: "피아노 + 바이올린2 + 비올라 + 첼로 + 플룻",
       addedNote: "+ 플룻 추가",
       price: "450,000",
     },
     {
+      key: "septet",
       sub: "Septet · 7중주",
       instruments: "피아노 + 바이올린3 + 비올라 + 첼로 + 플룻",
       addedNote: "+ 플룻, 바이올린 추가",
@@ -52,6 +60,11 @@ export default function PricingSection() {
             Special Price
           </p>
           <div className="gold-divider w-16 mx-auto mt-6" />
+        </div>
+
+        {/* 2027 가격 조정 사전 안내 */}
+        <div className="fade-in-up mb-16 -mt-4">
+          <PriceNotice {...PU} />
         </div>
 
         {/* 기본 구성 안내 - 기존 독립 섹션(483px)에서 흡수 */}
@@ -112,6 +125,7 @@ export default function PricingSection() {
                   {item.price}
                 </p>
                 <p className="text-[#f8f4ef]/40 text-[10px] mt-1">원</p>
+                <PriceDelta {...PU} compact now={nextOf(item.key).now} next={nextOf(item.key).next} />
               </div>
             ))}
           </div>
@@ -144,6 +158,7 @@ export default function PricingSection() {
                     {item.price}
                   </p>
                   <p className="text-[#f8f4ef]/40 text-[10px]">원</p>
+                  <PriceDelta {...PU} variant="right" className="mt-2" now={nextOf(item.key).now} next={nextOf(item.key).next} />
                 </div>
               </div>
             ))}
@@ -206,6 +221,7 @@ export default function PricingSection() {
                     {item.price}
                   </p>
                   <p className="text-[#f8f4ef]/40 text-[10px] mt-1">원</p>
+                  <PriceDelta {...PU} now={nextOf(item.key).now} next={nextOf(item.key).next} className="mx-auto max-w-[220px]" />
                 </div>
               ))}
             </div>
