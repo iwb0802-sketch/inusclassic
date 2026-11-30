@@ -9,7 +9,7 @@ export default function CTASection() {
   const buttons = [
     { icon: Video, label: "실제 영상 확인", href: "https://blog.naver.com/PostThumbnailList.nhn?blogId=inusmusics&from=postList&categoryNo=20", external: true },
     { icon: Star, label: "실제 후기 보기", href: "https://blog.naver.com/inusmusics/223023835728", external: true },
-    { icon: BarChart3, label: "이너스 예약현황", href: "https://www.inusmc.co.kr/weekend-performance", external: true },
+    { icon: BarChart3, label: "이너스 예식 일정", href: "https://www.inusmc.co.kr/weekend-performance", external: true },
     { icon: MessageCircle, label: "카톡 상담하기", href: "https://pf.kakao.com/_wxovaM/chat", external: true },
   ];
 
