@@ -15,7 +15,7 @@ const serviceDropdownItems = [
   { label: "뮤지컬웨딩", href: "https://inusmw.kr/" },
   { label: "모바일청첩장", href: "https://inuscard.com" },
   { label: "음원편집", href: "https://www.inusmusic.com/audio", isNew: true },
-  { label: "식전영상제작", href: "https://prewedding-video-renderer-production.up.railway.app/editor", isNew: true },
+  { label: "식전영상제작", href: "https://www.inusmusic.com/prewedding-video", isNew: true },
   { label: "완성패키지", href: "https://www.inusmusic.com/package" },
 ];
 
