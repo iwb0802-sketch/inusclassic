@@ -104,7 +104,7 @@ export default function FloatingButtons() {
 
         {/* 왼쪽: 실황영상보기 */}
         <a
-          href="https://m.blog.naver.com/PostList.naver?blogId=inusmusics&categoryNo=20&proxyReferer=&noTrackingCode=true"
+          href="https://www.youtube.com/playlist?list=PL1QdKg932DWLZLbvyihvNZFs5WndwKdKz"
           target="_blank"
           rel="noopener noreferrer"
           className={`${visible ? 'pointer-events-auto' : 'pointer-events-none'} flex items-center gap-2 px-4 py-3 bg-[#2c1810]/90 backdrop-blur-sm border border-[#c9a96e]/30 text-[#f8f4ef] hover:bg-[#2c1810] hover:border-[#c9a96e]/60 transition-all duration-300 shadow-lg shadow-black/20 group shrink-0`}
