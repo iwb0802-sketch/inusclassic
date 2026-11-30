@@ -7,7 +7,7 @@ import { Video, MessageCircle, Star, BarChart3 } from "lucide-react";
 export default function CTASection() {
   // 다이어트: 6개 → 4개 (예약하기·진행이력 삭제, 재즈/뮤지컬 사이트와 동일 패턴)
   const buttons = [
-    { icon: Video, label: "실제 영상 확인", href: "https://blog.naver.com/PostThumbnailList.nhn?blogId=inusmusics&from=postList&categoryNo=20", external: true },
+    { icon: Video, label: "실제 영상 확인", href: "https://www.youtube.com/playlist?list=PL1QdKg932DWLZLbvyihvNZFs5WndwKdKz", external: true },
     { icon: Star, label: "실제 후기 보기", href: "https://blog.naver.com/inusmusics/223023835728", external: true },
     { icon: BarChart3, label: "이너스 예식 일정", href: "https://www.inusmc.co.kr/weekend-performance", external: true },
     { icon: MessageCircle, label: "카톡 상담하기", href: "https://pf.kakao.com/_wxovaM/chat", external: true },
