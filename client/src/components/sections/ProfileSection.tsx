@@ -4,8 +4,8 @@
  */
 export default function ProfileSection() {
   const teamManager = {
-    nameKr: "민향혜",
-    nameEn: "Min, Hyang-Hye",
+    nameKr: "민소리",
+    nameEn: "Min, So-Ri",
     role: "클래식팀장",
     image: "/images/min-hyanghye.jpg",
     // 다이어트: credentials 10줄 -> 핵심 5줄 통합 압축
