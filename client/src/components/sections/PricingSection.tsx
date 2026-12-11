@@ -97,9 +97,9 @@ export default function PricingSection() {
           </p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
             {[
-              { name: "Trio (3중주)", instruments: "피아노 + 바이올린 + 첼로" },
-              { name: "Quartet (4중주)", instruments: "피아노 + 바이올린2 + 첼로" },
-              { name: "Quintet (5중주)", instruments: "바이올린2 + 비올라 + 첼로 + 피아노" },
+              { name: "Trio (3중주)", instruments: ["피아노", "바이올린", "첼로"] },
+              { name: "Quartet (4중주)", instruments: ["피아노", "바이올린", "첼로", "비올라"] },
+              { name: "Quintet (5중주)", instruments: ["피아노", "바이올린", "첼로", "비올라", "콘트라베이스"] },
             ].map((comp, i) => (
               <div
                 key={i}
@@ -111,7 +111,7 @@ export default function PricingSection() {
                 >
                   {comp.name}
                 </p>
-                <p className="text-[#f8f4ef]/50 text-[11px] leading-tight">{comp.instruments}</p>
+                <p className="text-[#f8f4ef]/50 text-[11px] leading-snug break-keep"><Instruments items={comp.instruments} /></p>
               </div>
             ))}
           </div>
