@@ -354,23 +354,15 @@ export default function PricingSection() {
           <div className="border border-[#c9a96e]/20 p-6 md:p-10">
             <div className="space-y-6">
               <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center border-b border-[#c9a96e]/10 pb-5 gap-2">
-                <div>
-                  <span className="text-[#f8f4ef]/80 text-sm">2부 피로연 연주 요청 시</span>
-                </div>
-                <span className="text-[#c9a96e] font-semibold text-base">1인당 <span className="text-lg">50,000</span>원 추가</span>
-              </div>
-              <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center border-b border-[#c9a96e]/10 pb-5 gap-2">
-                <div>
-                  <span className="text-[#f8f4ef]/80 text-sm">기본 연주 범위</span>
-                  <p className="text-[#f8f4ef]/40 text-xs mt-1">피로연 연주는 사진 촬영 종료 후부터 내빈 인사 전까지 진행됩니다.</p>
-                </div>
-                <span className="text-[#f8f4ef]/60 text-sm flex-shrink-0">촬영 종료 ~ 내빈 인사 전</span>
+                <span className="text-[#f8f4ef]/80 text-sm leading-relaxed break-keep">
+                  사진 촬영 종료 후부터<br className="sm:hidden" /> 내빈 인사 전까지 연주
+                </span>
+                <span className="text-[#c9a96e] font-semibold text-base flex-shrink-0">1인당 <span className="text-lg">50,000</span>원 추가</span>
               </div>
               <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-2">
-                <div>
-                  <span className="text-[#f8f4ef]/80 text-sm">연장 진행 안내</span>
-                  <p className="text-[#f8f4ef]/40 text-xs mt-1">내빈 인사 시점까지 연주를 원하실 경우 진행 시간이 연장됩니다.</p>
-                </div>
+                <span className="text-[#f8f4ef]/80 text-sm leading-relaxed break-keep">
+                  내빈 인사까지 연장 시
+                </span>
                 <span className="text-[#c9a96e] font-semibold text-base flex-shrink-0">1인당 <span className="text-lg">30,000</span>원 추가</span>
               </div>
             </div>
