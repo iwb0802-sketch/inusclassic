@@ -5,6 +5,7 @@
  */
 import { useState, useEffect } from "react";
 import { MessageCircle, Play, Globe } from "lucide-react";
+import { useLiveGlow, LiveGlowLayer } from "@/components/LiveGlow";
 
 // 네이버 블로그 아이콘 (SVG) - 초록색 stroke 윤곽선
 const NaverBlogIcon = () => (
@@ -82,6 +83,7 @@ const snsLinks = [
 
 export default function FloatingButtons() {
   const [visible, setVisible] = useState(false);
+  const live = useLiveGlow(visible);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -107,8 +109,11 @@ export default function FloatingButtons() {
           href="https://www.youtube.com/playlist?list=PL1QdKg932DWLZLbvyihvNZFs5WndwKdKz"
           target="_blank"
           rel="noopener noreferrer"
-          className={`${visible ? 'pointer-events-auto' : 'pointer-events-none'} flex items-center gap-2 px-4 py-3 bg-[#2c1810]/90 backdrop-blur-sm border border-[#c9a96e]/30 text-[#f8f4ef] hover:bg-[#2c1810] hover:border-[#c9a96e]/60 transition-all duration-300 shadow-lg shadow-black/20 group shrink-0`}
+          className={`relative ${visible ? 'pointer-events-auto' : 'pointer-events-none'} flex items-center gap-2 px-4 py-3 bg-[#2c1810]/90 backdrop-blur-sm border border-[#c9a96e]/30 text-[#f8f4ef] hover:bg-[#2c1810] hover:border-[#c9a96e]/60 transition-all duration-300 shadow-lg shadow-black/20 group shrink-0`}
+          onPointerEnter={live.dismiss}
+          onClick={live.dismiss}
         >
+          {live.on && <LiveGlowLayer rgb="201,169,110" />}
           <Play className="w-4 h-4 text-[#c9a96e] group-hover:scale-110 transition-transform duration-300" strokeWidth={1.5} />
           <span className="text-xs tracking-wide" style={{ fontFamily: "'Noto Serif KR', serif" }}>
             실황영상보기

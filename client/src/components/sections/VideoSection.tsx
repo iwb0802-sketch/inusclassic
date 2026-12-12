@@ -1,6 +1,6 @@
 /**
  * Design: Dark section with YouTube embeds (inline playback only)
- * 3 performance videos - plays within the page, no redirect to YouTube
+ * 4 performance videos - plays within the page, no redirect to YouTube
  */
 import { useState } from "react";
 import { Play, X } from "lucide-react";
@@ -15,21 +15,27 @@ export default function VideoSection() {
 
   const videos = [
     {
-      title: "피아노 4중주 식전연주",
-      subtitle: "Piano Quartet",
-      url: "https://youtu.be/4Pjuj_b-BAs?si=hpRUqmLayl75RrYL",
+      title: "인터컨티넨탈 서울 파르나스 피아노 5중주 웨딩 라이브",
+      subtitle: "Piano Quintet",
+      url: "https://youtu.be/bjFJhq_bJfw?si=kuCzQ3p4WUQ2or1V",
       badge: "대표",
     },
     {
-      title: "피아노 3중주 식전연주",
-      subtitle: "Piano Trio",
-      url: "https://youtu.be/AEdcuxAsIOs?si=aUtP8H-IDOEj3Zrs",
+      title: "피아노 4중주 행진곡 \"Have a Nice Day\" · 조선팰리스",
+      subtitle: "Piano Quartet",
+      url: "https://youtu.be/dSX94mvOqGI?si=736hu4yxyjlQxV4b",
       badge: "",
     },
     {
-      title: "피아노 3중주 식전연주",
+      title: "피아노 4중주 화촉점화 \"꽃날\"",
+      subtitle: "Piano Quartet",
+      url: "https://youtu.be/CRVEIeroyYg?si=U12B4YIXECU8eQU7",
+      badge: "",
+    },
+    {
+      title: "메이필드호텔 피아노 3중주 피로연 연주 \"Close to You\"",
       subtitle: "Piano Trio",
-      url: "https://youtu.be/8nAPiX0_9gU?si=CJvLkJPDus0T6svi",
+      url: "https://youtu.be/t-xIEXrSXSA?si=ha24beS4AxKbF0dQ",
       badge: "",
     },
   ];
@@ -49,7 +55,7 @@ export default function VideoSection() {
           <div className="gold-divider w-16 mx-auto mt-6" />
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-7 max-w-4xl mx-auto">
           {videos.map((video, i) => {
             const videoId = getYouTubeId(video.url);
             const isActive = activeVideo === i;
