@@ -21,7 +21,7 @@ export default function QnASection() {
         "• 업체와 전속 계약 체결 후 진행",
         "• 사전 관리 시스템을 통해 철저히 관리",
       ],
-      highlight: "PUNCTUALITY 0%",
+      highlight: "NO-SHOW 0%",
       highlightDesc: "지금까지 펑크율 0%를 유지하고 있습니다.",
     },
     {

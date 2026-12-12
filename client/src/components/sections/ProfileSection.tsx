@@ -10,7 +10,7 @@ export default function ProfileSection() {
     image: "/images/min-hyanghye.jpg",
     // 다이어트: credentials 10줄 -> 핵심 5줄 통합 압축
     credentials: [
-      "반주학과 재학 · 예능음악신문사 전국음악콩쿨 최우수상",
+      "반주학과 졸업 · 예능음악신문사 전국음악콩쿨 최우수상",
       "GML 음악콩쿨 최우수상 외 다수 콩쿨 입상",
       "Bel di music 상임반주자",
       "코리아나챔버오케스트라 협연 · 세종예술문화협회 콩쿠르 입상",
