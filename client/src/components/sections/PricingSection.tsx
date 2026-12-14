@@ -3,6 +3,7 @@
  * 수정: 모바일에서 홀수(5개) 비어보이지 않게 세로 리스트로 변경
  */
 import { PriceNotice, PriceDelta } from "@/components/brand/PriceUpdate";
+import HotelPackage from "@/components/brand/HotelPackage";
 import { CLASSIC_UPDATE, byKey } from "@/data/priceUpdate";
 
 const PU = { accent: "#c9a96e", text: "#f8f4ef", sub: "rgba(248,244,239,0.5)", serif: "'Playfair Display', 'Noto Serif KR', serif" };
@@ -370,6 +371,11 @@ export default function PricingSection() {
               * 연장 진행 시 인당 총 80,000원
             </p>
           </div>
+        </div>
+
+        {/* Hotel Wedding Collection - 클래식 본식 + 재즈 피로연 */}
+        <div className="mt-24 md:mt-28">
+          <HotelPackage accent="#c9a96e" revealClass="fade-in-up" />
         </div>
       </div>
     </section>
