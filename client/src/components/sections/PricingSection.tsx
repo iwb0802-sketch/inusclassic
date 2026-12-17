@@ -3,6 +3,7 @@
  * 수정: 모바일에서 홀수(5개) 비어보이지 않게 세로 리스트로 변경
  */
 import { PriceNotice, PriceDelta } from "@/components/brand/PriceUpdate";
+import PianoCareTag from "@/components/brand/PianoCareTag";
 import HotelPackage from "@/components/brand/HotelPackage";
 import { CLASSIC_UPDATE, byKey } from "@/data/priceUpdate";
 
@@ -243,6 +244,7 @@ export default function PricingSection() {
                   </p>
                   <p className="text-[#f8f4ef]/40 text-[10px] mt-1">원</p>
                   <PriceDelta {...PU} now={nextOf(item.key).now} next={nextOf(item.key).next} className="mx-auto max-w-[220px]" />
+                  <PianoCareTag accent="#c9a96e" className="mt-6" />
                 </div>
               ))}
 
@@ -288,6 +290,7 @@ export default function PricingSection() {
                 </p>
                 <p className="relative text-[#f8f4ef]/40 text-[10px] mt-1">원</p>
                 <PriceDelta {...PU} now={nextOf(signature.key).now} next={nextOf(signature.key).next} className="mx-auto max-w-[220px]" />
+                <PianoCareTag accent="#c9a96e" className="relative mt-7" />
               </div>
             </div>
           </div>
