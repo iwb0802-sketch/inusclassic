@@ -6,11 +6,11 @@ import { MessageSquare, CreditCard, Music, CheckCircle, PartyPopper } from "luci
 
 export default function ProcessSection() {
   const steps = [
-    { icon: MessageSquare, num: "01", title: "상담", desc: "금액 및 상담" },
-    { icon: CreditCard, num: "02", title: "주문하기", desc: "결정 후 계약체결" },
-    { icon: Music, num: "03", title: "컨설팅", desc: "곡리스트 발송" },
-    { icon: CheckCircle, num: "04", title: "최종확인", desc: "4~5일 전 최종 안심전화 및 곡 리스트 확인" },
-    { icon: PartyPopper, num: "05", title: "행사진행", desc: "행사 당일 50분전 도착, 차질없이 진행" },
+    { icon: MessageSquare, num: "01", title: "상담", desc: "편성과 금액 안내" },
+    { icon: CreditCard, num: "02", title: "계약", desc: "일정 확정과 계약" },
+    { icon: Music, num: "03", title: "선곡", desc: "곡 리스트 발송과 선곡 상담" },
+    { icon: CheckCircle, num: "04", title: "최종 확인", desc: "예식 4~5일 전 안심전화로 곡과 진행 확인" },
+    { icon: PartyPopper, num: "05", title: "예식 진행", desc: "예식 50분 전 도착, 리허설 후 연주" },
   ];
 
   return (

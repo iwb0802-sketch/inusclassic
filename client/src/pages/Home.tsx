@@ -14,7 +14,7 @@
  * 12. CTA (Quick Menu 4개)
  * 13. QnA
  * 14. Event (특별이벤트)
- * 15. ServiceCrossNav (More from INUSMUSIC · 추가 서비스 통합)
+ * 15. ServiceCrossNav (More from INUS MUSIC · 추가 서비스 통합)
  * 16. Footer
  */
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
@@ -50,17 +50,17 @@ export default function Home() {
       <HeroSection />
       <TrustSection />
       <WhyInusSection />
-      {/* 연주 그 이상의 전문성 (피아노 조율 마스터 교육과정 수료 인력) */}
-      <section id="expertise" className="py-20 md:py-28 overflow-hidden" style={{ backgroundColor: "#14100d" }}>
-        <div className="container">
-          <BeyondPerformance variant="classic" accent="#c9a96e" revealClass="fade-in-up" />
-        </div>
-      </section>
       <IntroSection />
       <CompositionSection />
       <VideoSection />
       <ReviewSection />
       <ProcessSection />
+      {/* 악기까지 살피는 전문성 (피아노 조율 마스터 교육과정 수료 인력) */}
+      <section id="expertise" className="py-20 md:py-28 overflow-hidden" style={{ backgroundColor: "#14100d" }}>
+        <div className="container">
+          <BeyondPerformance variant="classic" accent="#c9a96e" revealClass="fade-in-up" />
+        </div>
+      </section>
       <PricingSection />
       <SongListSection />
       <ProfileSection />

@@ -289,7 +289,7 @@ export default function NavigationMenu() {
               rel="noopener noreferrer"
               className="text-[#c9a96e]/60 text-[11px] tracking-[0.2em] uppercase hover:text-[#c9a96e] transition-colors duration-300"
             >
-              카카오톡 상담하기
+              카카오톡 상담
             </a>
           </div>
         </div>

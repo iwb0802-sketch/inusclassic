@@ -9,7 +9,7 @@ export default function Footer() {
           className="text-[#c9a96e] text-lg mb-2 tracking-wider"
           style={{ fontFamily: "'Playfair Display', serif" }}
         >
-          INUSMUSIC
+          INUS MUSIC
         </p>
         <p className="text-[#f8f4ef]/30 text-xs tracking-widest uppercase mb-6">
           Classical Performance
@@ -34,7 +34,7 @@ export default function Footer() {
         </div>
 
         <p className="text-[#f8f4ef]/30 text-xs">
-          © 2015-2026 INUSMUSIC. All rights reserved.
+          © 2015-2026 INUS MUSIC. All rights reserved.
         </p>
       </div>
     </footer>

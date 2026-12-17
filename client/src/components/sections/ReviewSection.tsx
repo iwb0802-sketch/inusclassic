@@ -44,7 +44,7 @@ export default function ReviewSection() {
             Real Moments. Real Reviews.
           </h2>
           <p className="text-[#2c1810]/50 text-sm mt-2" style={{ fontFamily: "'Playfair Display', serif" }}>
-            INUSMUSIC Classical Performance Archive
+            INUS MUSIC Classical Performance Archive
           </p>
           <p className="text-[#2c1810]/60 text-sm mt-3 break-keep" style={{ wordBreak: "keep-all" }}>
             이너스뮤직 누적 후기&nbsp;5,000+ 중 일부를 소개합니다

@@ -5,12 +5,12 @@
 import { Video, MessageCircle, Star, BarChart3 } from "lucide-react";
 
 export default function CTASection() {
-  // 다이어트: 6개 → 4개 (예약하기·진행이력 삭제, 재즈/뮤지컬 사이트와 동일 패턴)
+  // 다이어트: 6개 → 3개 (상담 버튼은 아래 대표 CTA 하나로 통일)
+  // (이전) 6개 → 4개 (예약하기·진행이력 삭제, 재즈/뮤지컬 사이트와 동일 패턴)
   const buttons = [
     { icon: Video, label: "실제 영상 확인", href: "https://www.youtube.com/playlist?list=PL1QdKg932DWLZLbvyihvNZFs5WndwKdKz", external: true },
     { icon: Star, label: "실제 후기 보기", href: "https://blog.naver.com/inusmusics/223023835728", external: true },
     { icon: BarChart3, label: "이너스 예식 일정", href: "https://www.inusmc.co.kr/weekend-performance", external: true },
-    { icon: MessageCircle, label: "카톡 상담하기", href: "https://pf.kakao.com/_wxovaM/chat", external: true },
   ];
 
   return (
@@ -27,7 +27,7 @@ export default function CTASection() {
           <div className="gold-divider w-16 mx-auto" />
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-3 max-w-3xl mx-auto">
+        <div className="grid grid-cols-3 gap-2 sm:gap-3 max-w-3xl mx-auto">
           {buttons.map((btn, i) => (
             <a
               key={i}
@@ -38,7 +38,7 @@ export default function CTASection() {
               style={{ transitionDelay: `${i * 80}ms` }}
             >
               <btn.icon className="w-6 h-6 text-[#c9a96e] group-hover:scale-110 transition-transform duration-300" strokeWidth={1.5} />
-              <span className="text-[#f8f4ef]/80 text-sm group-hover:text-[#f8f4ef] transition-colors">
+              <span className="text-[#f8f4ef]/80 text-sm text-center group-hover:text-[#f8f4ef] transition-colors">
                 {btn.label}
               </span>
             </a>
@@ -54,7 +54,7 @@ export default function CTASection() {
             className="inline-flex items-center gap-3 px-10 py-4 bg-[#c9a96e] text-[#0f1419] font-medium text-sm tracking-wider hover:bg-[#e8d5a3] transition-colors duration-300"
           >
             <MessageCircle className="w-4 h-4" />
-            카카오톡 상담하기
+            카카오톡 상담
           </a>
         </div>
       </div>

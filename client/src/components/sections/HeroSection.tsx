@@ -99,8 +99,8 @@ export default function HeroSection() {
 
         {/* Subtitle - 줄바꿈 지정 */}
         <p className="text-[#f8f4ef]/80 text-sm md:text-lg max-w-xl mb-6 md:mb-7 font-light leading-relaxed text-center" style={{ textShadow: '0 1px 8px rgba(0,0,0,0.4)' }}>
-          연주자의 숨결까지,<br />
-          이너스뮤직이 그 공간을 완성합니다.
+          식전 연주부터 행진까지,<br />
+          공간과 예식의 흐름에 맞춰 편성과 선곡을 설계합니다.
         </p>
 
         <div className="gold-divider w-16 md:w-20 mb-6 md:mb-7" />
@@ -113,7 +113,7 @@ export default function HeroSection() {
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center w-[200px] md:w-[220px] py-3 md:py-3.5 bg-[#c9a96e] text-[#1a1207] font-medium hover:bg-[#e8d5a3] transition-all duration-500 text-sm tracking-wider shadow-lg shadow-[#c9a96e]/20"
           >
-            카톡 상담하기
+            카카오톡 상담
           </a>
           <button
             onClick={scrollToNext}

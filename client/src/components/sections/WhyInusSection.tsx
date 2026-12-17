@@ -4,27 +4,27 @@
  *          총 2,196px → 단일 섹션으로 통합
  * 구성: 3대 강점 카드 → 추천 예식장 스트립 → 안전 시스템 3열
  */
-import { TrendingDown, Shield, Music, Church, Building2, Hotel, Gem, ShieldCheck, Clock, Users } from "lucide-react";
+import { Heart, Shield, Music, Church, Building2, Hotel, Gem, ShieldCheck, Clock, Users } from "lucide-react";
 
 export default function WhyInusSection() {
   const strengths = [
     {
-      icon: TrendingDown,
+      icon: Music,
       number: "01",
-      title: <>합리적인 가격<br />검증된 완성도</>,
-      description: "시장 평균 대비 효율적인 비용으로 4만 쌍 이상의 데이터로 검증된 완성도를 제공합니다.",
+      title: "오디션으로 선별한 현역 연주자",
+      description: "학생 연주자 없이 현역 연주자로 앙상블을 구성하고, 공간과 예식 흐름에 맞는 편성과 선곡을 제안합니다.",
     },
     {
       icon: Shield,
       number: "02",
-      title: "운영 시스템 기반의 안정성",
-      description: "체계적인 운영 시스템과 전문 인력 운영으로 예식 당일, 완벽한 진행을 약속드립니다.",
+      title: "예식 당일까지 이어지는 관리",
+      description: "예식 주간 사전 확인부터 당일 이중 체크, 예비 인력 대기까지 진행 전 과정을 관리합니다.",
     },
     {
-      icon: Music,
+      icon: Heart,
       number: "03",
-      title: <>클래스가 다른<br />프리미엄 연주</>,
-      description: "클래식·재즈·중창까지 공간과 분위기에 최적화된 연주로 특별한 순간을 완성합니다.",
+      title: "4만 쌍의 경험으로 제안하는 구성",
+      description: "2015년부터 4만 쌍 이상의 예식을 진행하며 쌓은 경험으로, 예식 규모와 예산에 맞는 편성을 안내합니다.",
     },
   ];
 
@@ -46,12 +46,12 @@ export default function WhyInusSection() {
       <div className="container max-w-5xl mx-auto">
         {/* Header */}
         <div className="fade-in-up text-center mb-10">
-          <p className="text-[#c9a96e] tracking-[0.2em] text-xs uppercase mb-3">Why INUSMUSIC</p>
+          <p className="text-[#c9a96e] tracking-[0.2em] text-xs uppercase mb-3">Why INUS MUSIC</p>
           <h2
             className="text-2xl md:text-3xl text-[#2c1810] mb-4"
             style={{ fontFamily: "'Noto Serif KR', serif", fontWeight: 500 }}
           >
-            이너스뮤직은 다릅니다
+            이너스뮤직의 기준
           </h2>
           <div className="gold-divider w-16 mx-auto" />
         </div>
@@ -113,7 +113,7 @@ export default function WhyInusSection() {
                 예식의 격식과 안정적인 분위기를 중요하게 생각하신다면
               </p>
               <p className="text-[#2c1810]/60 text-sm leading-relaxed">
-                클래식 연주를 가장 많이 선택하시는 구성이며, 실제 만족도가 높은 연출 방식입니다.
+                격식과 섬세한 분위기를 원하는 예식에 어울리는 연주입니다.
               </p>
             </div>
           </div>

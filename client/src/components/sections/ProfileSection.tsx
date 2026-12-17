@@ -10,11 +10,11 @@ export default function ProfileSection() {
     image: "/images/min-hyanghye.jpg",
     // 다이어트: credentials 10줄 -> 핵심 5줄 통합 압축
     credentials: [
-      "반주학과 졸업 · 예능음악신문사 전국음악콩쿨 최우수상",
-      "GML 음악콩쿨 최우수상 외 다수 콩쿨 입상",
+      "반주학과 졸업 · 예능음악신문사 전국음악콩쿠르 최우수상",
+      "GML 음악콩쿠르 최우수상 외 다수 콩쿠르 입상",
       "Bel di music 상임반주자",
       "코리아나챔버오케스트라 협연 · 세종예술문화협회 콩쿠르 입상",
-      "라이징 · 압구정 음악학원 출강 / 교원(실기)자격증",
+      "라이징 · 압구정 음악학원 출강 / 교원(실기) 자격증",
     ],
   };
 
@@ -29,7 +29,6 @@ export default function ProfileSection() {
         "국민대 대학원 석사 졸업",
         "예전예술기획 콩쿠르 입상 · 금천교향악단 객원",
         "일본 Tokushima Bunri University 합동 연주",
-        "동탄 유소오케 · 매원초/경인초 출강 강사 역임",
       ],
     },
     {
@@ -42,7 +41,6 @@ export default function ProfileSection() {
         "숙명여대 졸업",
         "예전예술기획 콩쿠르 입상 · 금천교향악단 객원",
         "일본 Tokushima Bunri University 합동 연주",
-        "매원초/경인초/성남여중 출강 강사 역임",
       ],
     },
     {
@@ -53,7 +51,7 @@ export default function ProfileSection() {
       image: "/images/lee-yeonji.jpg",
       credentials: [
         "선화예고 · 숙명여대 졸업",
-        "비엔에스 메인 바이올린 5년 진행",
+        "이너스뮤직 메인 바이올리니스트 5년 활동",
         "코리아나챔버오케스트라 협연",
         "세종예술문화협회 · J&R 콩쿠르 입상",
       ],

@@ -10,7 +10,7 @@ export default function IntroSection() {
     "학생 연주자 없이 검증된 인원 운영",
     "예식 주간 사전 체크 + 당일 리허설 진행",
     "공간과 분위기에 맞춘 맞춤 연주 제안",
-    "전속 계약 시스템으로 No-show 걱정 없는 안정적인 진행",
+    "피아노 조율 마스터 교육과정 수료 인력 보유",
     "1부 클래식 / 2부 재즈 등 유연한 구성 가능",
   ];
 
@@ -43,7 +43,7 @@ export default function IntroSection() {
               공간의 분위기를 섬세하게<br />채우는 클래식 연주
             </h2>
             <p className="text-[#f8f4ef]/70 text-sm leading-relaxed mb-8">
-              식전연주부터 행진까지, 하객의 시선을 사로잡는 순간을 완성해드리는 프리미엄 클래식 연주입니다.
+              화촉점화의 잔잔한 소품곡부터 행진의 힘 있는 곡까지, 식순마다 어울리는 곡과 편성으로 예식의 흐름을 이어 갑니다.
             </p>
 
             <div className="space-y-3 mb-8">
@@ -59,7 +59,7 @@ export default function IntroSection() {
 
             <div className="border-l-2 border-[#c9a96e]/40 pl-4">
               <p className="text-[#f8f4ef]/60 text-xs leading-relaxed italic">
-                연간 5,000건 이상의 예식 경험을 바탕으로 실제 웨딩 현장에서 검증된 완성도 높은 진행을 제공합니다.
+                2015년부터 4만 쌍 이상의 예식을 진행하며 쌓은 경험으로, 홀의 규모와 분위기에 맞춰 연주합니다.
               </p>
             </div>
           </div>

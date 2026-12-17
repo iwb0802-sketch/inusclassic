@@ -14,7 +14,7 @@ export default function EventSection() {
             className="text-2xl md:text-3xl text-[#2c1810] mb-4"
             style={{ fontFamily: "'Noto Serif KR', serif", fontWeight: 500 }}
           >
-            이너스뮤직 특별 이벤트
+            후기 참여 혜택
           </h2>
           <div className="gold-divider w-16 mx-auto" />
         </div>

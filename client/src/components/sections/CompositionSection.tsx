@@ -20,23 +20,20 @@ export default function CompositionSection() {
           <div className="p-8 md:p-10 border border-[#c9a96e]/20 bg-white text-center">
             <p className="text-[#2c1810]/70 text-sm leading-relaxed mb-4">
               사회 · 축가 · 연주 · 뮤지컬웨딩을<br />
-              각각 따로 준비하지 마세요.
+              한 팀이 함께 준비합니다.
             </p>
             <p
               className="text-[#2c1810] text-base leading-relaxed mb-4"
               style={{ fontFamily: "'Noto Serif KR', serif" }}
             >
-              하나로 설계될 때<br />
-              예식의 흐름과 완성도가 달라집니다.
+              각 식순이 자연스럽게 이어지도록<br />
+              예식 전체의 흐름을 세심하게 설계합니다.
             </p>
             <div className="flex items-center justify-center gap-3 mt-6">
               <div className="w-8 h-px bg-[#c9a96e]/40" />
               <div className="w-2 h-2 rotate-45 border border-[#c9a96e]/60" />
               <div className="w-8 h-px bg-[#c9a96e]/40" />
             </div>
-            <p className="text-[#c9a96e] text-sm mt-4 font-medium">
-              가장 만족도가 높은 구성으로 추천드립니다
-            </p>
             <a
               href="https://www.inusmusic.com/package"
               target="_blank"

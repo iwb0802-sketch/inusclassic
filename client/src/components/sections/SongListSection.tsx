@@ -1,6 +1,6 @@
 /**
  * Design: Light section - 클래식 곡 리스트 & 연주순서 안내
- * 수정: 곡리스트 클릭시 펼쳐지는 토글, 연주순서 클릭시 펼쳐지는 토글
+ * 수정: 곡 리스트 클릭시 펼쳐지는 토글, 연주순서 클릭시 펼쳐지는 토글
  * 연주순서 안내 문구 줄바꿈 모바일 최적화
  */
 import { useState } from "react";
@@ -13,15 +13,15 @@ const songData: Record<string, string[]> = {
     "홈 스위트 홈",
     "엘가, 사랑의 인사",
     "Childhood days",
-    "찬송가 604장 완전한사랑",
+    "찬송가 604장 완전한 사랑",
     "Always with me (센과 치히로 OST)",
     "My wedding day, bridal waltz",
-    "언제나몇번이라도 (센과 치히로 OST)",
+    "언제나 몇 번이라도 (센과 치히로 OST)",
     "브람스의 왈츠",
     "꽃날",
-    "위모레스크",
+    "유모레스크",
     "봄바람 (버스커버스커)",
-    "Love me tender",
+    "Love Me Tender",
   ],
   신랑입장: [
     "위풍당당행진곡 (엘가)",
@@ -83,7 +83,7 @@ const tabKeys = Object.keys(songData);
 const performanceOrder = [
   {
     step: "01",
-    title: "식전연주",
+    title: "식전 연주",
     desc: "예식 15분 전부터 클래식 소품곡, 영화음악 OST, 팝송, 재즈 등 조용하고 잔잔한 분위기 연출",
   },
   {
@@ -129,7 +129,7 @@ const performanceOrder = [
   {
     step: "10",
     title: "피로연 연주",
-    desc: "1부 퇴장시부터 식사시간 / 2부 재입장 / 케익커팅 / 샴페인사워까지 약 1시간 연주 (추가비용 발생)",
+    desc: "사진 촬영 종료 후부터 내빈 인사 전까지 연주하며, 내빈 인사까지 연장할 수 있습니다. (추가 비용 발생)",
   },
 ];
 
@@ -153,9 +153,9 @@ export default function SongListSection() {
             클래식 곡 리스트
           </h2>
           <p className="text-[#2c1810]/50 text-sm max-w-md mx-auto">
-            아래의 클래식 리스트 곡 이외에{" "}
+            아래 곡 외에도{" "}
             <br className="sm:hidden" />
-            원하시는 곡으로도 진행 가능합니다.
+            원하시는 곡으로 연주할 수 있습니다.
           </p>
           <div className="gold-divider w-16 mx-auto mt-6" />
         </div>
@@ -243,11 +243,11 @@ export default function SongListSection() {
             연주순서 안내
           </h2>
           <p className="text-[#2c1810]/50 text-sm max-w-sm mx-auto leading-relaxed">
-            아래의 식순은 일반적인 진행순서이며,
+            아래는 일반적인 식순입니다.
             <br className="sm:hidden" />
-            {" "}변동이 있을 시
+            {" "}예식장 식순이 다르면
             <br className="hidden sm:inline" />
-            {" "}변동사항에 맞게 진행합니다.
+            {" "}그에 맞춰 연주합니다.
           </p>
           <div className="gold-divider w-16 mx-auto mt-6" />
         </div>

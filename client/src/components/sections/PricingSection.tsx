@@ -68,7 +68,7 @@ export default function PricingSection() {
           <div className="flex items-center justify-center gap-2 mb-4">
             <div className="w-8 h-px bg-[#c9a96e]/40" />
             <span className="text-[#c9a96e] text-xs tracking-[0.3em] uppercase" style={{ fontFamily: "'Playfair Display', serif" }}>
-              INUSMUSIC
+              INUS MUSIC
             </span>
             <div className="w-8 h-px bg-[#c9a96e]/40" />
           </div>
@@ -82,7 +82,7 @@ export default function PricingSection() {
             className="text-[#c9a96e] text-lg md:text-xl"
             style={{ fontFamily: "'Playfair Display', serif", fontStyle: "italic" }}
           >
-            Special Price
+            Price Guide
           </p>
           <div className="gold-divider w-16 mx-auto mt-6" />
         </div>
@@ -296,6 +296,11 @@ export default function PricingSection() {
           </div>
         </div>
 
+        {/* Hotel Wedding Collection - 클래식 본식 + 재즈 피로연 */}
+        <div className="mb-24 md:mb-28">
+          <HotelPackage accent="#c9a96e" revealClass="fade-in-up" />
+        </div>
+
         {/* 악기 구성 커스텀 + 트럼펫 추가 옵션 */}
         <div className="fade-in-up max-w-4xl mx-auto mb-20" style={{ transitionDelay: "150ms" }}>
           <h3 className="text-center text-[#c9a96e] text-sm tracking-wider uppercase mb-10">악기 구성 커스텀</h3>
@@ -326,7 +331,7 @@ export default function PricingSection() {
                 트럼펫 연주자 추가
               </p>
               <p className="text-[#f8f4ef]/55 text-xs md:text-sm leading-relaxed break-keep max-w-md mx-auto" style={{ wordBreak: "keep-all" }}>
-                트럼펫 특유의 웅장하고 화려한 음색으로<br className="sm:hidden" /> 더욱 품격 있고 특별한 웨딩 연출이 가능합니다.
+                신랑 입장과 행진처럼 예식의 시작과 끝을 알리는 순간에<br className="sm:hidden" /> 트럼펫의 밝고 힘 있는 음색을 더합니다.
               </p>
             </div>
 
@@ -376,10 +381,6 @@ export default function PricingSection() {
           </div>
         </div>
 
-        {/* Hotel Wedding Collection - 클래식 본식 + 재즈 피로연 */}
-        <div className="mt-24 md:mt-28">
-          <HotelPackage accent="#c9a96e" revealClass="fade-in-up" />
-        </div>
       </div>
     </section>
   );
