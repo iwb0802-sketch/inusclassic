@@ -7,7 +7,7 @@ import VenueVideoGallery, { type VenueVideo, type VenueVideoTheme } from "@/comp
 const venueVideos: VenueVideo[] = [
   { id: "PCQ4U1WnBLc", orientation: "portrait", venue: "신라호텔 영빈관", scene: "야외예식 화촉점화", ensemble: "피아노 4중주", song: "\u201CWhen You Wish Upon a Star\u201D" },
   { id: "dSX94mvOqGI", orientation: "landscape", venue: "조선팰리스", scene: "행진곡", ensemble: "피아노 4중주", song: "\u201CHave a Nice Day\u201D" },
-  { id: "fGsZB_SS9ZA", orientation: "portrait", venue: "콘래드 서울", scene: "신랑 입장", ensemble: "웨딩 라이브", song: "\u201CDeparture\u201D (GOOD LUCK!! OST)" },
+  { id: "fGsZB_SS9ZA", orientation: "portrait", venue: "콘래드 서울", scene: "신랑 입장", ensemble: "현악 3중주", song: "\u201CDeparture\u201D (GOOD LUCK!! OST)" },
   { id: "G2A2M9HtpuM", orientation: "portrait", venue: "엘타워", scene: "식전연주", ensemble: "트럼펫", song: "\u201CYou\u2019ve Got a Friend in Me\u201D (Toy Story OST)" },
 ];
 
