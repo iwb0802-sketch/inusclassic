@@ -102,26 +102,26 @@ export default function FloatingButtons() {
       }`}
     >
       {/* 한 줄: 영상보기 | SNS 아이콘 | 카톡상담 - 가운데 정렬 */}
-      <div className="flex justify-center items-stretch px-4 pb-6 gap-2">
+      <div className="flex justify-center items-stretch px-2 min-[480px]:px-4 pb-6 gap-1.5 min-[480px]:gap-2">
 
         {/* 왼쪽: 실황영상보기 */}
         <a
           href="https://www.youtube.com/playlist?list=PL1QdKg932DWLZLbvyihvNZFs5WndwKdKz"
           target="_blank"
           rel="noopener noreferrer"
-          className={`relative ${visible ? 'pointer-events-auto' : 'pointer-events-none'} flex items-center gap-2 px-4 py-3 bg-[#2c1810]/90 backdrop-blur-sm border border-[#c9a96e]/30 text-[#f8f4ef] hover:bg-[#2c1810] hover:border-[#c9a96e]/60 transition-all duration-300 shadow-lg shadow-black/20 group shrink-0`}
+          className={`relative ${visible ? 'pointer-events-auto' : 'pointer-events-none'} flex items-center gap-2 px-2.5 min-[480px]:px-4 py-3 bg-[#2c1810]/90 backdrop-blur-sm border border-[#c9a96e]/30 text-[#f8f4ef] hover:bg-[#2c1810] hover:border-[#c9a96e]/60 transition-all duration-300 shadow-lg shadow-black/20 group shrink-0`}
           onPointerEnter={live.dismiss}
           onClick={live.dismiss}
         >
           {live.on && <LiveGlowLayer rgb="201,169,110" />}
-          <Play className="w-4 h-4 text-[#c9a96e] group-hover:scale-110 transition-transform duration-300" strokeWidth={1.5} />
-          <span className="text-xs tracking-wide" style={{ fontFamily: "'Noto Serif KR', serif" }}>
+          <Play className="max-[479px]:hidden w-4 h-4 text-[#c9a96e] group-hover:scale-110 transition-transform duration-300" strokeWidth={1.5} />
+          <span className="b4 whitespace-nowrap">
             실황영상보기
           </span>
         </a>
 
         {/* 가운데: SNS 아이콘 - 왼쪽 버튼과 동일 스타일 */}
-        <div className={`${visible ? 'pointer-events-auto' : 'pointer-events-none'} flex items-center gap-0 bg-[#2c1810]/90 backdrop-blur-sm border border-[#c9a96e]/30 shadow-lg shadow-black/20 shrink-0`}>
+        <div className={`${visible ? 'pointer-events-auto' : 'pointer-events-none'} flex items-center gap-0 max-[359px]:hidden bg-[#2c1810]/90 backdrop-blur-sm border border-[#c9a96e]/30 shadow-lg shadow-black/20 shrink-0`}>
           {snsLinks.map((sns, i) => (
             <a
               key={sns.label}
@@ -129,7 +129,7 @@ export default function FloatingButtons() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label={sns.label}
-              className={`flex items-center justify-center w-11 h-full text-[#c9a96e]/70 hover:text-[#c9a96e] hover:bg-[#2c1810] transition-all duration-200 active:scale-95 ${
+              className={`flex items-center justify-center w-8 min-[480px]:w-11 h-full text-[#c9a96e]/70 hover:text-[#c9a96e] hover:bg-[#2c1810] transition-all duration-200 active:scale-95 ${
                 i < snsLinks.length - 1 ? "border-r border-[#c9a96e]/15" : ""
               }`}
             >
@@ -146,10 +146,10 @@ export default function FloatingButtons() {
           href="https://pf.kakao.com/_wxovaM/chat"
           target="_blank"
           rel="noopener noreferrer"
-          className={`${visible ? 'pointer-events-auto' : 'pointer-events-none'} flex items-center gap-2 px-4 py-3 bg-[#c9a96e] text-[#1a1207] hover:bg-[#d4b87a] transition-all duration-300 shadow-lg shadow-black/20 group shrink-0`}
+          className={`${visible ? 'pointer-events-auto' : 'pointer-events-none'} flex items-center gap-2 px-2.5 min-[480px]:px-4 py-3 bg-[#c9a96e] text-[#1a1207] hover:bg-[#d4b87a] transition-all duration-300 shadow-lg shadow-black/20 group shrink-0`}
         >
-          <MessageCircle className="w-4 h-4 group-hover:scale-110 transition-transform duration-300" strokeWidth={1.5} />
-          <span className="text-xs tracking-wide font-medium" style={{ fontFamily: "'Noto Serif KR', serif" }}>
+          <MessageCircle className="max-[479px]:hidden w-4 h-4 group-hover:scale-110 transition-transform duration-300" strokeWidth={1.5} />
+          <span className="b4 whitespace-nowrap">
             카카오톡 상담
           </span>
         </a>

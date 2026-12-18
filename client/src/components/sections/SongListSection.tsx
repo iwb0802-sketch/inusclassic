@@ -143,16 +143,15 @@ export default function SongListSection() {
       <div className="container">
         {/* ── 곡 리스트 ── */}
         <div className="fade-in-up text-center mb-8">
-          <p className="text-[#c9a96e] tracking-[0.2em] text-xs uppercase mb-3">
+          <p className="lbl lbl-mb text-[#c9a96e] uppercase mb-3">
             Song List
           </p>
           <h2
-            className="text-2xl md:text-3xl text-[#2c1810] mb-4"
-            style={{ fontFamily: "'Noto Serif KR', serif", fontWeight: 500 }}
+            className="t2 text-[#2c1810] mb-4"
           >
             클래식 곡 리스트
           </h2>
-          <p className="text-[#2c1810]/50 text-sm max-w-md mx-auto">
+          <p className="t7 text-[#2c1810]/50 max-w-md mx-auto">
             아래 곡 외에도{" "}
             <br className="sm:hidden" />
             원하시는 곡으로 연주할 수 있습니다.
@@ -167,7 +166,7 @@ export default function SongListSection() {
             className="w-full flex items-center justify-center gap-3 py-4 border border-[#c9a96e]/30 hover:border-[#c9a96e]/60 transition-all duration-300 bg-white/50"
           >
             <Music className="w-4 h-4 text-[#c9a96e]" strokeWidth={1.5} />
-            <span className="text-[#2c1810] text-sm tracking-wide" style={{ fontFamily: "'Noto Serif KR', serif" }}>
+            <span className="t7 text-[#2c1810]">
               {songListOpen ? "곡 리스트 닫기" : "클래식 곡 리스트 보기"}
             </span>
             <ChevronDown
@@ -189,16 +188,12 @@ export default function SongListSection() {
                 <button
                   key={key}
                   onClick={() => setActiveTab(i)}
-                  className="px-5 py-2.5 text-sm tracking-wide transition-all duration-300"
+                  className="b1 px-5 py-2.5 transition-all duration-300"
                   style={{
-                    fontFamily: "'Noto Serif KR', serif",
-                    fontWeight: 400,
                     background:
                       activeTab === i
                         ? "linear-gradient(135deg, #c9a96e, #a68b4b)"
-                        : "transparent",
-                    color: activeTab === i ? "#fff" : "#2c1810",
-                    border:
+                        : "transparent", color: activeTab === i ? "#fff" : "#2c1810", border:
                       activeTab === i
                         ? "1px solid transparent"
                         : "1px solid rgba(201,169,110,0.3)",
@@ -217,12 +212,11 @@ export default function SongListSection() {
                   className="flex items-start gap-3 py-2.5 border-b border-[#c9a96e]/10"
                 >
                   <span
-                    className="text-[#c9a96e]/40 text-[10px] mt-1 shrink-0 w-4 text-right"
-                    style={{ fontFamily: "'Playfair Display', serif" }}
+                    className="t7 text-[#c9a96e]/40 mt-1 shrink-0 w-4 text-right"
                   >
                     {String(i + 1).padStart(2, "0")}
                   </span>
-                  <span className="text-[#2c1810]/80 text-sm leading-relaxed">
+                  <span className="t7 text-[#2c1810]/80">
                     {song}
                   </span>
                 </div>
@@ -233,16 +227,15 @@ export default function SongListSection() {
 
         {/* ── 연주순서 안내 ── */}
         <div className="fade-in-up text-center mb-8 mt-8">
-          <p className="text-[#c9a96e] tracking-[0.2em] text-xs uppercase mb-3">
+          <p className="lbl lbl-mb text-[#c9a96e] uppercase mb-3">
             Performance Order
           </p>
           <h2
-            className="text-2xl md:text-3xl text-[#2c1810] mb-4"
-            style={{ fontFamily: "'Noto Serif KR', serif", fontWeight: 500 }}
+            className="t2 text-[#2c1810] mb-4"
           >
             연주순서 안내
           </h2>
-          <p className="text-[#2c1810]/50 text-sm max-w-sm mx-auto leading-relaxed">
+          <p className="t7 text-[#2c1810]/50 max-w-sm mx-auto">
             아래는 일반적인 식순입니다.
             <br className="sm:hidden" />
             {" "}예식장 식순이 다르면
@@ -259,7 +252,7 @@ export default function SongListSection() {
             className="w-full flex items-center justify-center gap-3 py-4 border border-[#c9a96e]/30 hover:border-[#c9a96e]/60 transition-all duration-300 bg-white/50"
           >
             <ListOrdered className="w-4 h-4 text-[#c9a96e]" strokeWidth={1.5} />
-            <span className="text-[#2c1810] text-sm tracking-wide" style={{ fontFamily: "'Noto Serif KR', serif" }}>
+            <span className="t7 text-[#2c1810]">
               {orderOpen ? "연주순서 닫기" : "전체 연주순서 보기"}
             </span>
             <ChevronDown
@@ -292,8 +285,7 @@ export default function SongListSection() {
                         }}
                       >
                         <span
-                          className="text-[#c9a96e] text-xs"
-                          style={{ fontFamily: "'Playfair Display', serif" }}
+                          className="t7 text-[#c9a96e]"
                         >
                           {item.step}
                         </span>
@@ -303,15 +295,11 @@ export default function SongListSection() {
                     {/* Content */}
                     <div className="pt-2 md:pt-3">
                       <h4
-                        className="text-[#2c1810] text-base md:text-lg mb-1.5"
-                        style={{
-                          fontFamily: "'Noto Serif KR', serif",
-                          fontWeight: 500,
-                        }}
+                        className="t3 en text-[#2c1810] mb-1.5"
                       >
                         {item.title}
                       </h4>
-                      <p className="text-[#2c1810]/50 text-xs md:text-sm leading-relaxed max-w-md">
+                      <p className="t7 text-[#2c1810]/50 max-w-md">
                         {item.desc}
                       </p>
                     </div>

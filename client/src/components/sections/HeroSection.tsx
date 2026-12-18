@@ -74,22 +74,22 @@ export default function HeroSection() {
           <div className="flex items-center justify-center gap-4 mb-3">
             <div className="w-10 md:w-12 h-px bg-[#c9a96e]/50" />
             <span
-              className="text-[#c9a96e] text-[10px] md:text-xs tracking-[0.4em] uppercase"
-              style={{ fontFamily: "'Playfair Display', serif" }}
+              className="text-[#c9a96e] text-xs tracking-[0.4em] uppercase"
+              style={{ fontFamily: "var(--font-display-en)" }}
             >
               INUSMUSIC
             </span>
             <div className="w-10 md:w-12 h-px bg-[#c9a96e]/50" />
           </div>
-          <p className="text-[#f8f4ef]/40 text-[9px] md:text-[10px] tracking-[0.2em] uppercase">
+          <p className="lbl text-[#f8f4ef]/65 uppercase">
             Classical Performance
           </p>
         </div>
 
         {/* Main headline */}
         <h1
-          className="text-[1.55rem] sm:text-[2rem] leading-snug md:text-6xl lg:text-7xl text-[#f8f4ef] mb-4 md:mb-6 md:leading-tight"
-          style={{ fontFamily: "'Noto Serif KR', serif", fontWeight: 400, textShadow: '0 2px 12px rgba(0,0,0,0.5), 0 1px 3px rgba(0,0,0,0.3)' }}
+          className="t1 text-[#f8f4ef] mb-4 md:mb-6"
+          style={{ textShadow: '0 2px 12px rgba(0,0,0,0.5), 0 1px 3px rgba(0,0,0,0.3)' }}
         >
           클래식이 흐르면,<br />
           <span style={{ color: "#ecd9a4", textShadow: "0 2px 14px rgba(0,0,0,0.65), 0 1px 3px rgba(0,0,0,0.5)" }}>
@@ -98,7 +98,7 @@ export default function HeroSection() {
         </h1>
 
         {/* Subtitle - 줄바꿈 지정 */}
-        <p className="text-[#f8f4ef]/80 text-sm md:text-lg max-w-xl mb-6 md:mb-7 font-light leading-relaxed text-center" style={{ textShadow: '0 1px 8px rgba(0,0,0,0.4)' }}>
+        <p className="t5 text-[#f8f4ef]/85 max-w-xl mb-6 md:mb-7 text-center" style={{ textShadow: '0 1px 8px rgba(0,0,0,0.4)' }}>
           식전 연주부터 행진까지,<br />
           공간과 예식의 흐름에 맞춰 편성과 선곡을 설계합니다.
         </p>
@@ -111,13 +111,13 @@ export default function HeroSection() {
             href="https://pf.kakao.com/_wxovaM/chat"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center justify-center w-[200px] md:w-[220px] py-3 md:py-3.5 bg-[#c9a96e] text-[#1a1207] font-medium hover:bg-[#e8d5a3] transition-all duration-500 text-sm tracking-wider shadow-lg shadow-[#c9a96e]/20"
+            className="b1 inline-flex items-center justify-center w-[200px] md:w-[220px] py-3 md:py-3.5 bg-[#c9a96e] text-[#1a1207] hover:bg-[#e8d5a3] transition-all duration-500 shadow-lg shadow-[#c9a96e]/20"
           >
             카카오톡 상담
           </a>
           <button
             onClick={scrollToNext}
-            className="inline-flex items-center justify-center w-[200px] md:w-[220px] py-3 md:py-3.5 bg-[#0f1419]/60 backdrop-blur-sm border border-[#f8f4ef]/30 text-[#f8f4ef] hover:bg-[#0f1419]/80 hover:border-[#f8f4ef]/50 transition-all duration-500 text-sm tracking-wider"
+            className="b1 inline-flex items-center justify-center w-[200px] md:w-[220px] py-3 md:py-3.5 bg-[#0f1419]/60 backdrop-blur-sm border border-[#f8f4ef]/30 text-[#f8f4ef] hover:bg-[#0f1419]/80 hover:border-[#f8f4ef]/50 transition-all duration-500"
           >
             자세한 내용보기
             <ChevronDown className="w-3.5 h-3.5 ml-2" />
@@ -131,7 +131,7 @@ export default function HeroSection() {
         onClick={scrollToNext}
         className="hidden absolute bottom-5 md:bottom-8 left-1/2 -translate-x-1/2 flex-col items-center gap-1.5 md:gap-2 animate-bounce cursor-pointer bg-transparent border-none z-[200]"
       >
-        <span className="text-[#c9a96e]/40 text-[9px] md:text-[10px] tracking-widest uppercase">Scroll</span>
+        <span className="lbl text-[#c9a96e]/40 uppercase">Scroll</span>
         <ChevronDown className="w-3.5 md:w-4 h-3.5 md:h-4 text-[#c9a96e]/40" />
       </button>
 

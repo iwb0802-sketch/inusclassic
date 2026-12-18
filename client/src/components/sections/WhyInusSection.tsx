@@ -46,10 +46,9 @@ export default function WhyInusSection() {
       <div className="container max-w-5xl mx-auto">
         {/* Header */}
         <div className="fade-in-up text-center mb-10">
-          <p className="text-[#c9a96e] tracking-[0.2em] text-xs uppercase mb-3">Why INUS MUSIC</p>
+          <p className="lbl lbl-mb text-[#c9a96e] uppercase mb-3">Why INUS MUSIC</p>
           <h2
-            className="text-2xl md:text-3xl text-[#2c1810] mb-4"
-            style={{ fontFamily: "'Noto Serif KR', serif", fontWeight: 500 }}
+            className="t2 text-[#2c1810] mb-4"
           >
             이너스뮤직의 기준
           </h2>
@@ -66,20 +65,18 @@ export default function WhyInusSection() {
             >
               <div className="flex items-center gap-3 mb-3">
                 <span
-                  className="text-[#c9a96e]/30 text-3xl font-light leading-none"
-                  style={{ fontFamily: "'Playfair Display', serif" }}
+                  className="n1 text-[#c9a96e]/30"
                 >
                   {item.number}
                 </span>
                 <item.icon className="w-5 h-5 text-[#c9a96e]" strokeWidth={1.5} />
               </div>
               <h3
-                className="text-base text-[#2c1810] mb-2 font-medium leading-snug"
-                style={{ fontFamily: "'Noto Serif KR', serif" }}
+                className="t3 en text-[#2c1810] mb-2"
               >
                 {item.title}
               </h3>
-              <p className="text-[#2c1810]/60 text-sm leading-relaxed">{item.description}</p>
+              <p className="t7 text-[#2c1810]/60">{item.description}</p>
               <div className="absolute top-0 right-0 w-6 h-6 border-t border-r border-[#c9a96e]/30 group-hover:border-[#c9a96e]/60 transition-colors duration-500" />
             </div>
           ))}
@@ -95,7 +92,7 @@ export default function WhyInusSection() {
                   <div className="w-11 h-11 rounded-full border border-[#c9a96e]/30 flex items-center justify-center bg-[#c9a96e]/5">
                     <venue.icon className="w-[18px] h-[18px] text-[#c9a96e]" strokeWidth={1.5} />
                   </div>
-                  <span className="text-[#2c1810]/70 text-[11px] text-center leading-tight">{venue.label}</span>
+                  <span className="t7 text-[#2c1810]/70 text-center">{venue.label}</span>
                 </div>
               ))}
             </div>
@@ -105,14 +102,13 @@ export default function WhyInusSection() {
 
             {/* 메시지 */}
             <div className="text-center md:text-left">
-              <p className="text-[#c9a96e] text-[10px] tracking-wider uppercase mb-2">Recommendation</p>
+              <p className="t8 caps text-[#c9a96e] uppercase mb-2">Recommendation</p>
               <p
-                className="text-[#2c1810] text-base md:text-lg leading-relaxed mb-2"
-                style={{ fontFamily: "'Noto Serif KR', serif" }}
+                className="t5 text-[#2c1810] mb-2"
               >
                 예식의 격식과 안정적인 분위기를 중요하게 생각하신다면
               </p>
-              <p className="text-[#2c1810]/60 text-sm leading-relaxed">
+              <p className="t7 text-[#2c1810]/60">
                 격식과 섬세한 분위기를 원하는 예식에 어울리는 연주입니다.
               </p>
             </div>
@@ -122,10 +118,9 @@ export default function WhyInusSection() {
         {/* 안전 시스템 */}
         <div className="fade-in-up">
           <div className="text-center mb-6">
-            <p className="text-[#c9a96e] tracking-[0.2em] text-[10px] uppercase mb-2">Safety System</p>
+            <p className="lbl text-[#c9a96e] uppercase mb-2">Safety System</p>
             <p
-              className="text-[#2c1810] text-base md:text-lg"
-              style={{ fontFamily: "'Noto Serif KR', serif", fontWeight: 500 }}
+              className="t5 text-[#2c1810]"
             >
               예식 당일 걱정되는 부분, 시스템으로 대비합니다
             </p>
@@ -142,12 +137,11 @@ export default function WhyInusSection() {
                 </div>
                 <div>
                   <p
-                    className="text-[#2c1810] text-sm mb-1 font-medium"
-                    style={{ fontFamily: "'Noto Serif KR', serif" }}
+                    className="t7 text-[#2c1810] mb-1"
                   >
                     {item.title}
                   </p>
-                  <p className="text-[#2c1810]/60 text-xs leading-relaxed">{item.desc}</p>
+                  <p className="t7 text-[#2c1810]/60">{item.desc}</p>
                 </div>
               </div>
             ))}

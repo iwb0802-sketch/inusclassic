@@ -18,10 +18,9 @@ export default function ProcessSection() {
       <div className="container">
         {/* Process Header */}
         <div className="fade-in-up text-center mb-16">
-          <p className="text-[#c9a96e] tracking-[0.2em] text-xs uppercase mb-3">Process</p>
+          <p className="lbl lbl-mb text-[#c9a96e] uppercase mb-3">Process</p>
           <h2
-            className="text-2xl md:text-3xl text-[#2c1810] mb-4"
-            style={{ fontFamily: "'Noto Serif KR', serif", fontWeight: 500 }}
+            className="t2 text-[#2c1810] mb-4"
           >
             클래식 연주 진행 안내
           </h2>
@@ -39,13 +38,13 @@ export default function ProcessSection() {
                 <div className="w-16 h-16 mx-auto mb-4 rounded-full border border-[#c9a96e]/30 flex items-center justify-center bg-white group-hover:border-[#c9a96e]/60 transition-colors duration-300">
                   <step.icon className="w-6 h-6 text-[#c9a96e]" strokeWidth={1.5} />
                 </div>
-                <p className="text-[#c9a96e] text-[10px] tracking-wider mb-1" style={{ fontFamily: "'Playfair Display', serif" }}>
+                <p className="t7 text-[#c9a96e] mb-1">
                   {step.num}
                 </p>
-                <p className="text-[#2c1810] text-sm font-medium mb-1" style={{ fontFamily: "'Noto Serif KR', serif" }}>
+                <p className="t7 text-[#2c1810] mb-1">
                   {step.title}
                 </p>
-                <p className="text-[#2c1810]/50 text-xs leading-relaxed">{step.desc}</p>
+                <p className="t7 text-[#2c1810]/50">{step.desc}</p>
               </div>
             ))}
           </div>
@@ -70,14 +69,14 @@ export default function ProcessSection() {
                   {/* Content */}
                   <div className="flex-1">
                     <div className="flex items-baseline gap-2 mb-0.5">
-                      <span className="text-[#c9a96e] text-[10px] tracking-wider" style={{ fontFamily: "'Playfair Display', serif" }}>
+                      <span className="t7 text-[#c9a96e]">
                         {step.num}
                       </span>
-                      <p className="text-[#2c1810] text-sm font-medium" style={{ fontFamily: "'Noto Serif KR', serif" }}>
+                      <p className="t7 text-[#2c1810]">
                         {step.title}
                       </p>
                     </div>
-                    <p className="text-[#2c1810]/50 text-xs leading-relaxed">{step.desc}</p>
+                    <p className="t7 text-[#2c1810]/50">{step.desc}</p>
                   </div>
                 </div>
               ))}

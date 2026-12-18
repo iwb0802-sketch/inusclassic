@@ -13,10 +13,9 @@ export default function TrustSection() {
     <section id="trust" className="section-dark py-16 md:py-20">
       <div className="container max-w-4xl mx-auto">
         <div className="fade-in-up text-center mb-12">
-          <p className="text-[#c9a96e] tracking-[0.2em] text-xs uppercase mb-3">Trust & Experience</p>
+          <p className="lbl lbl-mb text-[#c9a96e] uppercase mb-3">Trust & Experience</p>
           <h2
-            className="text-xl md:text-2xl text-[#f8f4ef] mb-4"
-            style={{ fontFamily: "'Noto Serif KR', serif", fontWeight: 500 }}
+            className="t3 text-[#f8f4ef] mb-4"
           >
             신뢰할 수 있는 이유
           </h2>
@@ -35,13 +34,12 @@ export default function TrustSection() {
                 <div className="hidden md:block absolute right-0 top-1/2 -translate-y-1/2 w-px h-12 bg-[#c9a96e]/15" />
               )}
               <p
-                className="text-2xl md:text-3xl text-[#c9a96e] mb-3 font-semibold"
-                style={{ fontFamily: "'Playfair Display', serif" }}
+                className="n1 text-[#c9a96e] mb-3"
               >
                 {stat.number}
               </p>
-              <p className="text-[#f8f4ef]/80 text-sm mb-1">{stat.label}</p>
-              <p className="text-[#f8f4ef]/40 text-xs">{stat.sublabel}</p>
+              <p className="t7 text-[#f8f4ef]/80 mb-1">{stat.label}</p>
+              <p className="t7 text-[#f8f4ef]/65">{stat.sublabel}</p>
             </div>
           ))}
         </div>

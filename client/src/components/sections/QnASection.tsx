@@ -45,10 +45,9 @@ export default function QnASection() {
     <section id="qna" className="section-dark py-20 md:py-28">
       <div className="container max-w-3xl mx-auto">
         <div className="fade-in-up text-center mb-16">
-          <p className="text-[#c9a96e] tracking-[0.2em] text-xs uppercase mb-3">FAQ</p>
+          <p className="lbl lbl-mb text-[#c9a96e] uppercase mb-3">FAQ</p>
           <h2
-            className="text-2xl md:text-3xl text-[#f8f4ef] mb-4"
-            style={{ fontFamily: "'Noto Serif KR', serif", fontWeight: 500 }}
+            className="t2 text-[#f8f4ef] mb-4"
           >
             자주 묻는 질문
           </h2>
@@ -71,8 +70,8 @@ export default function QnASection() {
                     <item.icon className="w-4 h-4 text-[#c9a96e]" strokeWidth={1.5} />
                   </div>
                   <div>
-                    <span className="text-[#c9a96e] text-xs mr-2" style={{ fontFamily: "'Playfair Display', serif" }}>Q.</span>
-                    <span className="text-[#f8f4ef] text-sm md:text-base">{item.q}</span>
+                    <span className="t7 text-[#c9a96e] mr-2">Q.</span>
+                    <span className="t6 text-[#f8f4ef]">{item.q}</span>
                   </div>
                 </div>
                 <ChevronDown
@@ -90,16 +89,16 @@ export default function QnASection() {
                 <div className="px-6 pb-6 pl-[4.5rem]">
                   <div className="border-l-2 border-[#c9a96e]/30 pl-4">
                     {item.a.map((line, j) => (
-                      <p key={j} className={`text-[#f8f4ef]/70 text-sm leading-relaxed ${line === "" ? "h-3" : ""}`}>
+                      <p key={j} className={`t7 text-[#f8f4ef]/70 ${line === "" ? "h-3" : ""}`}>
                         {line}
                       </p>
                     ))}
                     {item.highlight && (
                       <div className="mt-5 p-4 bg-[#c9a96e]/5 border border-[#c9a96e]/20">
-                        <p className="text-[#c9a96e] text-sm font-semibold tracking-wider mb-1">
+                        <p className="t7 text-[#c9a96e] mb-1">
                           {item.highlight}
                         </p>
-                        <p className="text-[#f8f4ef]/50 text-xs">{item.highlightDesc}</p>
+                        <p className="t7 text-[#f8f4ef]/65">{item.highlightDesc}</p>
                       </div>
                     )}
                   </div>

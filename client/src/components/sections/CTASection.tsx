@@ -17,10 +17,9 @@ export default function CTASection() {
     <section id="quickmenu" className="section-dark py-16 md:py-20">
       <div className="container max-w-3xl mx-auto">
         <div className="fade-in-up text-center mb-8">
-          <p className="text-[#c9a96e] tracking-[0.2em] text-xs uppercase mb-3">Quick Menu</p>
+          <p className="lbl lbl-mb text-[#c9a96e] uppercase mb-3">Quick Menu</p>
           <h2
-            className="text-xl md:text-2xl text-[#f8f4ef] mb-4"
-            style={{ fontFamily: "'Noto Serif KR', serif", fontWeight: 500 }}
+            className="t3 text-[#f8f4ef] mb-4"
           >
             바로가기
           </h2>
@@ -38,7 +37,7 @@ export default function CTASection() {
               style={{ transitionDelay: `${i * 80}ms` }}
             >
               <btn.icon className="w-6 h-6 text-[#c9a96e] group-hover:scale-110 transition-transform duration-300" strokeWidth={1.5} />
-              <span className="text-[#f8f4ef]/80 text-sm text-center group-hover:text-[#f8f4ef] transition-colors">
+              <span className="t7 text-[#f8f4ef]/80 text-center group-hover:text-[#f8f4ef] transition-colors">
                 {btn.label}
               </span>
             </a>
@@ -51,7 +50,7 @@ export default function CTASection() {
             href="https://pf.kakao.com/_wxovaM/chat"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-3 px-10 py-4 bg-[#c9a96e] text-[#0f1419] font-medium text-sm tracking-wider hover:bg-[#e8d5a3] transition-colors duration-300"
+            className="b1 inline-flex items-center gap-3 px-10 py-4 bg-[#c9a96e] text-[#0f1419] hover:bg-[#e8d5a3] transition-colors duration-300"
           >
             <MessageCircle className="w-4 h-4" />
             카카오톡 상담

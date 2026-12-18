@@ -8,23 +8,21 @@ export default function CompositionSection() {
       <div className="container">
         <div className="fade-in-up max-w-2xl mx-auto">
           <div className="text-center mb-8">
-            <p className="text-[#c9a96e] tracking-[0.2em] text-xs uppercase mb-3">Complete Package</p>
+            <p className="lbl lbl-mb text-[#c9a96e] uppercase mb-3">Complete Package</p>
             <h2
-              className="text-2xl md:text-3xl text-[#2c1810] mb-4"
-              style={{ fontFamily: "'Noto Serif KR', serif", fontWeight: 500 }}
+              className="t2 text-[#2c1810] mb-4"
             >
               완성형 웨딩 패키지
             </h2>
             <div className="gold-divider w-16 mx-auto" />
           </div>
           <div className="p-8 md:p-10 border border-[#c9a96e]/20 bg-white text-center">
-            <p className="text-[#2c1810]/70 text-sm leading-relaxed mb-4">
+            <p className="t7 text-[#2c1810]/70 mb-4">
               사회 · 축가 · 연주 · 뮤지컬웨딩을<br />
               한 팀이 함께 준비합니다.
             </p>
             <p
-              className="text-[#2c1810] text-base leading-relaxed mb-4"
-              style={{ fontFamily: "'Noto Serif KR', serif" }}
+              className="t6 text-[#2c1810] mb-4"
             >
               각 식순이 자연스럽게 이어지도록<br />
               예식 전체의 흐름을 세심하게 설계합니다.
@@ -38,7 +36,7 @@ export default function CompositionSection() {
               href="https://www.inusmusic.com/package"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 mt-6 px-6 py-3 border border-[#c9a96e] text-[#c9a96e] hover:bg-[#c9a96e] hover:text-white transition-all duration-500 text-sm tracking-wider"
+              className="b1 inline-flex items-center gap-2 mt-6 px-6 py-3 border border-[#c9a96e] text-[#c9a96e] hover:bg-[#c9a96e] hover:text-white transition-all duration-500"
             >
               완성형 패키지 자세히 보기
             </a>

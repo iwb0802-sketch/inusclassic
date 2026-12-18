@@ -35,14 +35,13 @@ export default function IntroSection() {
 
           {/* Right: Content */}
           <div className="fade-in-up" style={{ transitionDelay: "200ms" }}>
-            <p className="text-[#c9a96e] tracking-[0.2em] text-xs uppercase mb-4">Classical Performance</p>
+            <p className="lbl lbl-mb text-[#c9a96e] uppercase mb-4">Classical Performance</p>
             <h2
-              className="text-2xl md:text-3xl text-[#f8f4ef] mb-6 leading-relaxed"
-              style={{ fontFamily: "'Noto Serif KR', serif", fontWeight: 500 }}
+              className="t2 text-[#f8f4ef] mb-6"
             >
               공간의 분위기를 섬세하게<br />채우는 클래식 연주
             </h2>
-            <p className="text-[#f8f4ef]/70 text-sm leading-relaxed mb-8">
+            <p className="t6 text-[#f8f4ef]/85 mb-8">
               화촉점화의 잔잔한 소품곡부터 행진의 힘 있는 곡까지, 식순마다 어울리는 곡과 편성으로 예식의 흐름을 이어 갑니다.
             </p>
 
@@ -52,13 +51,13 @@ export default function IntroSection() {
                   <div className="w-5 h-5 rounded-full border border-[#c9a96e]/50 flex items-center justify-center flex-shrink-0 mt-0.5">
                     <Check className="w-3 h-3 text-[#c9a96e]" />
                   </div>
-                  <span className="text-[#f8f4ef]/80 text-sm">{feature}</span>
+                  <span className="t7 text-[#f8f4ef]/80">{feature}</span>
                 </div>
               ))}
             </div>
 
             <div className="border-l-2 border-[#c9a96e]/40 pl-4">
-              <p className="text-[#f8f4ef]/60 text-xs leading-relaxed italic">
+              <p className="t7 text-[#f8f4ef]/65 italic">
                 2015년부터 4만 쌍 이상의 예식을 진행하며 쌓은 경험으로, 홀의 규모와 분위기에 맞춰 연주합니다.
               </p>
             </div>

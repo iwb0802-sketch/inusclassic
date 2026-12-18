@@ -63,10 +63,9 @@ export default function ProfileSection() {
       <div className="container">
         {/* Team Manager */}
         <div className="fade-in-up text-center mb-10">
-          <p className="text-[#c9a96e] tracking-[0.2em] text-xs uppercase mb-3">Classic Team Manager Profile</p>
+          <p className="lbl lbl-mb text-[#c9a96e] uppercase mb-3">Classic Team Manager Profile</p>
           <h2
-            className="text-2xl md:text-3xl text-[#f8f4ef] mb-4"
-            style={{ fontFamily: "'Noto Serif KR', serif", fontWeight: 500 }}
+            className="t2 text-[#f8f4ef] mb-4"
           >
             이너스뮤직 클래식팀장 프로필
           </h2>
@@ -86,17 +85,17 @@ export default function ProfileSection() {
               />
             </div>
 
-            <p className="text-[#c9a96e] text-sm tracking-wider mb-1" style={{ fontFamily: "'Playfair Display', serif" }}>
+            <p className="t7 text-[#c9a96e] mb-1">
               {teamManager.nameEn}
             </p>
-            <h3 className="text-[#f8f4ef] text-xl mb-1" style={{ fontFamily: "'Noto Serif KR', serif", fontWeight: 500 }}>
+            <h3 className="t3 en text-[#f8f4ef] mb-1">
               {teamManager.nameKr}
             </h3>
-            <p className="text-[#c9a96e]/60 text-xs mb-6">{teamManager.role}</p>
+            <p className="t7 text-[#c9a96e]/60 mb-6">{teamManager.role}</p>
 
             <div className="text-left max-w-xs mx-auto space-y-1.5 mb-5">
               {teamManager.credentials.map((cred, j) => (
-                <p key={j} className="text-[#f8f4ef]/60 text-xs">· {cred}</p>
+                <p key={j} className="t7 text-[#f8f4ef]/65">· {cred}</p>
               ))}
             </div>
 
@@ -105,10 +104,10 @@ export default function ProfileSection() {
 
         {/* Performers */}
         <div className="fade-in-up text-center mb-10">
-          <p className="text-[#c9a96e] tracking-[0.2em] text-xs uppercase mb-3">Classic Team Profile</p>
+          <p className="lbl lbl-mb text-[#c9a96e] uppercase mb-3">Classic Team Profile</p>
           <h2
-            className="text-2xl md:text-3xl text-[#f8f4ef] mb-5 break-keep"
-            style={{ fontFamily: "'Noto Serif KR', serif", fontWeight: 500, wordBreak: "keep-all" }}
+            className="t2 text-[#f8f4ef] mb-5 break-keep"
+            style={{ wordBreak: "keep-all" }}
           >
             이너스뮤직 클래식<br className="sm:hidden" /> 대표 연주자 라인업
           </h2>
@@ -116,12 +115,11 @@ export default function ProfileSection() {
           {/* 보유 연주자 규모 스탯 배지 */}
           <div className="inline-flex items-center gap-2.5 px-5 py-2.5 border border-[#c9a96e]/25 rounded-full bg-[#c9a96e]/5 mb-2">
             <span
-              className="text-[#c9a96e] text-lg md:text-xl font-semibold"
-              style={{ fontFamily: "'Playfair Display', serif" }}
+              className="t3 en text-[#c9a96e]"
             >
               100+
             </span>
-            <span className="text-[#f8f4ef]/70 text-xs md:text-sm tracking-wide">
+            <span className="t7 text-[#f8f4ef]/70">
               명의 검증된 클래식 연주자 보유
             </span>
           </div>
@@ -146,21 +144,21 @@ export default function ProfileSection() {
                 />
               </div>
 
-              <p className="text-[#c9a96e] text-xs tracking-wider mb-1" style={{ fontFamily: "'Playfair Display', serif" }}>
+              <p className="t7 text-[#c9a96e] mb-1">
                 {profile.nameEn}
               </p>
-              <p className="text-[#f8f4ef]/50 text-[10px] mb-2">{profile.instrumentKr}</p>
+              <p className="t7 text-[#f8f4ef]/65 mb-2">{profile.instrumentKr}</p>
 
-              <h3 className="text-[#f8f4ef] text-lg mb-1" style={{ fontFamily: "'Noto Serif KR', serif", fontWeight: 500 }}>
+              <h3 className="t3 en text-[#f8f4ef] mb-1">
                 {profile.nameKr}
               </h3>
-              <p className="text-[#c9a96e]/60 text-xs mb-5" style={{ fontFamily: "'Playfair Display', serif" }}>
+              <p className="t7 text-[#c9a96e]/60 mb-5">
                 {profile.instrument}
               </p>
 
               <div className="text-left space-y-1.5 mb-4">
                 {profile.credentials.map((cred, j) => (
-                  <p key={j} className="text-[#f8f4ef]/60 text-xs break-keep" style={{ wordBreak: "keep-all" }}>· {cred}</p>
+                  <p key={j} className="t7 text-[#f8f4ef]/65 break-keep" style={{ wordBreak: "keep-all" }}>· {cred}</p>
                 ))}
               </div>
 
@@ -169,7 +167,7 @@ export default function ProfileSection() {
         </div>
 
         {/* 100인 이상 보유 안내 문장 */}
-        <p className="fade-in-up text-center text-[#f8f4ef]/50 text-xs md:text-sm max-w-2xl mx-auto mt-8 leading-relaxed break-keep" style={{ wordBreak: "keep-all" }}>
+        <p className="t7 fade-in-up text-center text-[#f8f4ef]/65 max-w-2xl mx-auto mt-8 break-keep" style={{ wordBreak: "keep-all" }}>
           위 프로필은 이너스뮤직 클래식팀의 대표 연주자입니다. 첼로·바이올린·피아노·플룻 등 편성별로{" "}
           <span className="text-[#c9a96e]">검증된 100인 이상의 연주자 풀</span>을 보유하고 있으며, 예식 인원과 편성 규모에 맞춰 최적의 연주자를 배정합니다.
         </p>

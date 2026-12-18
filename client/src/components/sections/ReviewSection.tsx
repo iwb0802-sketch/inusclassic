@@ -36,17 +36,16 @@ export default function ReviewSection() {
     <section id="reviews" className="section-light py-20 md:py-28">
       <div className="container">
         <div className="fade-in-up text-center mb-12">
-          <p className="text-[#c9a96e] tracking-[0.2em] text-xs uppercase mb-3">Real Reviews</p>
+          <p className="lbl lbl-mb text-[#c9a96e] uppercase mb-3">Real Reviews</p>
           <h2
-            className="text-2xl md:text-3xl text-[#2c1810] mb-2"
-            style={{ fontFamily: "'Noto Serif KR', serif", fontWeight: 500 }}
+            className="t2 en text-[#2c1810] mb-2"
           >
             Real Moments. Real Reviews.
           </h2>
-          <p className="text-[#2c1810]/50 text-sm mt-2" style={{ fontFamily: "'Playfair Display', serif" }}>
+          <p className="t7 text-[#2c1810]/50 mt-2">
             INUS MUSIC Classical Performance Archive
           </p>
-          <p className="text-[#2c1810]/60 text-sm mt-3 break-keep" style={{ wordBreak: "keep-all" }}>
+          <p className="t7 text-[#2c1810]/60 mt-3 break-keep" style={{ wordBreak: "keep-all" }}>
             이너스뮤직 누적 후기&nbsp;5,000+ 중 일부를 소개합니다
           </p>
           <div className="gold-divider w-16 mx-auto mt-6" />
@@ -111,14 +110,14 @@ export default function ReviewSection() {
         <div className="fade-in-up text-center mt-10 space-y-5" style={{ transitionDelay: "200ms" }}>
           <div className="inline-flex items-center gap-2 text-[#c9a96e]">
             <Star className="w-4 h-4 fill-[#c9a96e]" />
-            <span className="text-sm font-medium">웨딩 연주 평점 5.0</span>
+            <span className="t7">웨딩 연주 평점 5.0</span>
           </div>
           <div>
             <a
               href="http://musicin.godohosting.com/bbs/board.php?bo_table=forum"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3 border border-[#c9a96e] text-[#c9a96e] hover:bg-[#c9a96e] hover:text-white transition-all duration-500 text-sm tracking-wider"
+              className="b1 inline-flex items-center gap-2 px-6 py-3 border border-[#c9a96e] text-[#c9a96e] hover:bg-[#c9a96e] hover:text-white transition-all duration-500"
             >
               실제 고객 후기 전체보기
               <ExternalLink className="w-3.5 h-3.5" />

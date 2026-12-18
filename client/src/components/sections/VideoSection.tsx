@@ -20,7 +20,7 @@ const venueTheme: VenueVideoTheme = {
   cardBg: "rgba(255,255,255,0.025)",
   border: "rgba(201,169,110,0.16)",
   borderHover: "rgba(201,169,110,0.42)",
-  serif: "'Noto Serif KR', serif",
+  serif: "var(--font-serif-kr)",
   radius: "0px",
   tint: "rgba(14,16,24,0.6)",
 };
@@ -30,14 +30,13 @@ export default function VideoSection() {
     <section id="videos" className="section-dark py-20 md:py-28">
       <div className="container">
         <div className="fade-in-up text-center mb-16">
-          <p className="text-[#c9a96e] tracking-[0.2em] text-xs uppercase mb-3">Performance Video</p>
+          <p className="lbl lbl-mb text-[#c9a96e] uppercase mb-3">Performance Video</p>
           <h2
-            className="text-2xl md:text-3xl text-[#f8f4ef] mb-4"
-            style={{ fontFamily: "'Noto Serif KR', serif", fontWeight: 500 }}
+            className="t2 text-[#f8f4ef] mb-4"
           >
             연주 영상
           </h2>
-          <p className="text-[#f8f4ef]/50 text-sm">실제 예식 현장의 연주를 확인하세요</p>
+          <p className="t7 text-[#f8f4ef]/65">실제 예식 현장의 연주를 확인하세요</p>
           <div className="gold-divider w-16 mx-auto mt-6" />
         </div>
 

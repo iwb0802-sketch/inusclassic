@@ -50,15 +50,14 @@ export default function QuickNav() {
         className={`flex flex-col overflow-hidden transition-all duration-500 ease-in-out ${
           open ? "w-24 opacity-100" : "w-0 opacity-0"
         }`}
-        style={{ fontFamily: "'Noto Serif KR', serif" }}
+        style={{ fontFamily: "var(--font-serif-kr)" }}
       >
         <div className="bg-[#1a0f07]/95 backdrop-blur-md border border-[#c9a96e]/20 border-r-0 shadow-2xl shadow-black/40 py-2">
           {navItems.map((item) => (
             <button
               key={item.id}
               onClick={() => scrollTo(item.id)}
-              className={`w-full text-left px-4 py-2.5 text-xs tracking-wide transition-all duration-200 whitespace-nowrap
-                text-[#f8f4ef]/60 hover:text-[#f8f4ef] hover:bg-white/5`}
+              className={`t8 w-full text-left px-4 py-2.5 transition-all duration-200 whitespace-nowrap text-[#f8f4ef]/65 hover:text-[#f8f4ef] hover:bg-white/5`}
             >
               {item.label}
             </button>
@@ -81,13 +80,9 @@ export default function QuickNav() {
       >
         {/* 세로 텍스트 */}
         <span
-          className="text-[#c9a96e]/60 group-hover:text-[#c9a96e] transition-colors duration-300"
+          className="t7 text-[#c9a96e]/60 group-hover:text-[#c9a96e] transition-colors duration-300"
           style={{
-            fontSize: "9px",
-            letterSpacing: "0.15em",
-            writingMode: "vertical-rl",
-            textOrientation: "mixed",
-            fontFamily: "'Noto Serif KR', serif",
+            writingMode: "vertical-rl", textOrientation: "mixed",
           }}
         >
           MENU

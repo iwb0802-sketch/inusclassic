@@ -156,7 +156,7 @@ export default function NavigationMenu() {
           >
             <p
               className="text-[#c9a96e] text-xs tracking-[0.4em] uppercase text-center"
-              style={{ fontFamily: "'Playfair Display', serif" }}
+              style={{ fontFamily: "var(--font-display-en)" }}
             >
               INUSMUSIC
             </p>
@@ -182,13 +182,9 @@ export default function NavigationMenu() {
                       }}
                     >
                       <span
-                        className={`text-lg tracking-[0.15em] transition-colors duration-300 ${
-                          serviceDropdownOpen ? "text-[#c9a96e]" : "text-[#f8f4ef]/80 group-hover:text-[#c9a96e]"
+                        className={`t3 en transition-colors duration-300 ${
+                          serviceDropdownOpen ? "text-[#c9a96e]" : "text-[#f8f4ef]/85 group-hover:text-[#c9a96e]"
                         }`}
-                        style={{
-                          fontFamily: "'Noto Serif KR', serif",
-                          fontWeight: 300,
-                        }}
                       >
                         {item.label}
                       </span>
@@ -230,15 +226,11 @@ export default function NavigationMenu() {
                             onClick={() => setIsOpen(false)}
                           >
                             <span
-                              className="inline-flex items-center gap-1.5 text-[#f8f4ef]/60 text-sm tracking-[0.12em] group-hover:text-[#c9a96e] transition-colors duration-300"
-                              style={{
-                                fontFamily: "'Noto Serif KR', serif",
-                                fontWeight: 300,
-                              }}
+                              className="t7 inline-flex items-center gap-1.5 text-[#f8f4ef]/65 group-hover:text-[#c9a96e] transition-colors duration-300"
                             >
                               {svc.label}
                               {svc.isNew && (
-                                <span className="text-[9px] font-bold px-1.5 py-0.5 rounded-full bg-[#c9a96e] text-[#1a1207] leading-none tracking-normal" style={{ fontFamily: "sans-serif" }}>
+                                <span className="t8 px-1.5 py-0.5 rounded-full bg-[#c9a96e] text-[#1a1207]">
                                   NEW
                                 </span>
                               )}
@@ -261,11 +253,7 @@ export default function NavigationMenu() {
                     }}
                   >
                     <span
-                      className="text-[#f8f4ef]/80 text-lg tracking-[0.15em] group-hover:text-[#c9a96e] transition-colors duration-300"
-                      style={{
-                        fontFamily: "'Noto Serif KR', serif",
-                        fontWeight: 300,
-                      }}
+                      className="t3 en text-[#f8f4ef]/85 group-hover:text-[#c9a96e] transition-colors duration-300"
                     >
                       {item.label}
                     </span>
@@ -287,7 +275,7 @@ export default function NavigationMenu() {
               href="https://pf.kakao.com/_wxovaM/chat"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[#c9a96e]/60 text-[11px] tracking-[0.2em] uppercase hover:text-[#c9a96e] transition-colors duration-300"
+              className="b2 text-[#c9a96e]/60 uppercase hover:text-[#c9a96e] transition-colors duration-300"
             >
               카카오톡 상담
             </a>
