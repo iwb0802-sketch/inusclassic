@@ -2,6 +2,19 @@
  * Design: Dark section with gold accent numbers
  * Trust indicators: Since 2015, 1000+ reviews, 40000+ weddings
  */
+/* 실적 숫자: 숫자 / 한글 단위 / 기호(+, %) 분리 표기 */
+function StatText({ value }: { value: string }) {
+  const m = value.match(/^([\d.,]+)([가-힣]*)([+%]*)$/);
+  if (!m) return <>{value}</>;
+  return (
+    <>
+      {m[1]}
+      {m[2] && <span className="stat-unit">{m[2]}</span>}
+      {m[3] && <span className="stat-sym">{m[3]}</span>}
+    </>
+  );
+}
+
 export default function TrustSection() {
   const stats = [
     { number: "SINCE 2015", label: "10년 이상 축적된", sublabel: "웨딩 진행 경험" },
@@ -34,12 +47,12 @@ export default function TrustSection() {
                 <div className="hidden md:block absolute right-0 top-1/2 -translate-y-1/2 w-px h-12 bg-[#c9a96e]/15" />
               )}
               <p
-                className="n1 text-[#c9a96e] mb-3"
+                className="stat stat--jz text-[#c9a96e] mb-3"
               >
-                {stat.number}
+                <StatText value={stat.number} />
               </p>
-              <p className="t7 text-[#f8f4ef]/80 mb-1">{stat.label}</p>
-              <p className="t7 text-[#f8f4ef]/65">{stat.sublabel}</p>
+              <p className="stat-lbl text-[#f8f4ef]/80 mb-1">{stat.label}</p>
+              <p className="stat-lbl text-[#f8f4ef]/65">{stat.sublabel}</p>
             </div>
           ))}
         </div>
