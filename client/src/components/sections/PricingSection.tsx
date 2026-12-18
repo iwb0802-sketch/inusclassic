@@ -323,7 +323,7 @@ export default function PricingSection() {
               <div className="t7 grid grid-cols-[1.25fr_1fr_1fr] gap-x-3 pb-3 border-b border-[#c9a96e]/30 text-[#c9a96e]">
                 <span>추가 악기</span>
                 <span className="text-right">본식 추가 금액</span>
-                <span className="text-right">2부 추가 진행 시</span>
+                <span className="text-right">2부 추가 시</span>
               </div>
               <div className="grid grid-cols-[1.25fr_1fr_1fr] gap-x-3 items-center py-4">
                 <span className="t7 text-[#f8f4ef]/80 break-keep">트럼펫 연주자 1인</span>

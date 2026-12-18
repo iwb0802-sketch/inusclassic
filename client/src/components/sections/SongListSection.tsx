@@ -212,7 +212,7 @@ export default function SongListSection() {
                   className="flex items-start gap-3 py-2.5 border-b border-[#c9a96e]/10"
                 >
                   <span
-                    className="t7 text-[#c9a96e]/40 mt-1 shrink-0 w-4 text-right"
+                    className="t7 text-[#c9a96e]/80 mt-1 shrink-0 min-w-[24px] whitespace-nowrap text-right"
                   >
                     {String(i + 1).padStart(2, "0")}
                   </span>

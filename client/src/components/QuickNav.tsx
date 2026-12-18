@@ -41,7 +41,7 @@ export default function QuickNav() {
 
   return (
     <div
-      className={`fixed right-0 top-1/2 -translate-y-1/2 z-50 flex items-center transition-all duration-500 ${
+      className={`inus-quicknav fixed right-0 top-1/2 -translate-y-1/2 z-50 flex items-center transition-all duration-500 ${
         visible ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
       }`}
     >

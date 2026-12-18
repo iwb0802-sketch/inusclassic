@@ -9,7 +9,7 @@ const venueVideos: VenueVideo[] = [
   { id: "dSX94mvOqGI", orientation: "landscape", venue: "조선팰리스", scene: "행진곡", ensemble: "피아노 4중주", song: "\u201CHave a Nice Day\u201D" },
   { id: "fGsZB_SS9ZA", orientation: "portrait", venue: "콘래드 서울", scene: "신랑 입장", ensemble: "피아노 4중주", song: "\u201CDeparture\u201D (GOOD LUCK!! OST)" },
   { id: "G2A2M9HtpuM", orientation: "portrait", venue: "엘타워", scene: "식전 연주", ensemble: "피아노 5중주(트럼펫 포함)", song: "\u201CYou\u2019ve Got a Friend in Me\u201D (Toy Story OST)" },
-  { id: "bjFJhq_bJfw", orientation: "landscape", venue: "그랜드 인터컨티넨탈 서울 파르나스", scene: "화촉 점화", ensemble: "피아노 5중주", song: "\u3008유생들의 나날\u3009" },
+  { id: "bjFJhq_bJfw", orientation: "landscape", venue: "그랜드 인터컨티넨탈 서울 파르나스", scene: "화촉점화", ensemble: "피아노 5중주", song: "\u3008유생들의 나날\u3009" },
   { id: "AKXF7i9nbYU", orientation: "portrait", venue: "서울드래곤시티", scene: "신부 입장", ensemble: "피아노 3중주", song: "\u201CWagner Bridal Chorus\u201D" },
 ];
 

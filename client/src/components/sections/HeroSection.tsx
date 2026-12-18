@@ -98,7 +98,7 @@ export default function HeroSection() {
         </h1>
 
         {/* Subtitle - 줄바꿈 지정 */}
-        <p className="t5 text-[#f8f4ef]/85 max-w-xl mb-6 md:mb-7 text-center" style={{ textShadow: '0 1px 8px rgba(0,0,0,0.4)' }}>
+        <p className="t5 text-[#f8f4ef]/85 max-w-xl mb-6 md:mb-7 text-center px-1 md:px-0" style={{ textShadow: '0 1px 8px rgba(0,0,0,0.4)' }}>
           식전 연주부터 행진까지,<br />
           공간과 예식의 흐름에 맞춰 편성과 선곡을 설계합니다.
         </p>
