@@ -6,6 +6,7 @@
 import { useMemo } from "react";
 import { ChevronDown } from "lucide-react";
 import HeroProof from "@/components/brand/HeroProof";
+import BrandLogo from "@/components/brand/BrandLogo";
 
 export default function HeroSection() {
   // 렌더마다 위치가 바뀌지 않도록 한 번만 생성
@@ -73,12 +74,7 @@ export default function HeroSection() {
         <div className="mb-5 md:mb-6">
           <div className="flex items-center justify-center gap-4 mb-3">
             <div className="w-10 md:w-12 h-px bg-[rgba(240,239,233,0.10)]" />
-            <span
-              className="text-[#c9a96e] text-xs tracking-[0.4em] uppercase"
-              style={{ fontFamily: "var(--font-display-en)" }}
-            >
-              INUSMUSIC
-            </span>
+            <BrandLogo className="h-4" onPhoto />
             <div className="w-10 md:w-12 h-px bg-[rgba(240,239,233,0.10)]" />
           </div>
           <p className="lbl text-[#F0EFE9]/65 uppercase">

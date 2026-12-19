@@ -7,9 +7,9 @@ import { Send, X, Bot, Sparkles, ChevronDown } from "lucide-react";
 
 const C = {
   bg: "#0D0E12",
-  bgCard: "#141519",
+  bgCard: "#16171C",
   bgMid: "#1A1B20",
-  border: "#2A2B32",
+  border: "rgba(240,239,233,0.10)",
   mint: "#5BBCB4",
   gold: "#C9A96E",
   textMain: "#F0EFE9",
