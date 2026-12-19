@@ -22,11 +22,14 @@ export default function IntroSection() {
           <div className="fade-in-up relative">
             <div className="relative overflow-hidden">
               <img
-                src="/images/violin-closeup.webp"
-                alt="Violin performance at wedding"
-                className="w-full h-[500px] object-cover"
+                src="/images/classic-live-trio-1800.webp"
+                srcSet="/images/classic-live-trio-900.webp 900w, /images/classic-live-trio-1800.webp 1800w"
+                sizes="(min-width: 1024px) 560px, 100vw"
+                width={1800}
+                height={1168}
+                alt="웨딩 현장에서 연주하는 이너스뮤직 클래식 3중주"
+                className="w-full aspect-[3/2] object-cover object-center"
               />
-              <div className="absolute inset-0 bg-gradient-to-r from-transparent to-[#0D0E12]/30" />
             </div>
             {/* Decorative frame */}
             <div className="absolute -top-4 -left-4 w-24 h-24 border-t-2 border-l-2 border-[rgba(240,239,233,0.10)]" />
