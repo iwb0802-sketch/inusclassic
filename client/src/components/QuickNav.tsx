@@ -52,12 +52,12 @@ export default function QuickNav() {
         }`}
         style={{ fontFamily: "var(--font-serif-kr)" }}
       >
-        <div className="bg-[#1a0f07]/95 backdrop-blur-md border border-[#c9a96e]/20 border-r-0 shadow-2xl shadow-black/40 py-2">
+        <div className="bg-[#0D0E12]/95  border border-[rgba(240,239,233,0.10)] border-r-0 shadow-[0_8px_24px_rgba(0,0,0,0.25)]  py-2">
           {navItems.map((item) => (
             <button
               key={item.id}
               onClick={() => scrollTo(item.id)}
-              className={`t8 w-full text-left px-4 py-2.5 transition-all duration-200 whitespace-nowrap text-[#f8f4ef]/65 hover:text-[#f8f4ef] hover:bg-white/5`}
+              className={`t8 w-full text-left px-4 py-2.5 transition-all duration-200 whitespace-nowrap text-[#F0EFE9]/65 hover:text-[#F0EFE9] hover:bg-white/5`}
             >
               {item.label}
             </button>
@@ -69,9 +69,9 @@ export default function QuickNav() {
       <button
         onClick={() => setOpen((v) => !v)}
         className={`flex flex-col items-center justify-center gap-1 px-1.5 py-5
-          bg-[#1a0f07]/70 backdrop-blur-sm border border-[#c9a96e]/20
-          hover:bg-[#1a0f07]/90 hover:border-[#c9a96e]/40
-          transition-all duration-300 shadow-lg shadow-black/30 group`}
+          bg-[#0D0E12]/70  border border-[rgba(240,239,233,0.10)]
+          hover:bg-[#0D0E12]/90 hover:border-[#5BBCB4]/40
+          transition-all duration-300 shadow-[0_8px_24px_rgba(0,0,0,0.25)]  group`}
         aria-label="퀵 메뉴"
         style={{
           borderRight: "none",
@@ -80,7 +80,7 @@ export default function QuickNav() {
       >
         {/* 세로 텍스트 */}
         <span
-          className="t7 text-[#c9a96e]/60 group-hover:text-[#c9a96e] transition-colors duration-300"
+          className="t7 text-[#5BBCB4]/60 group-hover:text-[#5BBCB4] transition-colors duration-300"
           style={{
             writingMode: "vertical-rl", textOrientation: "mixed",
           }}
@@ -88,7 +88,7 @@ export default function QuickNav() {
           MENU
         </span>
         {/* 화살표 */}
-        <div className="text-[#c9a96e]/50 group-hover:text-[#c9a96e]/80 transition-colors duration-300 mt-1">
+        <div className="text-[#5BBCB4]/50 group-hover:text-[#5BBCB4]/80 transition-colors duration-300 mt-1">
           {open ? (
             <ChevronRight className="w-3 h-3" strokeWidth={1.5} />
           ) : (

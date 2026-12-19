@@ -147,11 +147,11 @@ export default function SongListSection() {
             Song List
           </p>
           <h2
-            className="t2 text-[#2c1810] mb-4"
+            className="t2 text-[#1C1B19] mb-4"
           >
             클래식 곡 리스트
           </h2>
-          <p className="t7 text-[#2c1810]/50 max-w-md mx-auto">
+          <p className="t7 text-[#1C1B19]/50 max-w-md mx-auto">
             아래 곡 외에도{" "}
             <br className="sm:hidden" />
             원하시는 곡으로 연주할 수 있습니다.
@@ -163,10 +163,10 @@ export default function SongListSection() {
         <div className="fade-in-up max-w-4xl mx-auto mb-6">
           <button
             onClick={() => setSongListOpen(!songListOpen)}
-            className="w-full flex items-center justify-center gap-3 py-4 border border-[#c9a96e]/30 hover:border-[#c9a96e]/60 transition-all duration-300 bg-white/50"
+            className="w-full flex items-center justify-center gap-3 py-4 border border-[#DED9CE] hover:border-[#5BBCB4]/60 transition-all duration-300 bg-white/50"
           >
             <Music className="w-4 h-4 text-[#c9a96e]" strokeWidth={1.5} />
-            <span className="t7 text-[#2c1810]">
+            <span className="t7 text-[#1C1B19]">
               {songListOpen ? "곡 리스트 닫기" : "클래식 곡 리스트 보기"}
             </span>
             <ChevronDown
@@ -192,11 +192,11 @@ export default function SongListSection() {
                   style={{
                     background:
                       activeTab === i
-                        ? "linear-gradient(135deg, #c9a96e, #a68b4b)"
-                        : "transparent", color: activeTab === i ? "#fff" : "#2c1810", border:
+                        ? "#5BBCB4"
+                        : "transparent", color: activeTab === i ? "#0D0E12" : "#1C1B19", border:
                       activeTab === i
                         ? "1px solid transparent"
-                        : "1px solid rgba(201,169,110,0.3)",
+                        : "1px solid rgb(222,217,206)",
                   }}
                 >
                   {key}
@@ -209,14 +209,14 @@ export default function SongListSection() {
               {songData[tabKeys[activeTab]].map((song, i) => (
                 <div
                   key={i}
-                  className="flex items-start gap-3 py-2.5 border-b border-[#c9a96e]/10"
+                  className="flex items-start gap-3 py-2.5 border-b border-[#DED9CE]"
                 >
                   <span
                     className="t7 text-[#c9a96e]/80 mt-1 shrink-0 min-w-[24px] whitespace-nowrap text-right"
                   >
                     {String(i + 1).padStart(2, "0")}
                   </span>
-                  <span className="t7 text-[#2c1810]/80">
+                  <span className="t7 text-[#1C1B19]/80">
                     {song}
                   </span>
                 </div>
@@ -231,11 +231,11 @@ export default function SongListSection() {
             Performance Order
           </p>
           <h2
-            className="t2 text-[#2c1810] mb-4"
+            className="t2 text-[#1C1B19] mb-4"
           >
             연주순서 안내
           </h2>
-          <p className="t7 text-[#2c1810]/50 max-w-sm mx-auto">
+          <p className="t7 text-[#1C1B19]/50 max-w-sm mx-auto">
             아래는 일반적인 식순입니다.
             <br className="sm:hidden" />
             {" "}예식장 식순이 다르면
@@ -249,10 +249,10 @@ export default function SongListSection() {
         <div className="fade-in-up max-w-3xl mx-auto mb-6">
           <button
             onClick={() => setOrderOpen(!orderOpen)}
-            className="w-full flex items-center justify-center gap-3 py-4 border border-[#c9a96e]/30 hover:border-[#c9a96e]/60 transition-all duration-300 bg-white/50"
+            className="w-full flex items-center justify-center gap-3 py-4 border border-[#DED9CE] hover:border-[#5BBCB4]/60 transition-all duration-300 bg-white/50"
           >
             <ListOrdered className="w-4 h-4 text-[#c9a96e]" strokeWidth={1.5} />
-            <span className="t7 text-[#2c1810]">
+            <span className="t7 text-[#1C1B19]">
               {orderOpen ? "연주순서 닫기" : "전체 연주순서 보기"}
             </span>
             <ChevronDown
@@ -270,7 +270,7 @@ export default function SongListSection() {
           <div className="fade-in-up max-w-3xl mx-auto">
             <div className="relative">
               {/* Vertical line */}
-              <div className="absolute left-[23px] md:left-[27px] top-0 bottom-0 w-px bg-gradient-to-b from-[#c9a96e]/40 via-[#c9a96e]/20 to-transparent" />
+              <div className="absolute left-[23px] md:left-[27px] top-0 bottom-0 w-px     bg-[#DED9CE]" />
 
               <div className="space-y-0">
                 {performanceOrder.map((item, i) => (
@@ -278,10 +278,10 @@ export default function SongListSection() {
                     {/* Dot */}
                     <div className="relative z-10 shrink-0">
                       <div
-                        className="w-[48px] h-[48px] md:w-[56px] md:h-[56px] flex items-center justify-center border transition-all duration-300 group-hover:border-[#c9a96e] group-hover:bg-[#c9a96e]/5"
+                        className="w-[48px] h-[48px] md:w-[56px] md:h-[56px] flex items-center justify-center border transition-all duration-300 group-hover:border-[#5BBCB4] group-hover:bg-[#5BBCB4]/10"
                         style={{
-                          borderColor: "rgba(201,169,110,0.25)",
-                          background: i === 0 ? "rgba(201,169,110,0.08)" : "rgba(250,246,240,0.9)",
+                          borderColor: "rgb(222,217,206)",
+                          background: i === 0 ? "rgba(91,188,180,0.10)" : "#FFFFFF",
                         }}
                       >
                         <span
@@ -295,11 +295,11 @@ export default function SongListSection() {
                     {/* Content */}
                     <div className="pt-2 md:pt-3">
                       <h4
-                        className="t3 en text-[#2c1810] mb-1.5"
+                        className="t3 en text-[#1C1B19] mb-1.5"
                       >
                         {item.title}
                       </h4>
-                      <p className="t7 text-[#2c1810]/50 max-w-md">
+                      <p className="t7 text-[#1C1B19]/50 max-w-md">
                         {item.desc}
                       </p>
                     </div>

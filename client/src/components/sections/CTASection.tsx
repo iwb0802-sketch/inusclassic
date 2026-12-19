@@ -19,7 +19,7 @@ export default function CTASection() {
         <div className="fade-in-up text-center mb-8">
           <p className="lbl lbl-mb text-[#c9a96e] uppercase mb-3">Quick Menu</p>
           <h2
-            className="t3 text-[#f8f4ef] mb-4"
+            className="t3 text-[#F0EFE9] mb-4"
           >
             바로가기
           </h2>
@@ -33,11 +33,11 @@ export default function CTASection() {
               href={btn.href}
               target={btn.external ? "_blank" : undefined}
               rel={btn.external ? "noopener noreferrer" : undefined}
-              className="fade-in-up group flex flex-col items-center justify-center gap-2.5 py-6 border border-[#c9a96e]/15 hover:border-[#c9a96e]/50 hover:bg-[#c9a96e]/5 transition-all duration-300"
+              className="fade-in-up group flex flex-col items-center justify-center gap-2.5 py-6 border border-[rgba(240,239,233,0.10)] hover:border-[#5BBCB4]/50 hover:bg-[#5BBCB4]/10 transition-all duration-300"
               style={{ transitionDelay: `${i * 80}ms` }}
             >
-              <btn.icon className="w-6 h-6 text-[#c9a96e] group-hover:scale-110 transition-transform duration-300" strokeWidth={1.5} />
-              <span className="t7 text-[#f8f4ef]/80 text-center group-hover:text-[#f8f4ef] transition-colors">
+              <btn.icon className="w-6 h-6 text-[#5BBCB4] group-hover:scale-110 transition-transform duration-300" strokeWidth={1.5} />
+              <span className="t7 text-[#F0EFE9]/80 text-center group-hover:text-[#F0EFE9] transition-colors">
                 {btn.label}
               </span>
             </a>
@@ -50,7 +50,7 @@ export default function CTASection() {
             href="https://pf.kakao.com/_wxovaM/chat"
             target="_blank"
             rel="noopener noreferrer"
-            className="b1 inline-flex items-center gap-3 px-10 py-4 bg-[#c9a96e] text-[#0f1419] hover:bg-[#e8d5a3] transition-colors duration-300"
+            className="b1 inline-flex items-center gap-3 px-10 py-4 bg-[#5BBCB4] text-[#0D0E12] hover:bg-[#5BBCB4]/85 transition-colors duration-300"
           >
             <MessageCircle className="w-4 h-4" />
             카카오톡 상담

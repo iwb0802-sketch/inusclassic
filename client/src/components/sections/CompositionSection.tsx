@@ -10,33 +10,33 @@ export default function CompositionSection() {
           <div className="text-center mb-8">
             <p className="lbl lbl-mb text-[#c9a96e] uppercase mb-3">Complete Package</p>
             <h2
-              className="t2 text-[#2c1810] mb-4"
+              className="t2 text-[#1C1B19] mb-4"
             >
               완성형 웨딩 패키지
             </h2>
             <div className="gold-divider w-16 mx-auto" />
           </div>
-          <div className="p-8 md:p-10 border border-[#c9a96e]/20 bg-white text-center">
-            <p className="t7 text-[#2c1810]/70 mb-4">
+          <div className="p-8 md:p-10 border border-[#DED9CE] bg-white text-center">
+            <p className="t7 text-[#1C1B19]/70 mb-4">
               사회 · 축가 · 연주 · 뮤지컬웨딩을<br />
               한 팀이 함께 준비합니다.
             </p>
             <p
-              className="t6 text-[#2c1810] mb-4"
+              className="t6 text-[#1C1B19] mb-4"
             >
               각 식순이 자연스럽게 이어지도록<br />
               예식 전체의 흐름을 세심하게 설계합니다.
             </p>
             <div className="flex items-center justify-center gap-3 mt-6">
-              <div className="w-8 h-px bg-[#c9a96e]/40" />
-              <div className="w-2 h-2 rotate-45 border border-[#c9a96e]/60" />
-              <div className="w-8 h-px bg-[#c9a96e]/40" />
+              <div className="w-8 h-px bg-[rgba(240,239,233,0.10)]" />
+              <div className="w-2 h-2 rotate-45 border border-[#DED9CE]" />
+              <div className="w-8 h-px bg-[rgba(240,239,233,0.10)]" />
             </div>
             <a
               href="https://www.inusmusic.com/package"
               target="_blank"
               rel="noopener noreferrer"
-              className="b1 inline-flex items-center gap-2 mt-6 px-6 py-3 border border-[#c9a96e] text-[#c9a96e] hover:bg-[#c9a96e] hover:text-white transition-all duration-500"
+              className="b1 inline-flex items-center gap-2 mt-6 px-6 py-3 border border-[#DED9CE] text-[#c9a96e] hover:bg-[#c9a96e] hover:text-white transition-all duration-500"
             >
               완성형 패키지 자세히 보기
             </a>

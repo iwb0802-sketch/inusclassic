@@ -100,8 +100,8 @@ export default function NavigationMenu() {
           isOpen
             ? "bg-transparent border-transparent"
             : scrolled
-              ? "bg-[#2c1810]/80 backdrop-blur-sm border-[1.5px] border-[#c9a96e]/40"
-              : "bg-[#0f1419]/50 backdrop-blur-sm border-[1.5px] border-[#c9a96e]/30"
+              ? "bg-[#16171C]/80 backdrop-blur-sm border-[1.5px] border-[rgba(240,239,233,0.10)]"
+              : "bg-[#0D0E12]/50 backdrop-blur-sm border-[1.5px] border-[rgba(240,239,233,0.10)]"
         } ${showGlow && !isOpen ? "animate-menu-glow" : ""}`}
         style={{
           boxShadow: showGlow && !isOpen ? undefined : "none",
@@ -111,15 +111,15 @@ export default function NavigationMenu() {
         <span
           className={`block h-[1.5px] rounded-full transition-all duration-300 ease-out ${
             isOpen
-              ? "w-5 bg-[#f8f4ef] rotate-45 translate-y-[3.75px]"
-              : "w-5 bg-[#c9a96e]"
+              ? "w-5 bg-[#F0EFE9] rotate-45 translate-y-[3.75px]"
+              : "w-5 bg-[#F0EFE9]"
           }`}
         />
         <span
           className={`block h-[1.5px] rounded-full transition-all duration-300 ease-out ${
             isOpen
-              ? "w-5 bg-[#f8f4ef] -rotate-45 -translate-y-[3.75px]"
-              : "w-3.5 bg-[#c9a96e] ml-auto"
+              ? "w-5 bg-[#F0EFE9] -rotate-45 -translate-y-[3.75px]"
+              : "w-3.5 bg-[#F0EFE9] ml-auto"
           }`}
         />
       </button>
@@ -134,7 +134,7 @@ export default function NavigationMenu() {
       >
         {/* 배경 - 클릭 시 드롭다운 닫기 */}
         <div
-          className={`absolute inset-0 bg-[#0f1419]/95 backdrop-blur-md transition-opacity duration-500 ${
+          className={`absolute inset-0 bg-[#0D0E12]/95 backdrop-blur-md transition-opacity duration-500 ${
             isOpen ? "opacity-100" : "opacity-0"
           }`}
           onClick={() => {
@@ -160,7 +160,7 @@ export default function NavigationMenu() {
             >
               INUSMUSIC
             </p>
-            <div className="w-8 h-px bg-[#c9a96e]/30 mx-auto mt-3" />
+            <div className="w-8 h-px bg-[rgba(240,239,233,0.10)] mx-auto mt-3" />
           </div>
 
           {/* 메뉴 아이템 */}
@@ -183,7 +183,7 @@ export default function NavigationMenu() {
                     >
                       <span
                         className={`t3 en transition-colors duration-300 ${
-                          serviceDropdownOpen ? "text-[#c9a96e]" : "text-[#f8f4ef]/85 group-hover:text-[#c9a96e]"
+                          serviceDropdownOpen ? "text-[#5BBCB4]" : "text-[#F0EFE9]/85 group-hover:text-[#5BBCB4]"
                         }`}
                       >
                         {item.label}
@@ -191,11 +191,11 @@ export default function NavigationMenu() {
                       <ChevronDown
                         className={`w-4 h-4 transition-all duration-300 ${
                           serviceDropdownOpen
-                            ? "text-[#c9a96e] rotate-180"
-                            : "text-[#c9a96e]/50 group-hover:text-[#c9a96e]"
+                            ? "text-[#5BBCB4] rotate-180"
+                            : "text-[#5BBCB4]/50 group-hover:text-[#5BBCB4]"
                         }`}
                       />
-                      <div className={`absolute bottom-2 left-8 right-8 h-px bg-[#c9a96e]/40 transition-all duration-300 ${serviceDropdownOpen ? "opacity-100" : "opacity-0 group-hover:opacity-100"}`} />
+                      <div className={`absolute bottom-2 left-8 right-8 h-px bg-[#5BBCB4]/60 transition-all duration-300 ${serviceDropdownOpen ? "opacity-100" : "opacity-0 group-hover:opacity-100"}`} />
                     </button>
 
                     {/* 드롭다운 목록 */}
@@ -226,11 +226,11 @@ export default function NavigationMenu() {
                             onClick={() => setIsOpen(false)}
                           >
                             <span
-                              className="t7 inline-flex items-center gap-1.5 text-[#f8f4ef]/65 group-hover:text-[#c9a96e] transition-colors duration-300"
+                              className="t7 inline-flex items-center gap-1.5 text-[#F0EFE9]/65 group-hover:text-[#5BBCB4] transition-colors duration-300"
                             >
                               {svc.label}
                               {svc.isNew && (
-                                <span className="t8 px-1.5 py-0.5 rounded-full bg-[#c9a96e] text-[#1a1207]">
+                                <span className="t8 px-1.5 py-0.5 rounded-full bg-[#c9a96e] text-[#1C1B19]">
                                   NEW
                                 </span>
                               )}
@@ -253,11 +253,11 @@ export default function NavigationMenu() {
                     }}
                   >
                     <span
-                      className="t3 en text-[#f8f4ef]/85 group-hover:text-[#c9a96e] transition-colors duration-300"
+                      className="t3 en text-[#F0EFE9]/85 group-hover:text-[#5BBCB4] transition-colors duration-300"
                     >
                       {item.label}
                     </span>
-                    <div className="w-0 group-hover:w-full h-px bg-[#c9a96e]/40 mx-auto mt-1 transition-all duration-300" />
+                    <div className="w-0 group-hover:w-full h-px bg-[#5BBCB4]/60 mx-auto mt-1 transition-all duration-300" />
                   </button>
                 )}
               </div>
@@ -270,12 +270,12 @@ export default function NavigationMenu() {
               isOpen ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
             }`}
           >
-            <div className="w-8 h-px bg-[#c9a96e]/30 mx-auto mb-4" />
+            <div className="w-8 h-px bg-[rgba(240,239,233,0.10)] mx-auto mb-4" />
             <a
               href="https://pf.kakao.com/_wxovaM/chat"
               target="_blank"
               rel="noopener noreferrer"
-              className="b2 text-[#c9a96e]/60 uppercase hover:text-[#c9a96e] transition-colors duration-300"
+              className="b2 text-[#5BBCB4]/60 uppercase hover:text-[#5BBCB4] transition-colors duration-300"
             >
               카카오톡 상담
             </a>

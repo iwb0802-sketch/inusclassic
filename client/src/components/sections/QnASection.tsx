@@ -47,7 +47,7 @@ export default function QnASection() {
         <div className="fade-in-up text-center mb-16">
           <p className="lbl lbl-mb text-[#c9a96e] uppercase mb-3">FAQ</p>
           <h2
-            className="t2 text-[#f8f4ef] mb-4"
+            className="t2 text-[#F0EFE9] mb-4"
           >
             자주 묻는 질문
           </h2>
@@ -58,24 +58,24 @@ export default function QnASection() {
           {questions.map((item, i) => (
             <div
               key={i}
-              className="fade-in-up border border-[#c9a96e]/15 overflow-hidden"
+              className="fade-in-up border border-[rgba(240,239,233,0.10)] overflow-hidden"
               style={{ transitionDelay: `${i * 100}ms` }}
             >
               <button
                 onClick={() => setOpenIndex(openIndex === i ? null : i)}
-                className="w-full flex items-center justify-between p-6 text-left hover:bg-[#c9a96e]/5 transition-colors duration-300"
+                className="w-full flex items-center justify-between p-6 text-left hover:bg-[#5BBCB4]/10 transition-colors duration-300"
               >
                 <div className="flex items-center gap-4">
-                  <div className="w-8 h-8 rounded-full border border-[#c9a96e]/30 flex items-center justify-center flex-shrink-0">
-                    <item.icon className="w-4 h-4 text-[#c9a96e]" strokeWidth={1.5} />
+                  <div className="w-8 h-8 rounded-full border border-[rgba(240,239,233,0.10)] flex items-center justify-center flex-shrink-0">
+                    <item.icon className="w-4 h-4 text-[#5BBCB4]" strokeWidth={1.5} />
                   </div>
                   <div>
-                    <span className="t7 text-[#c9a96e] mr-2">Q.</span>
-                    <span className="t6 text-[#f8f4ef]">{item.q}</span>
+                    <span className="t7 text-[#5BBCB4] mr-2">Q.</span>
+                    <span className="t6 text-[#F0EFE9]">{item.q}</span>
                   </div>
                 </div>
                 <ChevronDown
-                  className={`w-4 h-4 text-[#c9a96e] transition-transform duration-300 flex-shrink-0 ml-4 ${
+                  className={`w-4 h-4 text-[#5BBCB4] transition-transform duration-300 flex-shrink-0 ml-4 ${
                     openIndex === i ? "rotate-180" : ""
                   }`}
                 />
@@ -87,18 +87,18 @@ export default function QnASection() {
                 }`}
               >
                 <div className="px-6 pb-6 pl-[4.5rem]">
-                  <div className="border-l-2 border-[#c9a96e]/30 pl-4">
+                  <div className="border-l-2 border-[rgba(240,239,233,0.10)] pl-4">
                     {item.a.map((line, j) => (
-                      <p key={j} className={`t7 text-[#f8f4ef]/70 ${line === "" ? "h-3" : ""}`}>
+                      <p key={j} className={`t7 text-[#F0EFE9]/70 ${line === "" ? "h-3" : ""}`}>
                         {line}
                       </p>
                     ))}
                     {item.highlight && (
-                      <div className="mt-5 p-4 bg-[#c9a96e]/5 border border-[#c9a96e]/20">
+                      <div className="mt-5 p-4 bg-[#c9a96e]/5 border border-[rgba(240,239,233,0.10)]">
                         <p className="t7 text-[#c9a96e] mb-1">
                           {item.highlight}
                         </p>
-                        <p className="t7 text-[#f8f4ef]/65">{item.highlightDesc}</p>
+                        <p className="t7 text-[#F0EFE9]/65">{item.highlightDesc}</p>
                       </div>
                     )}
                   </div>

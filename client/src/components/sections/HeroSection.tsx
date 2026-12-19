@@ -28,7 +28,7 @@ export default function HeroSection() {
   };
 
   return (
-    <section className="relative h-[100svh] min-h-[600px] max-h-[960px] w-full overflow-hidden bg-[#0a0d10]">
+    <section className="relative h-[100svh] min-h-[600px] max-h-[960px] w-full overflow-hidden bg-[#0D0E12]">
       {/* Background Image - 모바일/데스크탑 모두 cover로 전체 채움 */}
       <div className="absolute inset-0">
         <img
@@ -37,7 +37,7 @@ export default function HeroSection() {
           className="w-full h-full object-cover object-center"
         />
         {/* 모바일에서 텍스트 가독성을 위해 오버레이 강화 */}
-        <div className="absolute inset-0 bg-gradient-to-b from-[#0f1419]/60 via-[#0f1419]/30 to-[#0f1419]/70 md:from-[#0f1419]/70 md:via-[#0f1419]/40 md:to-[#0f1419]/80" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#0D0E12]/60 via-[#0D0E12]/30 to-[#0D0E12]/70 md:from-[#0D0E12]/70 md:via-[#0D0E12]/40 md:to-[#0D0E12]/80" />
         {/* 헤드라인 영역 대비 확보 — 중앙 방사형 스크림 */}
         <div className="absolute inset-0" style={{ background: "radial-gradient(ellipse 70% 48% at 50% 46%, rgba(10,13,16,0.62) 0%, rgba(10,13,16,0.32) 60%, transparent 100%)" }} />
       </div>
@@ -62,43 +62,43 @@ export default function HeroSection() {
       </div>
 
       {/* Corner decorations */}
-      <div className="absolute top-8 left-8 w-16 h-16 border-t border-l border-[#c9a96e]/25 hidden md:block" />
-      <div className="absolute top-8 right-8 w-16 h-16 border-t border-r border-[#c9a96e]/25 hidden md:block" />
-      <div className="absolute bottom-20 left-8 w-16 h-16 border-b border-l border-[#c9a96e]/25 hidden md:block" />
-      <div className="absolute bottom-20 right-8 w-16 h-16 border-b border-r border-[#c9a96e]/25 hidden md:block" />
+      <div className="absolute top-8 left-8 w-16 h-16 border-t border-l border-[rgba(240,239,233,0.10)] hidden md:block" />
+      <div className="absolute top-8 right-8 w-16 h-16 border-t border-r border-[rgba(240,239,233,0.10)] hidden md:block" />
+      <div className="absolute bottom-20 left-8 w-16 h-16 border-b border-l border-[rgba(240,239,233,0.10)] hidden md:block" />
+      <div className="absolute bottom-20 right-8 w-16 h-16 border-b border-r border-[rgba(240,239,233,0.10)] hidden md:block" />
 
       {/* Content - 전체를 justify-center로 중앙 배치 */}
       <div className="relative z-10 h-full flex flex-col items-center justify-center text-center px-5">
         {/* Brand */}
         <div className="mb-5 md:mb-6">
           <div className="flex items-center justify-center gap-4 mb-3">
-            <div className="w-10 md:w-12 h-px bg-[#c9a96e]/50" />
+            <div className="w-10 md:w-12 h-px bg-[rgba(240,239,233,0.10)]" />
             <span
               className="text-[#c9a96e] text-xs tracking-[0.4em] uppercase"
               style={{ fontFamily: "var(--font-display-en)" }}
             >
               INUSMUSIC
             </span>
-            <div className="w-10 md:w-12 h-px bg-[#c9a96e]/50" />
+            <div className="w-10 md:w-12 h-px bg-[rgba(240,239,233,0.10)]" />
           </div>
-          <p className="lbl text-[#f8f4ef]/65 uppercase">
+          <p className="lbl text-[#F0EFE9]/65 uppercase">
             Classical Performance
           </p>
         </div>
 
         {/* Main headline */}
         <h1
-          className="t1 text-[#f8f4ef] mb-4 md:mb-6"
+          className="t1 text-[#F0EFE9] mb-4 md:mb-6"
           style={{ textShadow: '0 2px 12px rgba(0,0,0,0.5), 0 1px 3px rgba(0,0,0,0.3)' }}
         >
           클래식이 흐르면,<br />
-          <span style={{ color: "#ecd9a4", textShadow: "0 2px 14px rgba(0,0,0,0.65), 0 1px 3px rgba(0,0,0,0.5)" }}>
+          <span style={{ color: "#5BBCB4", textShadow: "0 2px 14px rgba(0,0,0,0.65), 0 1px 3px rgba(0,0,0,0.5)" }}>
             공간의 격이 달라집니다
           </span>
         </h1>
 
         {/* Subtitle - 줄바꿈 지정 */}
-        <p className="t5 text-[#f8f4ef]/85 max-w-xl mb-6 md:mb-7 text-center px-1 md:px-0" style={{ textShadow: '0 1px 8px rgba(0,0,0,0.4)' }}>
+        <p className="t5 text-[#F0EFE9]/85 max-w-xl mb-6 md:mb-7 text-center px-1 md:px-0" style={{ textShadow: '0 1px 8px rgba(0,0,0,0.4)' }}>
           식전 연주부터 행진까지,<br />
           공간과 예식의 흐름에 맞춰 편성과 선곡을 설계합니다.
         </p>
@@ -111,13 +111,13 @@ export default function HeroSection() {
             href="https://pf.kakao.com/_wxovaM/chat"
             target="_blank"
             rel="noopener noreferrer"
-            className="b1 inline-flex items-center justify-center w-[200px] md:w-[220px] py-3 md:py-3.5 bg-[#c9a96e] text-[#1a1207] hover:bg-[#e8d5a3] transition-all duration-500 shadow-lg shadow-[#c9a96e]/20"
+            className="b1 inline-flex items-center justify-center w-[200px] md:w-[220px] py-3 md:py-3.5 bg-[#5BBCB4] text-[#0D0E12] hover:bg-[#5BBCB4]/85 transition-all duration-500  "
           >
             카카오톡 상담
           </a>
           <button
             onClick={scrollToNext}
-            className="b1 inline-flex items-center justify-center w-[200px] md:w-[220px] py-3 md:py-3.5 bg-[#0f1419]/60 backdrop-blur-sm border border-[#f8f4ef]/30 text-[#f8f4ef] hover:bg-[#0f1419]/80 hover:border-[#f8f4ef]/50 transition-all duration-500"
+            className="b1 inline-flex items-center justify-center w-[200px] md:w-[220px] py-3 md:py-3.5 bg-[#0D0E12]/60  border border-[#F0EFE9]/30 text-[#F0EFE9] hover:bg-[#0D0E12]/80 hover:border-[#F0EFE9]/50 transition-all duration-500"
           >
             자세한 내용보기
             <ChevronDown className="w-3.5 h-3.5 ml-2" />
@@ -131,8 +131,8 @@ export default function HeroSection() {
         onClick={scrollToNext}
         className="hidden absolute bottom-5 md:bottom-8 left-1/2 -translate-x-1/2 flex-col items-center gap-1.5 md:gap-2 animate-bounce cursor-pointer bg-transparent border-none z-[200]"
       >
-        <span className="lbl text-[#c9a96e]/40 uppercase">Scroll</span>
-        <ChevronDown className="w-3.5 md:w-4 h-3.5 md:h-4 text-[#c9a96e]/40" />
+        <span className="lbl text-[#5BBCB4]/40 uppercase">Scroll</span>
+        <ChevronDown className="w-3.5 md:w-4 h-3.5 md:h-4 text-[#5BBCB4]/40" />
       </button>
 
       <style>{`

@@ -56,7 +56,7 @@ export default function Home() {
       <ReviewSection />
       <ProcessSection />
       {/* 악기까지 살피는 전문성 (피아노 조율 마스터 교육과정 수료 인력) */}
-      <section id="expertise" className="py-20 md:py-28 overflow-hidden" style={{ backgroundColor: "#14100d" }}>
+      <section id="expertise" className="py-20 md:py-28 overflow-hidden" style={{ backgroundColor: "#0D0E12" }}>
         <div className="container">
           <BeyondPerformance variant="classic" accent="#c9a96e" revealClass="fade-in-up" />
         </div>

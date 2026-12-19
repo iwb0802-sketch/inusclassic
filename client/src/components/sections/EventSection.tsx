@@ -11,7 +11,7 @@ export default function EventSection() {
         <div className="fade-in-up text-center mb-12">
           <p className="lbl lbl-mb text-[#c9a96e] uppercase mb-3">Special Event</p>
           <h2
-            className="t2 text-[#2c1810] mb-4"
+            className="t2 text-[#1C1B19] mb-4"
           >
             후기 참여 혜택
           </h2>
@@ -20,29 +20,29 @@ export default function EventSection() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {/* Event 1 */}
-          <div className="fade-in-up p-8 bg-white border border-[#c9a96e]/15 hover:border-[#c9a96e]/30 hover:-translate-y-1 transition-all duration-500 relative overflow-hidden">
-            <div className="absolute top-0 right-0 w-20 h-20 bg-[#c9a96e]/5 rounded-bl-full" />
+          <div className="fade-in-up p-8 bg-white border border-[#DED9CE] hover:border-[#5BBCB4]/30 hover:-translate-y-1 transition-all duration-500 relative overflow-hidden">
+            <div className="absolute top-0 right-0 w-20 h-20 bg-[#C9A96E]/5 rounded-bl-full" />
             <div className="relative">
               <div className="flex items-center gap-3 mb-5">
-                <div className="w-11 h-11 rounded-full border border-[#c9a96e]/30 flex items-center justify-center bg-[#c9a96e]/5">
+                <div className="w-11 h-11 rounded-full border border-[#DED9CE] flex items-center justify-center bg-[#C9A96E]/5">
                   <Gift className="w-5 h-5 text-[#c9a96e]" />
                 </div>
                 <div>
                   <p className="t8 caps text-[#c9a96e] uppercase">Event 01</p>
-                  <p className="t7 text-[#2c1810]">
+                  <p className="t7 text-[#1C1B19]">
                     숨고 리뷰 이벤트
                   </p>
                 </div>
               </div>
-              <p className="t7 text-[#2c1810]/70 mb-4">
+              <p className="t7 text-[#1C1B19]/70 mb-4">
                 숨고 리뷰 작성 시
               </p>
               <div className="flex flex-wrap gap-2">
-                <span className="n3 inline-flex items-center gap-1 px-3 py-1.5 bg-[#c9a96e]/10 border border-[#c9a96e]/20 text-[#c9a96e]">
+                <span className="n3 inline-flex items-center gap-1 px-3 py-1.5 bg-[#C9A96E]/10 border border-[#DED9CE] text-[#c9a96e]">
                   <Sparkles className="w-3 h-3" />
                   2만원 할인
                 </span>
-                <span className="t8 inline-flex items-center px-3 py-1.5 bg-[#c9a96e]/5 border border-[#c9a96e]/15 text-[#2c1810]/70">
+                <span className="t8 inline-flex items-center px-3 py-1.5 bg-[#C9A96E]/5 border border-[#DED9CE] text-[#1C1B19]/70">
                   웨딩 준비 체크리스트 제공
                 </span>
               </div>
@@ -50,25 +50,25 @@ export default function EventSection() {
           </div>
 
           {/* Event 2 */}
-          <div className="fade-in-up p-8 bg-white border border-[#c9a96e]/15 hover:border-[#c9a96e]/30 hover:-translate-y-1 transition-all duration-500 relative overflow-hidden" style={{ transitionDelay: "120ms" }}>
-            <div className="absolute top-0 right-0 w-20 h-20 bg-[#c9a96e]/5 rounded-bl-full" />
+          <div className="fade-in-up p-8 bg-white border border-[#DED9CE] hover:border-[#5BBCB4]/30 hover:-translate-y-1 transition-all duration-500 relative overflow-hidden" style={{ transitionDelay: "120ms" }}>
+            <div className="absolute top-0 right-0 w-20 h-20 bg-[#C9A96E]/5 rounded-bl-full" />
             <div className="relative">
               <div className="flex items-center gap-3 mb-5">
-                <div className="w-11 h-11 rounded-full border border-[#c9a96e]/30 flex items-center justify-center bg-[#c9a96e]/5">
+                <div className="w-11 h-11 rounded-full border border-[#DED9CE] flex items-center justify-center bg-[#C9A96E]/5">
                   <PenLine className="w-5 h-5 text-[#c9a96e]" />
                 </div>
                 <div>
                   <p className="t8 caps text-[#c9a96e] uppercase">Event 02</p>
-                  <p className="t7 text-[#2c1810]">
+                  <p className="t7 text-[#1C1B19]">
                     블로그 후기 이벤트
                   </p>
                 </div>
               </div>
-              <p className="t7 text-[#2c1810]/70 mb-4">
+              <p className="t7 text-[#1C1B19]/70 mb-4">
                 블로그 후기 작성 시
               </p>
               <div className="flex flex-wrap gap-2">
-                <span className="t8 inline-flex items-center gap-1 px-3 py-1.5 bg-[#c9a96e]/10 border border-[#c9a96e]/20 text-[#c9a96e]">
+                <span className="t8 inline-flex items-center gap-1 px-3 py-1.5 bg-[#C9A96E]/10 border border-[#DED9CE] text-[#c9a96e]">
                   <Sparkles className="w-3 h-3" />
                   추가 혜택 제공
                 </span>
@@ -77,7 +77,7 @@ export default function EventSection() {
                 href="https://blog.naver.com/inusmusics/220652958346"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="b2 inline-flex items-center gap-1 mt-4 text-[#c9a96e] hover:text-[#b8963f] transition-colors duration-300 border-b border-[#c9a96e]/30 pb-0.5"
+                className="b2 inline-flex items-center gap-1 mt-4 text-[#c9a96e] hover:text-[#b8963f] transition-colors duration-300 border-b border-[#DED9CE] pb-0.5"
               >
                 자세히 알아보기
               </a>

@@ -20,7 +20,7 @@ export default function ProcessSection() {
         <div className="fade-in-up text-center mb-16">
           <p className="lbl lbl-mb text-[#c9a96e] uppercase mb-3">Process</p>
           <h2
-            className="t2 text-[#2c1810] mb-4"
+            className="t2 text-[#1C1B19] mb-4"
           >
             클래식 연주 진행 안내
           </h2>
@@ -33,18 +33,18 @@ export default function ProcessSection() {
             {steps.map((step, i) => (
               <div key={i} className="relative text-center group">
                 {i < steps.length - 1 && (
-                  <div className="absolute top-8 left-[60%] w-[80%] h-px bg-[#c9a96e]/20" />
+                  <div className="absolute top-8 left-[60%] w-[80%] h-px bg-[rgba(240,239,233,0.10)]" />
                 )}
-                <div className="w-16 h-16 mx-auto mb-4 rounded-full border border-[#c9a96e]/30 flex items-center justify-center bg-white group-hover:border-[#c9a96e]/60 transition-colors duration-300">
+                <div className="w-16 h-16 mx-auto mb-4 rounded-full border border-[#DED9CE] flex items-center justify-center bg-white group-hover:border-[#5BBCB4]/60 transition-colors duration-300">
                   <step.icon className="w-6 h-6 text-[#c9a96e]" strokeWidth={1.5} />
                 </div>
                 <p className="t7 text-[#c9a96e] mb-1">
                   {step.num}
                 </p>
-                <p className="t7 text-[#2c1810] mb-1">
+                <p className="t7 text-[#1C1B19] mb-1">
                   {step.title}
                 </p>
-                <p className="t7 text-[#2c1810]/50">{step.desc}</p>
+                <p className="t7 text-[#1C1B19]/50">{step.desc}</p>
               </div>
             ))}
           </div>
@@ -54,14 +54,14 @@ export default function ProcessSection() {
         <div className="fade-in-up max-w-sm mx-auto md:hidden">
           <div className="relative">
             {/* Vertical line */}
-            <div className="absolute left-[23px] top-4 bottom-4 w-px bg-gradient-to-b from-[#c9a96e]/40 via-[#c9a96e]/20 to-transparent" />
+            <div className="absolute left-[23px] top-4 bottom-4 w-px     bg-[rgba(240,239,233,0.10)]" />
 
             <div className="space-y-0">
               {steps.map((step, i) => (
                 <div key={i} className="relative flex items-center gap-5 py-4 group">
                   {/* Circle with icon */}
                   <div className="relative z-10 shrink-0">
-                    <div className="w-[48px] h-[48px] rounded-full border border-[#c9a96e]/30 flex items-center justify-center bg-white group-hover:border-[#c9a96e]/60 transition-colors duration-300">
+                    <div className="w-[48px] h-[48px] rounded-full border border-[#DED9CE] flex items-center justify-center bg-white group-hover:border-[#5BBCB4]/60 transition-colors duration-300">
                       <step.icon className="w-5 h-5 text-[#c9a96e]" strokeWidth={1.5} />
                     </div>
                   </div>
@@ -72,11 +72,11 @@ export default function ProcessSection() {
                       <span className="t7 text-[#c9a96e]">
                         {step.num}
                       </span>
-                      <p className="t7 text-[#2c1810]">
+                      <p className="t7 text-[#1C1B19]">
                         {step.title}
                       </p>
                     </div>
-                    <p className="t7 text-[#2c1810]/50">{step.desc}</p>
+                    <p className="t7 text-[#1C1B19]/50">{step.desc}</p>
                   </div>
                 </div>
               ))}

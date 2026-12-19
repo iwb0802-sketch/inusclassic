@@ -110,19 +110,19 @@ export default function FloatingButtons() {
           href="https://www.youtube.com/playlist?list=PL1QdKg932DWLZLbvyihvNZFs5WndwKdKz"
           target="_blank"
           rel="noopener noreferrer"
-          className={`relative ${visible ? 'pointer-events-auto' : 'pointer-events-none'} flex items-center gap-2 px-2.5 min-[480px]:px-4 py-3 bg-[#2c1810]/90 backdrop-blur-sm border border-[#c9a96e]/30 text-[#f8f4ef] hover:bg-[#2c1810] hover:border-[#c9a96e]/60 transition-all duration-300 shadow-lg shadow-black/20 group shrink-0`}
+          className={`relative ${visible ? 'pointer-events-auto' : 'pointer-events-none'} flex items-center gap-2 px-2.5 min-[480px]:px-4 py-3 bg-[#16171C]/90 backdrop-blur-sm border border-[rgba(240,239,233,0.10)] text-[#F0EFE9] hover:bg-[#16171C] hover:border-[#5BBCB4]/60 transition-all duration-300 shadow-[0_8px_24px_rgba(0,0,0,0.25)]  group shrink-0`}
           onPointerEnter={live.dismiss}
           onClick={live.dismiss}
         >
           {live.on && <LiveGlowLayer rgb="201,169,110" />}
-          <Play className="max-[479px]:hidden w-4 h-4 text-[#c9a96e] group-hover:scale-110 transition-transform duration-300" strokeWidth={1.5} />
+          <Play className="max-[479px]:hidden w-4 h-4 text-[#5BBCB4] group-hover:scale-110 transition-transform duration-300" strokeWidth={1.5} />
           <span className="b4 whitespace-nowrap">
             실황영상보기
           </span>
         </a>
 
         {/* 가운데: SNS 아이콘 - 왼쪽 버튼과 동일 스타일 */}
-        <div className={`${visible ? 'pointer-events-auto' : 'pointer-events-none'} flex items-center gap-0 max-[359px]:hidden bg-[#2c1810]/90 backdrop-blur-sm border border-[#c9a96e]/30 shadow-lg shadow-black/20 shrink-0`}>
+        <div className={`${visible ? 'pointer-events-auto' : 'pointer-events-none'} flex items-center gap-0 max-[359px]:hidden bg-[#16171C]/90 backdrop-blur-sm border border-[rgba(240,239,233,0.10)] shadow-[0_8px_24px_rgba(0,0,0,0.25)]  shrink-0`}>
           {snsLinks.map((sns, i) => (
             <a
               key={sns.label}
@@ -130,8 +130,8 @@ export default function FloatingButtons() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label={sns.label}
-              className={`flex items-center justify-center w-8 min-[480px]:w-11 h-full text-[#c9a96e]/70 hover:text-[#c9a96e] hover:bg-[#2c1810] transition-all duration-200 active:scale-95 ${
-                i < snsLinks.length - 1 ? "border-r border-[#c9a96e]/15" : ""
+              className={`flex items-center justify-center w-8 min-[480px]:w-11 h-full text-[#5BBCB4]/70 hover:text-[#5BBCB4] hover:bg-[#16171C] transition-all duration-200 active:scale-95 ${
+                i < snsLinks.length - 1 ? "border-r border-[rgba(240,239,233,0.10)]" : ""
               }`}
             >
               {sns.isLucide
@@ -147,7 +147,7 @@ export default function FloatingButtons() {
           href="https://pf.kakao.com/_wxovaM/chat"
           target="_blank"
           rel="noopener noreferrer"
-          className={`${visible ? 'pointer-events-auto' : 'pointer-events-none'} flex items-center gap-2 px-2.5 min-[480px]:px-4 py-3 bg-[#c9a96e] text-[#1a1207] hover:bg-[#d4b87a] transition-all duration-300 shadow-lg shadow-black/20 group shrink-0`}
+          className={`${visible ? 'pointer-events-auto' : 'pointer-events-none'} flex items-center gap-2 px-2.5 min-[480px]:px-4 py-3 bg-[#5BBCB4] text-[#0D0E12] hover:bg-[#5BBCB4]/85 transition-all duration-300 shadow-[0_8px_24px_rgba(0,0,0,0.25)]  group shrink-0`}
         >
           <MessageCircle className="max-[479px]:hidden w-4 h-4 group-hover:scale-110 transition-transform duration-300" strokeWidth={1.5} />
           <span className="b4 whitespace-nowrap">

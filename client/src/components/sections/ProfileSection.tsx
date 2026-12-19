@@ -65,7 +65,7 @@ export default function ProfileSection() {
         <div className="fade-in-up text-center mb-10">
           <p className="lbl lbl-mb text-[#c9a96e] uppercase mb-3">Classic Team Manager Profile</p>
           <h2
-            className="t2 text-[#f8f4ef] mb-4"
+            className="t2 text-[#F0EFE9] mb-4"
           >
             이너스뮤직 클래식팀장 프로필
           </h2>
@@ -74,9 +74,9 @@ export default function ProfileSection() {
 
         {/* Manager Card - compact with smaller circular photo */}
         <div className="fade-in-up max-w-lg mx-auto mb-16">
-          <div className="border border-[#c9a96e]/15 p-7 text-center">
+          <div className="border border-[rgba(240,239,233,0.10)] p-7 text-center">
             {/* Circular Photo - small to preserve quality */}
-            <div className="w-28 h-28 mx-auto mb-6 rounded-full overflow-hidden border-2 border-[#c9a96e]/30 shadow-lg shadow-[#c9a96e]/10">
+            <div className="w-28 h-28 mx-auto mb-6 rounded-full overflow-hidden border-2 border-[rgba(240,239,233,0.10)]  ">
               <img
                 src={teamManager.image}
                 alt={teamManager.nameKr}
@@ -88,14 +88,14 @@ export default function ProfileSection() {
             <p className="t7 text-[#c9a96e] mb-1">
               {teamManager.nameEn}
             </p>
-            <h3 className="t3 en text-[#f8f4ef] mb-1">
+            <h3 className="t3 en text-[#F0EFE9] mb-1">
               {teamManager.nameKr}
             </h3>
             <p className="t7 text-[#c9a96e]/60 mb-6">{teamManager.role}</p>
 
             <div className="text-left max-w-xs mx-auto space-y-1.5 mb-5">
               {teamManager.credentials.map((cred, j) => (
-                <p key={j} className="t7 text-[#f8f4ef]/65">· {cred}</p>
+                <p key={j} className="t7 text-[#F0EFE9]/65">· {cred}</p>
               ))}
             </div>
 
@@ -106,20 +106,20 @@ export default function ProfileSection() {
         <div className="fade-in-up text-center mb-10">
           <p className="lbl lbl-mb text-[#c9a96e] uppercase mb-3">Classic Team Profile</p>
           <h2
-            className="t2 text-[#f8f4ef] mb-5 break-keep"
+            className="t2 text-[#F0EFE9] mb-5 break-keep"
             style={{ wordBreak: "keep-all" }}
           >
             이너스뮤직 클래식<br className="sm:hidden" /> 대표 연주자 라인업
           </h2>
 
           {/* 보유 연주자 규모 스탯 배지 */}
-          <div className="inline-flex items-center gap-2.5 px-5 py-2.5 border border-[#c9a96e]/25 rounded-full bg-[#c9a96e]/5 mb-2">
+          <div className="inline-flex items-center gap-2.5 px-5 py-2.5 border border-[rgba(240,239,233,0.10)] rounded-full bg-[#c9a96e]/5 mb-2">
             <span
               className="t3 en text-[#c9a96e]"
             >
               100+
             </span>
-            <span className="t7 text-[#f8f4ef]/70">
+            <span className="t7 text-[#F0EFE9]/70">
               명의 검증된 클래식 연주자 보유
             </span>
           </div>
@@ -131,11 +131,11 @@ export default function ProfileSection() {
           {profiles.map((profile, i) => (
             <div
               key={i}
-              className="fade-in-up border border-[#c9a96e]/15 overflow-hidden group hover:border-[#c9a96e]/40 transition-all duration-500 text-center p-6"
+              className="fade-in-up border border-[rgba(240,239,233,0.10)] overflow-hidden group hover:border-[#5BBCB4]/40 transition-all duration-500 text-center p-6"
               style={{ transitionDelay: `${i * 120}ms` }}
             >
               {/* Circular Photo - small to preserve quality */}
-              <div className="w-24 h-24 mx-auto mb-5 rounded-full overflow-hidden border-2 border-[#c9a96e]/30 shadow-lg shadow-[#c9a96e]/10 group-hover:border-[#c9a96e]/60 transition-all duration-500">
+              <div className="w-24 h-24 mx-auto mb-5 rounded-full overflow-hidden border-2 border-[rgba(240,239,233,0.10)]   group-hover:border-[#5BBCB4]/60 transition-all duration-500">
                 <img
                   src={profile.image}
                   alt={profile.nameKr}
@@ -147,9 +147,9 @@ export default function ProfileSection() {
               <p className="t7 text-[#c9a96e] mb-1">
                 {profile.nameEn}
               </p>
-              <p className="t7 text-[#f8f4ef]/65 mb-2">{profile.instrumentKr}</p>
+              <p className="t7 text-[#F0EFE9]/65 mb-2">{profile.instrumentKr}</p>
 
-              <h3 className="t3 en text-[#f8f4ef] mb-1">
+              <h3 className="t3 en text-[#F0EFE9] mb-1">
                 {profile.nameKr}
               </h3>
               <p className="t7 text-[#c9a96e]/60 mb-5">
@@ -158,7 +158,7 @@ export default function ProfileSection() {
 
               <div className="text-left space-y-1.5 mb-4">
                 {profile.credentials.map((cred, j) => (
-                  <p key={j} className="t7 text-[#f8f4ef]/65 break-keep" style={{ wordBreak: "keep-all" }}>· {cred}</p>
+                  <p key={j} className="t7 text-[#F0EFE9]/65 break-keep" style={{ wordBreak: "keep-all" }}>· {cred}</p>
                 ))}
               </div>
 
@@ -167,9 +167,9 @@ export default function ProfileSection() {
         </div>
 
         {/* 100인 이상 보유 안내 문장 */}
-        <p className="t7 fade-in-up text-center text-[#f8f4ef]/65 max-w-2xl mx-auto mt-8 break-keep" style={{ wordBreak: "keep-all" }}>
+        <p className="t7 fade-in-up text-center text-[#F0EFE9]/65 max-w-2xl mx-auto mt-8 break-keep" style={{ wordBreak: "keep-all" }}>
           위 프로필은 이너스뮤직 클래식팀의 대표 연주자입니다. 첼로·바이올린·피아노·플룻 등 편성별로{" "}
-          <span className="text-[#c9a96e]">검증된 100인 이상의 연주자 풀</span>을 보유하고 있으며, 예식 인원과 편성 규모에 맞춰 최적의 연주자를 배정합니다.
+          <span className="text-[#5BBCB4]">검증된 100인 이상의 연주자 풀</span>을 보유하고 있으며, 예식 인원과 편성 규모에 맞춰 최적의 연주자를 배정합니다.
         </p>
       </div>
     </section>

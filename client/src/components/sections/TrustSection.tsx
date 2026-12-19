@@ -28,7 +28,7 @@ export default function TrustSection() {
         <div className="fade-in-up text-center mb-12">
           <p className="lbl lbl-mb text-[#c9a96e] uppercase mb-3">Trust & Experience</p>
           <h2
-            className="t3 text-[#f8f4ef] mb-4"
+            className="t3 text-[#F0EFE9] mb-4"
           >
             신뢰할 수 있는 이유
           </h2>
@@ -44,15 +44,15 @@ export default function TrustSection() {
             >
               {/* Vertical divider between items */}
               {i < stats.length - 1 && (
-                <div className="hidden md:block absolute right-0 top-1/2 -translate-y-1/2 w-px h-12 bg-[#c9a96e]/15" />
+                <div className="hidden md:block absolute right-0 top-1/2 -translate-y-1/2 w-px h-12 bg-[rgba(240,239,233,0.10)]" />
               )}
               <p
                 className="stat stat--jz text-[#c9a96e] mb-3"
               >
                 <StatText value={stat.number} />
               </p>
-              <p className="stat-lbl text-[#f8f4ef]/80 mb-1">{stat.label}</p>
-              <p className="stat-lbl text-[#f8f4ef]/65">{stat.sublabel}</p>
+              <p className="stat-lbl text-[#F0EFE9]/80 mb-1">{stat.label}</p>
+              <p className="stat-lbl text-[#F0EFE9]/65">{stat.sublabel}</p>
             </div>
           ))}
         </div>

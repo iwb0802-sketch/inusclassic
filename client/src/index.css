@@ -43,15 +43,15 @@
   --font-display: "Cormorant Garamond", "Noto Serif KR", serif;
   --font-serif-kr: "Noto Serif KR", "Nanum Myeongjo", serif;
   --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
-  --color-gold: #c9a96e;
-  --color-gold-light: #e8d5a3;
-  --color-gold-dark: #a68b4b;
-  --color-champagne: #faf6f0;
-  --color-midnight: #0f1419;
+  --color-gold: #C9A96E;
+  --color-gold-light: #C9A96E;
+  --color-gold-dark: #C9A96E;
+  --color-champagne: #F7F5F0;
+  --color-midnight: #0D0E12;
   --color-midnight-light: #1a2030;
   --color-dusty-rose: #c4a4a0;
-  --color-pearl: #f8f4ef;
-  --color-espresso: #2c1810;
+  --color-pearl: #F0EFE9;
+  --color-espresso: #1C1B19;
 }
 
 :root {
@@ -142,35 +142,31 @@
 
   /* Gold gradient text */
   .text-gold-gradient {
-    background: linear-gradient(135deg, #c9a96e 0%, #e8d5a3 50%, #c9a96e 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
+    color: #C9A96E;
   }
 
   /* Gold line divider */
   .gold-divider {
     height: 1px;
-    background: linear-gradient(90deg, transparent, #c9a96e, transparent);
+    background: rgba(240, 239, 233, 0.10);
   }
 
   /* Section dark */
   .section-dark {
-    background-color: #0f1419;
-    color: #f8f4ef;
+    background-color: #0D0E12;
+    color: #F0EFE9;
   }
 
   /* Section light */
   .section-light {
-    background-color: #faf6f0;
-    color: #2c1810;
+    background-color: #F7F5F0;
+    color: #1C1B19;
   }
 
   /* Glass card */
   .glass-card {
     background: rgba(255, 255, 255, 0.08);
-    backdrop-filter: blur(12px);
-    border: 1px solid rgba(201, 169, 110, 0.2);
+    border: 1px solid rgba(240, 239, 233, 0.10);
   }
 
   /* Animate on scroll */
@@ -197,26 +193,22 @@ html {
 }
 
 ::-webkit-scrollbar-track {
-  background: #0f1419;
+  background: #0D0E12;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #c9a96e;
+  background: #8A8B93;
   border-radius: 3px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #e8d5a3;
+  background: #5BBCB4;
 }
 
 /* Menu button glow pulse animation */
 @keyframes menu-glow {
-  0%, 100% {
-    box-shadow: 0 0 0 0 rgba(201, 169, 110, 0);
-  }
-  50% {
-    box-shadow: 0 0 12px 3px rgba(201, 169, 110, 0.35);
-  }
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
 }
 
 .animate-menu-glow {
@@ -241,4 +233,5 @@ html {
 .svc-page h1, .svc-page h2, .svc-page h3, .svc-page h4 { text-wrap: balance; }
 
 /* 타이포그래피 통일 — 반드시 맨 끝 */
+@import "./brand-tokens.css";
 @import "./typography.css";

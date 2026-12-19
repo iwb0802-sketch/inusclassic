@@ -48,7 +48,7 @@ export default function WhyInusSection() {
         <div className="fade-in-up text-center mb-10">
           <p className="lbl lbl-mb text-[#c9a96e] uppercase mb-3">Why INUS MUSIC</p>
           <h2
-            className="t2 text-[#2c1810] mb-4"
+            className="t2 text-[#1C1B19] mb-4"
           >
             이너스뮤직의 기준
           </h2>
@@ -60,7 +60,7 @@ export default function WhyInusSection() {
           {strengths.map((item, i) => (
             <div
               key={i}
-              className="fade-in-up group relative p-6 bg-white border border-[#c9a96e]/15 hover:border-[#c9a96e]/40 transition-all duration-500"
+              className="fade-in-up group relative p-6 bg-white border border-[#DED9CE] hover:border-[#5BBCB4]/40 transition-all duration-500"
               style={{ transitionDelay: `${i * 100}ms` }}
             >
               <div className="flex items-center gap-3 mb-3">
@@ -72,43 +72,43 @@ export default function WhyInusSection() {
                 <item.icon className="w-5 h-5 text-[#c9a96e]" strokeWidth={1.5} />
               </div>
               <h3
-                className="t3 en text-[#2c1810] mb-2"
+                className="t3 en text-[#1C1B19] mb-2"
               >
                 {item.title}
               </h3>
-              <p className="t7 text-[#2c1810]/60">{item.description}</p>
-              <div className="absolute top-0 right-0 w-6 h-6 border-t border-r border-[#c9a96e]/30 group-hover:border-[#c9a96e]/60 transition-colors duration-500" />
+              <p className="t7 text-[#1C1B19]/60">{item.description}</p>
+              <div className="absolute top-0 right-0 w-6 h-6 border-t border-r border-[#DED9CE] group-hover:border-[#5BBCB4]/60 transition-colors duration-500" />
             </div>
           ))}
         </div>
 
         {/* 추천 예식장 스트립 */}
-        <div className="fade-in-up bg-white border border-[#c9a96e]/15 p-6 md:p-8 mb-12">
+        <div className="fade-in-up bg-white border border-[#DED9CE] p-6 md:p-8 mb-12">
           <div className="flex flex-col md:flex-row md:items-center md:gap-10">
             {/* 예식장 아이콘 */}
             <div className="grid grid-cols-4 gap-3 md:gap-4 mb-6 md:mb-0 md:shrink-0">
               {venues.map((venue, i) => (
                 <div key={i} className="flex flex-col items-center gap-2">
-                  <div className="w-11 h-11 rounded-full border border-[#c9a96e]/30 flex items-center justify-center bg-[#c9a96e]/5">
+                  <div className="w-11 h-11 rounded-full border border-[#DED9CE] flex items-center justify-center bg-[#C9A96E]/5">
                     <venue.icon className="w-[18px] h-[18px] text-[#c9a96e]" strokeWidth={1.5} />
                   </div>
-                  <span className="t7 text-[#2c1810]/70 text-center">{venue.label}</span>
+                  <span className="t7 text-[#1C1B19]/70 text-center">{venue.label}</span>
                 </div>
               ))}
             </div>
 
             {/* 구분선 */}
-            <div className="hidden md:block w-px h-16 bg-[#c9a96e]/15 shrink-0" />
+            <div className="hidden md:block w-px h-16 bg-[rgba(240,239,233,0.10)] shrink-0" />
 
             {/* 메시지 */}
             <div className="text-center md:text-left">
               <p className="t8 caps text-[#c9a96e] uppercase mb-2">Recommendation</p>
               <p
-                className="t5 text-[#2c1810] mb-2"
+                className="t5 text-[#1C1B19] mb-2"
               >
                 예식의 격식과 안정적인 분위기를 중요하게 생각하신다면
               </p>
-              <p className="t7 text-[#2c1810]/60">
+              <p className="t7 text-[#1C1B19]/60">
                 격식과 섬세한 분위기를 원하는 예식에 어울리는 연주입니다.
               </p>
             </div>
@@ -120,7 +120,7 @@ export default function WhyInusSection() {
           <div className="text-center mb-6">
             <p className="lbl text-[#c9a96e] uppercase mb-2">Safety System</p>
             <p
-              className="t5 text-[#2c1810]"
+              className="t5 text-[#1C1B19]"
             >
               예식 당일 걱정되는 부분, 시스템으로 대비합니다
             </p>
@@ -130,18 +130,18 @@ export default function WhyInusSection() {
             {checks.map((item, i) => (
               <div
                 key={i}
-                className="flex items-start gap-3 p-5 bg-white border border-[#c9a96e]/10 hover:border-[#c9a96e]/30 transition-all duration-300"
+                className="flex items-start gap-3 p-5 bg-white border border-[#DED9CE] hover:border-[#5BBCB4]/30 transition-all duration-300"
               >
-                <div className="w-9 h-9 shrink-0 rounded-full border border-[#c9a96e]/30 flex items-center justify-center bg-[#c9a96e]/5">
+                <div className="w-9 h-9 shrink-0 rounded-full border border-[#DED9CE] flex items-center justify-center bg-[#C9A96E]/5">
                   <item.icon className="w-[16px] h-[16px] text-[#c9a96e]" strokeWidth={1.5} />
                 </div>
                 <div>
                   <p
-                    className="t7 text-[#2c1810] mb-1"
+                    className="t7 text-[#1C1B19] mb-1"
                   >
                     {item.title}
                   </p>
-                  <p className="t7 text-[#2c1810]/60">{item.desc}</p>
+                  <p className="t7 text-[#1C1B19]/60">{item.desc}</p>
                 </div>
               </div>
             ))}

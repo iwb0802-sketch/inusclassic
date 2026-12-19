@@ -26,38 +26,38 @@ export default function IntroSection() {
                 alt="Violin performance at wedding"
                 className="w-full h-[500px] object-cover"
               />
-              <div className="absolute inset-0 bg-gradient-to-r from-transparent to-[#0f1419]/30" />
+              <div className="absolute inset-0 bg-gradient-to-r from-transparent to-[#0D0E12]/30" />
             </div>
             {/* Decorative frame */}
-            <div className="absolute -top-4 -left-4 w-24 h-24 border-t-2 border-l-2 border-[#c9a96e]/40" />
-            <div className="absolute -bottom-4 -right-4 w-24 h-24 border-b-2 border-r-2 border-[#c9a96e]/40" />
+            <div className="absolute -top-4 -left-4 w-24 h-24 border-t-2 border-l-2 border-[rgba(240,239,233,0.10)]" />
+            <div className="absolute -bottom-4 -right-4 w-24 h-24 border-b-2 border-r-2 border-[rgba(240,239,233,0.10)]" />
           </div>
 
           {/* Right: Content */}
           <div className="fade-in-up" style={{ transitionDelay: "200ms" }}>
             <p className="lbl lbl-mb text-[#c9a96e] uppercase mb-4">Classical Performance</p>
             <h2
-              className="t2 text-[#f8f4ef] mb-6"
+              className="t2 text-[#F0EFE9] mb-6"
             >
               공간의 분위기를 섬세하게<br />채우는 클래식 연주
             </h2>
-            <p className="t6 text-[#f8f4ef]/85 mb-8">
+            <p className="t6 text-[#F0EFE9]/85 mb-8">
               화촉점화의 잔잔한 소품곡부터 행진의 힘 있는 곡까지, 식순마다 어울리는 곡과 편성으로 예식의 흐름을 이어 갑니다.
             </p>
 
             <div className="space-y-3 mb-8">
               {features.map((feature, i) => (
                 <div key={i} className="flex items-start gap-3">
-                  <div className="w-5 h-5 rounded-full border border-[#c9a96e]/50 flex items-center justify-center flex-shrink-0 mt-0.5">
-                    <Check className="w-3 h-3 text-[#c9a96e]" />
+                  <div className="w-5 h-5 rounded-full border border-[rgba(240,239,233,0.10)] flex items-center justify-center flex-shrink-0 mt-0.5">
+                    <Check className="w-3 h-3 text-[#5BBCB4]" />
                   </div>
-                  <span className="t7 text-[#f8f4ef]/80">{feature}</span>
+                  <span className="t7 text-[#F0EFE9]/80">{feature}</span>
                 </div>
               ))}
             </div>
 
-            <div className="border-l-2 border-[#c9a96e]/40 pl-4">
-              <p className="t7 text-[#f8f4ef]/65 italic">
+            <div className="border-l-2 border-[rgba(240,239,233,0.10)] pl-4">
+              <p className="t7 text-[#F0EFE9]/65 italic">
                 2015년부터 4만 쌍 이상의 예식을 진행하며 쌓은 경험으로, 홀의 규모와 분위기에 맞춰 연주합니다.
               </p>
             </div>

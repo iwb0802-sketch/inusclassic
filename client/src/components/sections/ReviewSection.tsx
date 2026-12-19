@@ -38,14 +38,14 @@ export default function ReviewSection() {
         <div className="fade-in-up text-center mb-12">
           <p className="lbl lbl-mb text-[#c9a96e] uppercase mb-3">Real Reviews</p>
           <h2
-            className="t2 en text-[#2c1810] mb-2"
+            className="t2 en text-[#1C1B19] mb-2"
           >
             Real Moments. Real Reviews.
           </h2>
-          <p className="t7 text-[#2c1810]/50 mt-2">
+          <p className="t7 text-[#1C1B19]/50 mt-2">
             INUS MUSIC Classical Performance Archive
           </p>
-          <p className="t7 text-[#2c1810]/60 mt-3 break-keep" style={{ wordBreak: "keep-all" }}>
+          <p className="t7 text-[#1C1B19]/60 mt-3 break-keep" style={{ wordBreak: "keep-all" }}>
             이너스뮤직 누적 후기&nbsp;5,000+ 중 일부를 소개합니다
           </p>
           <div className="gold-divider w-16 mx-auto mt-6" />
@@ -57,7 +57,7 @@ export default function ReviewSection() {
           onMouseEnter={() => setIsPaused(true)}
           onMouseLeave={() => setIsPaused(false)}
         >
-          <div className="relative overflow-hidden border border-[#c9a96e]/15">
+          <div className="relative overflow-hidden border border-[#DED9CE]">
             <div
               className="flex transition-transform duration-700 ease-out"
               style={{ transform: `translateX(-${current * 100}%)` }}
@@ -78,16 +78,16 @@ export default function ReviewSection() {
             <button
               onClick={prevSlide}
               aria-label="이전 후기"
-              className="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/80 hover:bg-white border border-[#c9a96e]/20 flex items-center justify-center transition-all duration-200 shadow-sm"
+              className="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/80 hover:bg-white border border-[#DED9CE] flex items-center justify-center transition-all duration-200 "
             >
-              <ChevronLeft className="w-5 h-5 text-[#2c1810]" />
+              <ChevronLeft className="w-5 h-5 text-[#1C1B19]" />
             </button>
             <button
               onClick={nextSlide}
               aria-label="다음 후기"
-              className="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/80 hover:bg-white border border-[#c9a96e]/20 flex items-center justify-center transition-all duration-200 shadow-sm"
+              className="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/80 hover:bg-white border border-[#DED9CE] flex items-center justify-center transition-all duration-200 "
             >
-              <ChevronRight className="w-5 h-5 text-[#2c1810]" />
+              <ChevronRight className="w-5 h-5 text-[#1C1B19]" />
             </button>
           </div>
 
@@ -99,7 +99,7 @@ export default function ReviewSection() {
                 aria-label={`후기 ${i + 1}번`}
                 onClick={() => setCurrent(i)}
                 className={`w-2 h-2 rounded-full transition-all duration-300 ${
-                  i === current ? "bg-[#c9a96e] w-6" : "bg-[#c9a96e]/25"
+                  i === current ? "bg-[#5BBCB4] w-6 text-[#0D0E12]" : "bg-[#C9A96E]/25"
                 }`}
               />
             ))}
@@ -117,7 +117,7 @@ export default function ReviewSection() {
               href="http://musicin.godohosting.com/bbs/board.php?bo_table=forum"
               target="_blank"
               rel="noopener noreferrer"
-              className="b1 inline-flex items-center gap-2 px-6 py-3 border border-[#c9a96e] text-[#c9a96e] hover:bg-[#c9a96e] hover:text-white transition-all duration-500"
+              className="b1 inline-flex items-center gap-2 px-6 py-3 border border-[#DED9CE] text-[#c9a96e] hover:bg-[#c9a96e] hover:text-white transition-all duration-500"
             >
               실제 고객 후기 전체보기
               <ExternalLink className="w-3.5 h-3.5" />
