@@ -46,7 +46,7 @@ export default function WhyInusSection() {
       <div className="container max-w-5xl mx-auto">
         {/* Header */}
         <div className="fade-in-up text-center mb-10">
-          <p className="lbl lbl-mb text-[#c9a96e] uppercase mb-3">Why INUS MUSIC</p>
+          <p className="lbl lbl-mb text-[#8A6F3E] uppercase mb-3">Why INUS MUSIC</p>
           <h2
             className="t2 text-[#1C1B19] mb-4"
           >
@@ -65,11 +65,11 @@ export default function WhyInusSection() {
             >
               <div className="flex items-center gap-3 mb-3">
                 <span
-                  className="n1 text-[#c9a96e]/30"
+                  className="n1 text-[#8A6F3E]/80"
                 >
                   {item.number}
                 </span>
-                <item.icon className="w-5 h-5 text-[#c9a96e]" strokeWidth={1.5} />
+                <item.icon className="w-5 h-5 text-[#8A6F3E]" strokeWidth={1.5} />
               </div>
               <h3
                 className="t3 en text-[#1C1B19] mb-2"
@@ -90,7 +90,7 @@ export default function WhyInusSection() {
               {venues.map((venue, i) => (
                 <div key={i} className="flex flex-col items-center gap-2">
                   <div className="w-11 h-11 rounded-full border border-[#DED9CE] flex items-center justify-center bg-[#C9A96E]/5">
-                    <venue.icon className="w-[18px] h-[18px] text-[#c9a96e]" strokeWidth={1.5} />
+                    <venue.icon className="w-[18px] h-[18px] text-[#8A6F3E]" strokeWidth={1.5} />
                   </div>
                   <span className="t7 text-[#1C1B19]/70 text-center">{venue.label}</span>
                 </div>
@@ -102,7 +102,7 @@ export default function WhyInusSection() {
 
             {/* 메시지 */}
             <div className="text-center md:text-left">
-              <p className="t8 caps text-[#c9a96e] uppercase mb-2">Recommendation</p>
+              <p className="t8 caps text-[#8A6F3E] uppercase mb-2">Recommendation</p>
               <p
                 className="t5 text-[#1C1B19] mb-2"
               >
@@ -118,7 +118,7 @@ export default function WhyInusSection() {
         {/* 안전 시스템 */}
         <div className="fade-in-up">
           <div className="text-center mb-6">
-            <p className="lbl text-[#c9a96e] uppercase mb-2">Safety System</p>
+            <p className="lbl text-[#8A6F3E] uppercase mb-2">Safety System</p>
             <p
               className="t5 text-[#1C1B19]"
             >
@@ -133,7 +133,7 @@ export default function WhyInusSection() {
                 className="flex items-start gap-3 p-5 bg-white border border-[#DED9CE] hover:border-[#5BBCB4]/30 transition-all duration-300"
               >
                 <div className="w-9 h-9 shrink-0 rounded-full border border-[#DED9CE] flex items-center justify-center bg-[#C9A96E]/5">
-                  <item.icon className="w-[16px] h-[16px] text-[#c9a96e]" strokeWidth={1.5} />
+                  <item.icon className="w-[16px] h-[16px] text-[#8A6F3E]" strokeWidth={1.5} />
                 </div>
                 <div>
                   <p

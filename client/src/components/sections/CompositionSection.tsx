@@ -8,7 +8,7 @@ export default function CompositionSection() {
       <div className="container">
         <div className="fade-in-up max-w-2xl mx-auto">
           <div className="text-center mb-8">
-            <p className="lbl lbl-mb text-[#c9a96e] uppercase mb-3">Complete Package</p>
+            <p className="lbl lbl-mb text-[#8A6F3E] uppercase mb-3">Complete Package</p>
             <h2
               className="t2 text-[#1C1B19] mb-4"
             >
@@ -36,7 +36,7 @@ export default function CompositionSection() {
               href="https://www.inusmusic.com/package"
               target="_blank"
               rel="noopener noreferrer"
-              className="b1 inline-flex items-center gap-2 mt-6 px-6 py-3 border border-[#DED9CE] text-[#c9a96e] hover:bg-[#c9a96e] hover:text-white transition-all duration-500"
+              className="b1 inline-flex items-center gap-2 mt-6 px-6 py-3 border border-[#DED9CE] text-[#8A6F3E] hover:bg-[#C9A96E] hover:text-[#0D0E12] transition-all duration-500"
             >
               완성형 패키지 자세히 보기
             </a>

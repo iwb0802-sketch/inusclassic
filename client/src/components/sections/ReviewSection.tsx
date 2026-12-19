@@ -36,7 +36,7 @@ export default function ReviewSection() {
     <section id="reviews" className="section-light py-20 md:py-28">
       <div className="container">
         <div className="fade-in-up text-center mb-12">
-          <p className="lbl lbl-mb text-[#c9a96e] uppercase mb-3">Real Reviews</p>
+          <p className="lbl lbl-mb text-[#8A6F3E] uppercase mb-3">Real Reviews</p>
           <h2
             className="t2 en text-[#1C1B19] mb-2"
           >
@@ -108,8 +108,8 @@ export default function ReviewSection() {
 
         {/* Rating + CTA */}
         <div className="fade-in-up text-center mt-10 space-y-5" style={{ transitionDelay: "200ms" }}>
-          <div className="inline-flex items-center gap-2 text-[#c9a96e]">
-            <Star className="w-4 h-4 fill-[#c9a96e]" />
+          <div className="inline-flex items-center gap-2 text-[#8A6F3E]">
+            <Star className="w-4 h-4 fill-[#8A6F3E]" />
             <span className="t7">웨딩 연주 평점 5.0</span>
           </div>
           <div>
@@ -117,7 +117,7 @@ export default function ReviewSection() {
               href="http://musicin.godohosting.com/bbs/board.php?bo_table=forum"
               target="_blank"
               rel="noopener noreferrer"
-              className="b1 inline-flex items-center gap-2 px-6 py-3 border border-[#DED9CE] text-[#c9a96e] hover:bg-[#c9a96e] hover:text-white transition-all duration-500"
+              className="b1 inline-flex items-center gap-2 px-6 py-3 border border-[#DED9CE] text-[#8A6F3E] hover:bg-[#C9A96E] hover:text-[#0D0E12] transition-all duration-500"
             >
               실제 고객 후기 전체보기
               <ExternalLink className="w-3.5 h-3.5" />

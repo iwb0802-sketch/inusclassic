@@ -18,7 +18,7 @@ export default function ProcessSection() {
       <div className="container">
         {/* Process Header */}
         <div className="fade-in-up text-center mb-16">
-          <p className="lbl lbl-mb text-[#c9a96e] uppercase mb-3">Process</p>
+          <p className="lbl lbl-mb text-[#8A6F3E] uppercase mb-3">Process</p>
           <h2
             className="t2 text-[#1C1B19] mb-4"
           >
@@ -36,9 +36,9 @@ export default function ProcessSection() {
                   <div className="absolute top-8 left-[60%] w-[80%] h-px bg-[rgba(240,239,233,0.10)]" />
                 )}
                 <div className="w-16 h-16 mx-auto mb-4 rounded-full border border-[#DED9CE] flex items-center justify-center bg-white group-hover:border-[#5BBCB4]/60 transition-colors duration-300">
-                  <step.icon className="w-6 h-6 text-[#c9a96e]" strokeWidth={1.5} />
+                  <step.icon className="w-6 h-6 text-[#8A6F3E]" strokeWidth={1.5} />
                 </div>
-                <p className="t7 text-[#c9a96e] mb-1">
+                <p className="t7 text-[#8A6F3E] mb-1">
                   {step.num}
                 </p>
                 <p className="t7 text-[#1C1B19] mb-1">
@@ -62,14 +62,14 @@ export default function ProcessSection() {
                   {/* Circle with icon */}
                   <div className="relative z-10 shrink-0">
                     <div className="w-[48px] h-[48px] rounded-full border border-[#DED9CE] flex items-center justify-center bg-white group-hover:border-[#5BBCB4]/60 transition-colors duration-300">
-                      <step.icon className="w-5 h-5 text-[#c9a96e]" strokeWidth={1.5} />
+                      <step.icon className="w-5 h-5 text-[#8A6F3E]" strokeWidth={1.5} />
                     </div>
                   </div>
 
                   {/* Content */}
                   <div className="flex-1">
                     <div className="flex items-baseline gap-2 mb-0.5">
-                      <span className="t7 text-[#c9a96e]">
+                      <span className="t7 text-[#8A6F3E]">
                         {step.num}
                       </span>
                       <p className="t7 text-[#1C1B19]">

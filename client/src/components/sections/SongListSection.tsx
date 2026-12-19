@@ -143,7 +143,7 @@ export default function SongListSection() {
       <div className="container">
         {/* ── 곡 리스트 ── */}
         <div className="fade-in-up text-center mb-8">
-          <p className="lbl lbl-mb text-[#c9a96e] uppercase mb-3">
+          <p className="lbl lbl-mb text-[#8A6F3E] uppercase mb-3">
             Song List
           </p>
           <h2
@@ -165,12 +165,12 @@ export default function SongListSection() {
             onClick={() => setSongListOpen(!songListOpen)}
             className="w-full flex items-center justify-center gap-3 py-4 border border-[#DED9CE] hover:border-[#5BBCB4]/60 transition-all duration-300 bg-white/50"
           >
-            <Music className="w-4 h-4 text-[#c9a96e]" strokeWidth={1.5} />
+            <Music className="w-4 h-4 text-[#8A6F3E]" strokeWidth={1.5} />
             <span className="t7 text-[#1C1B19]">
               {songListOpen ? "곡 리스트 닫기" : "클래식 곡 리스트 보기"}
             </span>
             <ChevronDown
-              className={`w-4 h-4 text-[#c9a96e] transition-transform duration-300 ${songListOpen ? "rotate-180" : ""}`}
+              className={`w-4 h-4 text-[#8A6F3E] transition-transform duration-300 ${songListOpen ? "rotate-180" : ""}`}
             />
           </button>
         </div>
@@ -212,7 +212,7 @@ export default function SongListSection() {
                   className="flex items-start gap-3 py-2.5 border-b border-[#DED9CE]"
                 >
                   <span
-                    className="t7 text-[#c9a96e]/80 mt-1 shrink-0 min-w-[24px] whitespace-nowrap text-right"
+                    className="t7 text-[#8A6F3E] mt-1 shrink-0 min-w-[24px] whitespace-nowrap text-right"
                   >
                     {String(i + 1).padStart(2, "0")}
                   </span>
@@ -227,7 +227,7 @@ export default function SongListSection() {
 
         {/* ── 연주순서 안내 ── */}
         <div className="fade-in-up text-center mb-8 mt-8">
-          <p className="lbl lbl-mb text-[#c9a96e] uppercase mb-3">
+          <p className="lbl lbl-mb text-[#8A6F3E] uppercase mb-3">
             Performance Order
           </p>
           <h2
@@ -251,12 +251,12 @@ export default function SongListSection() {
             onClick={() => setOrderOpen(!orderOpen)}
             className="w-full flex items-center justify-center gap-3 py-4 border border-[#DED9CE] hover:border-[#5BBCB4]/60 transition-all duration-300 bg-white/50"
           >
-            <ListOrdered className="w-4 h-4 text-[#c9a96e]" strokeWidth={1.5} />
+            <ListOrdered className="w-4 h-4 text-[#8A6F3E]" strokeWidth={1.5} />
             <span className="t7 text-[#1C1B19]">
               {orderOpen ? "연주순서 닫기" : "전체 연주순서 보기"}
             </span>
             <ChevronDown
-              className={`w-4 h-4 text-[#c9a96e] transition-transform duration-300 ${orderOpen ? "rotate-180" : ""}`}
+              className={`w-4 h-4 text-[#8A6F3E] transition-transform duration-300 ${orderOpen ? "rotate-180" : ""}`}
             />
           </button>
         </div>
@@ -285,7 +285,7 @@ export default function SongListSection() {
                         }}
                       >
                         <span
-                          className="t7 text-[#c9a96e]"
+                          className="t7 text-[#8A6F3E]"
                         >
                           {item.step}
                         </span>
