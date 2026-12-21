@@ -10,17 +10,23 @@ import BrandLogo from "@/components/brand/BrandLogo";
 
 export default function HeroSection() {
   // 렌더마다 위치가 바뀌지 않도록 한 번만 생성
-  const particles = useMemo(
-    () =>
-      Array.from({ length: 22 }).map(() => ({
-        size: Math.random() * 3 + 1,
-        left: Math.random() * 100,
-        top: Math.random() * 100,
-        dur: 6 + Math.random() * 8,
-        delay: Math.random() * 5,
-      })),
-    []
-  );
+  // 서버(프리렌더)와 브라우저가 같은 값을 만들도록 고정 시드 난수를 사용한다.
+  const particles = useMemo(() => {
+    let a = 0x9e3779b9;
+    const rnd = () => {
+      a = (a + 0x6d2b79f5) | 0;
+      let t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+    return Array.from({ length: 22 }).map(() => ({
+      size: rnd() * 3 + 1,
+      left: rnd() * 100,
+      top: rnd() * 100,
+      dur: 6 + rnd() * 8,
+      delay: rnd() * 5,
+    }));
+  }, []);
   const scrollToNext = () => {
     const trustSection = document.getElementById("trust");
     if (trustSection) {

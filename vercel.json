@@ -21,8 +21,12 @@
   ],
   "rewrites": [
     {
-      "source": "/((?!images|assets|favicon|api/).*)",
+      "source": "/",
       "destination": "/index.html"
+    },
+    {
+      "source": "/((?!images|assets|favicon|api/).*)",
+      "destination": "/_seo/shell.html"
     }
   ]
 }
