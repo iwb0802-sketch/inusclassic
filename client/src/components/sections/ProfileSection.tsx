@@ -34,6 +34,7 @@ export default function ProfileSection() {
     role: "클래식팀장",
     image: "/images/min-hyanghye.jpg",
     credentials: [
+      "웨딩·행사 연주 경력 10년 이상",
       "코리아나챔버오케스트라 협연",
       "Bel di music 상임반주자",
       "예능음악신문사 전국음악콩쿠르 최우수상",
