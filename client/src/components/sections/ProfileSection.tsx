@@ -119,14 +119,11 @@ export default function ProfileSection() {
       credentials: [
         "웨딩·행사 연주 경력 8년 이상",
         "미국 버클리 음악대학(Berklee College of Music) 졸업",
-        "피아노 퍼포먼스 · Contemporary Writing\u00a0&\u00a0Production 복수 전공",
-        "중앙대학교 대학원 국악작곡 전공 수료",
-        "중앙대학교 국악대학 국악작곡 전공 졸업",
-        "국립국악원 예악당 중앙대학교 국악대학 50주년 기념 연주회 참여",
-        "Sheila\u00a0Jordan 마스터클래스 참여 및 피아노·보컬 공연",
-        "Berklee\u00a0Performance\u00a0Center ‘Idolos Latinos 2020’ 공연",
-        "개인 졸업연주회 작곡·편곡 및 피아노 연주",
-        "미국 현지 다수의 협연 및 라이브 공연 참여",
+        "피아노 퍼포먼스 · Contemporary Writing & Production 복수 전공",
+        "중앙대학교 국악작곡 전공 졸업 · 대학원 수료",
+        "국립국악원 예악당 중앙대 국악대학 50주년 기념 연주회 참여",
+        "Berklee Performance Center ‘Idolos Latinos 2020’ 공연",
+        "Sheila Jordan 마스터클래스 참여 및 공연",
       ],
     },
     {
@@ -139,16 +136,12 @@ export default function ProfileSection() {
       objectPosition: "center center",
       credentials: [
         "웨딩·행사 연주 경력 8년 이상",
-        "선화예술고등학교 졸업",
-        "성신여자대학교 졸업 및 대학원 수료",
-        "성신여대 현악챔버오케스트라 협연",
+        "선화예술고등학교 · 성신여자대학교 졸업, 대학원 수료",
         "루마니아 국립챔버오케스트라 협연",
-        "마드리실내악단 협연",
-        "성신여대 정기연주회 협연",
         "국립극장 창작오페라 ‘아랑’ 연주",
-        "예술의전당 연극 ‘햄릿’ 연주",
         "국립극장 뮤지컬 ‘태백산맥’ 연주",
-        "다수 오케스트라 객원 연주",
+        "예술의전당 연극 ‘햄릿’ 연주",
+        "성신여대 현악챔버오케스트라 · 마드리실내악단 협연",
       ],
     },
     {
@@ -161,14 +154,12 @@ export default function ProfileSection() {
       objectPosition: "center center",
       credentials: [
         "웨딩·행사 연주 경력 8년 이상",
-        "경기예술고등학교 졸업",
-        "단국대학교 관현악과 졸업",
-        "음악교육신문사 콩쿠르 입상",
-        "단국대학교 협주곡의 밤 협연",
-        "인천국제공항 찾아가는 음악회 앙상블 활동",
+        "경기예술고등학교 · 단국대학교 관현악과 졸업",
         "원주시립교향악단 객원 역임",
         "제주시립교향악단 객원 역임",
-        "다양한 공연 및 연주 활동",
+        "단국대학교 협주곡의 밤 협연",
+        "인천국제공항 찾아가는 음악회 앙상블 활동",
+        "음악교육신문사 콩쿠르 입상",
       ],
     },
   ];
@@ -275,7 +266,7 @@ export default function ProfileSection() {
 
           <p className="t7 text-[#F0EFE9]/65 max-w-2xl mx-auto mb-3 break-keep" style={{ wordBreak: "keep-all" }}>
             <Chunk>국내외 음악대학 출신으로</Chunk>{" "}
-            <Chunk>국내외 오케스트라 협연,</Chunk>{" "}
+            <Chunk>해외 오케스트라 협연,</Chunk>{" "}
             <Chunk>국립극장·예술의전당 공연 등</Chunk>{" "}
             <Chunk>풍부한 무대 경험을 갖춘 연주자들이 함께합니다.</Chunk>
           </p>
