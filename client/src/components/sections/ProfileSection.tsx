@@ -80,6 +80,7 @@ export default function ProfileSection() {
       photoFilter: "grayscale(100%) contrast(1.05) brightness(0.85)",
       credentials: [
         "웨딩·행사 연주 경력 8년 이상",
+        "이너스뮤직 메인 바이올리니스트로 5년간 활동",
         "코리아나챔버오케스트라 협연",
         "선화예고 · 숙명여자대학교 졸업",
         "세종예술문화협회 · J&R 콩쿠르 입상",
