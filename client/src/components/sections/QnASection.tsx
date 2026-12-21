@@ -35,6 +35,8 @@ export default function QnASection() {
         "• 학생 연주자는 배정하지 않음",
         "• 오디션 및 내부 기준을 통해 엄격하게 선별",
         "• 100명 이상의 연주자 풀을 보유, 예식 일정에 맞춰 안정적으로 배정",
+        "• 요청하시면 실제 배정된 연주자의 프로필(학력 및 주요 경력)을 확인하실 수 있습니다.",
+        "• 연주자 배정은 늦어도 예식 주 화요일까지 완료되며, 요청하신 프로필은 예식 주 화요일부터 목요일 사이에 전달해 드립니다.",
       ],
       highlight: "100+ 연주자 풀",
       highlightDesc: "예식 규모와 편성에 맞는 연주자를 배정합니다.",
@@ -83,14 +85,20 @@ export default function QnASection() {
 
               <div
                 className={`overflow-hidden transition-all duration-500 ease-out ${
-                  openIndex === i ? "max-h-[500px] opacity-100" : "max-h-0 opacity-0"
+                  openIndex === i ? "max-h-[700px] opacity-100" : "max-h-0 opacity-0"
                 }`}
               >
                 <div className="px-6 pb-6 pl-[4.5rem]">
                   <div className="border-l-2 border-[rgba(240,239,233,0.10)] pl-4">
                     {item.a.map((line, j) => (
                       <p key={j} className={`t7 text-[#F0EFE9]/70 ${line === "" ? "h-3" : ""}`}>
-                        {line}
+                        {line.split(/(\S*\([^)]*\)\S*)/).map((part, k) =>
+                          k % 2 === 1 ? (
+                            <span key={k} className="inline-block whitespace-nowrap">{part}</span>
+                          ) : (
+                            part
+                          )
+                        )}
                       </p>
                     ))}
                     {item.highlight && (

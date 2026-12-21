@@ -288,6 +288,13 @@ export default function ProfileSection() {
             </span>
           </div>
 
+          <p className="t7 text-[#F0EFE9]/65 max-w-2xl mx-auto mt-4 break-keep" style={{ wordBreak: "keep-all" }}>
+            <Chunk>모든 연주는 현역 전문 연주자가 담당하며,</Chunk>{" "}
+            <Chunk>학생 연주자는 배정하지 않습니다.</Chunk>{" "}
+            <Chunk>요청하시는 고객께는 예식 주간에</Chunk>{" "}
+            <Chunk>실제 배정된 연주자의 프로필을 제공해 드립니다.</Chunk>
+          </p>
+
           <div className="gold-divider w-16 mx-auto mt-4" />
         </div>
 
