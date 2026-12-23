@@ -6,6 +6,8 @@ import { PriceNotice, PriceDelta } from "@/components/brand/PriceUpdate";
 import PianoCareTag from "@/components/brand/PianoCareTag";
 import HotelPackage from "@/components/brand/HotelPackage";
 import { CLASSIC_UPDATE, byKey } from "@/data/priceUpdate";
+import { CLASSIC, won } from "@/data/priceTable";
+import { usePhase, pick } from "@/lib/pricePhase";
 
 const PU = { accent: "#c9a96e", text: "#F0EFE9", sub: "rgba(240,239,233,0.70)", serif: "var(--font-display-en)" };
 const nextOf = (key: string) => byKey(CLASSIC_UPDATE, key)!;
@@ -28,12 +30,14 @@ function Instruments({ items }: { items: string[] }) {
 }
 
 export default function PricingSection() {
+  const phase = usePhase();
+  const P = (k: string) => won(pick(CLASSIC[k], phase));
   const mainPrices = [
-    { key: "solo", name: "Piano Solo", desc: "피아노 독주", price: "100,000", popular: false },
-    { key: "duo", name: "Duo", desc: "2중주", price: "180,000", popular: false },
-    { key: "trio", name: "Trio", desc: "3중주", price: "230,000", popular: false },
-    { key: "quartet", name: "Quartet", desc: "4중주", price: "300,000", popular: false },
-    { key: "quintet", name: "Quintet", desc: "5중주", price: "370,000", popular: false },
+    { key: "solo", name: "Piano Solo", desc: "피아노 독주", price: P("solo"), popular: false },
+    { key: "duo", name: "Duo", desc: "2중주", price: P("duo"), popular: false },
+    { key: "trio", name: "Trio", desc: "3중주", price: P("trio"), popular: false },
+    { key: "quartet", name: "Quartet", desc: "4중주", price: P("quartet"), popular: false },
+    { key: "quintet", name: "Quintet", desc: "5중주", price: P("quintet"), popular: false },
   ];
 
   // 프리미엄 풀 편성 라인업 (오케스트라 에디션)
@@ -42,13 +46,13 @@ export default function PricingSection() {
       key: "sextet",
       sub: "Piano Sextet · 피아노 6중주",
       instruments: ["피아노", "바이올린", "비올라", "첼로", "플룻", "콘트라베이스"],
-      price: "450,000",
+      price: P("sextet"),
     },
     {
       key: "septet",
       sub: "Piano Septet · 피아노 7중주",
       instruments: ["피아노", "바이올린 2대", "비올라", "첼로", "플룻", "콘트라베이스"],
-      price: "520,000",
+      price: P("septet"),
     },
   ];
 
@@ -57,7 +61,7 @@ export default function PricingSection() {
     key: "octet",
     sub: "Piano Octet · 피아노 8중주",
     instruments: ["피아노", "바이올린 2대", "비올라", "첼로", "플룻 2대", "콘트라베이스"],
-    price: "600,000",
+    price: P("octet"),
   };
 
   return (
