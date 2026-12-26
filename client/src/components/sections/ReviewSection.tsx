@@ -42,10 +42,10 @@ export default function ReviewSection() {
           >
             Real Moments. Real Reviews.
           </h2>
-          <p className="t7 text-[#1C1B19]/50 mt-2">
+          <p className="t7 text-[#1C1B19]/70 mt-2">
             INUS MUSIC Classical Performance Archive
           </p>
-          <p className="t7 text-[#1C1B19]/60 mt-3 break-keep" style={{ wordBreak: "keep-all" }}>
+          <p className="t7 text-[#1C1B19]/70 mt-3 break-keep" style={{ wordBreak: "keep-all" }}>
             이너스뮤직 누적 후기&nbsp;5,000+ 중 일부를 소개합니다
           </p>
           <div className="gold-divider w-16 mx-auto mt-6" />

@@ -16,7 +16,7 @@ const venueVideos: VenueVideo[] = [
 const venueTheme: VenueVideoTheme = {
   accent: "#c9a96e",
   text: "#F0EFE9",
-  muted: "rgba(248,244,239,0.55)",
+  muted: "rgba(248,244,239,0.82)",
   cardBg: "rgba(255,255,255,0.025)",
   border: "rgba(240,239,233,0.10)",
   borderHover: "rgba(91,188,180,0.50)",
@@ -36,7 +36,7 @@ export default function VideoSection() {
           >
             연주 영상
           </h2>
-          <p className="t7 text-[#F0EFE9]/65">실제 예식 현장의 연주를 확인하세요</p>
+          <p className="t7 text-[#F0EFE9]/80">실제 예식 현장의 연주를 확인하세요</p>
           <div className="gold-divider w-16 mx-auto mt-6" />
         </div>
 

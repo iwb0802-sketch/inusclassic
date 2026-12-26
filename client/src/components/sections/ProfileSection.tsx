@@ -34,7 +34,7 @@ function protect(text: string): ReactNode {
 function Cred({ children }: { children: string }) {
   const parts = children.split(" · ");
   return (
-    <p className="t7 text-[#F0EFE9]/65 break-keep flex gap-1.5" style={{ wordBreak: "keep-all" }}>
+    <p className="t7 text-[#F0EFE9]/80 break-keep flex gap-1.5" style={{ wordBreak: "keep-all" }}>
       <span aria-hidden="true" className="shrink-0">·</span>
       <span className="min-w-0">
         {parts.map((t, i) => (
@@ -76,10 +76,10 @@ function PerformerCard({ profile, delay = 0, reveal = true }: { profile: Perform
       </div>
 
       <p className="t7 text-[#c9a96e] mb-1">{profile.nameEn}</p>
-      <p className="t7 text-[#F0EFE9]/65 mb-2">{profile.instrumentKr}</p>
+      <p className="t7 text-[#F0EFE9]/80 mb-2">{profile.instrumentKr}</p>
 
       <h3 className="t3 en text-[#F0EFE9] mb-1">{profile.nameKr}</h3>
-      <p className="t7 text-[#c9a96e]/60 mb-5">{profile.instrument}</p>
+      <p className="t7 text-[#c9a96e]/85 mb-5">{profile.instrument}</p>
 
       <div className="text-left space-y-2.5 mb-4">
         {profile.credentials.map((cred, j) => (
@@ -243,7 +243,7 @@ export default function ProfileSection() {
             <h3 className="t3 en text-[#F0EFE9] mb-1">
               {teamManager.nameKr}
             </h3>
-            <p className="t7 text-[#c9a96e]/60 mb-6">{teamManager.role}</p>
+            <p className="t7 text-[#c9a96e]/85 mb-6">{teamManager.role}</p>
 
             <div className="text-left max-w-xs mx-auto space-y-1.5 mb-5">
               {teamManager.credentials.map((cred, j) => (
@@ -264,13 +264,13 @@ export default function ProfileSection() {
             이너스뮤직 클래식<br className="sm:hidden" /> 대표 연주자 라인업
           </h2>
 
-          <p className="t7 text-[#F0EFE9]/65 max-w-2xl mx-auto mb-3 break-keep" style={{ wordBreak: "keep-all" }}>
+          <p className="t7 text-[#F0EFE9]/80 max-w-2xl mx-auto mb-3 break-keep" style={{ wordBreak: "keep-all" }}>
             <Chunk>국내외 음악대학 출신으로</Chunk>{" "}
             <Chunk>해외 오케스트라 협연,</Chunk>{" "}
             <Chunk>국립극장·예술의전당 공연 등</Chunk>{" "}
             <Chunk>풍부한 무대 경험을 갖춘 연주자들이 함께합니다.</Chunk>
           </p>
-          <p className="t7 text-[#F0EFE9]/65 max-w-2xl mx-auto mb-6 break-keep" style={{ wordBreak: "keep-all" }}>
+          <p className="t7 text-[#F0EFE9]/80 max-w-2xl mx-auto mb-6 break-keep" style={{ wordBreak: "keep-all" }}>
             <Chunk>대표 연주자 모두 8년 이상의 웨딩·행사 연주 경력을 바탕으로</Chunk>{" "}
             <Chunk>예식의 흐름을 섬세하게 이해하고,</Chunk>{" "}
             <Chunk>다양한 현장 상황에 능숙하게 대응합니다.</Chunk>
@@ -283,12 +283,12 @@ export default function ProfileSection() {
             >
               100+
             </span>
-            <span className="t7 text-[#F0EFE9]/70">
+            <span className="t7 text-[#F0EFE9]/80">
               명의 검증된 클래식 연주자 보유
             </span>
           </div>
 
-          <p className="t7 text-[#F0EFE9]/65 max-w-2xl mx-auto mt-4 break-keep" style={{ wordBreak: "keep-all" }}>
+          <p className="t7 text-[#F0EFE9]/80 max-w-2xl mx-auto mt-4 break-keep" style={{ wordBreak: "keep-all" }}>
             <Chunk>모든 연주는 현역 전문 연주자가 담당하며,</Chunk>{" "}
             <Chunk>학생 연주자는 배정하지 않습니다.</Chunk>{" "}
             <Chunk>요청하시는 고객께는 예식 주간에</Chunk>{" "}
@@ -341,7 +341,7 @@ export default function ProfileSection() {
         </div>
 
         {/* 100인 이상 보유 안내 문장 */}
-        <p className="t7 fade-in-up text-center text-[#F0EFE9]/65 max-w-2xl mx-auto mt-8 break-keep" style={{ wordBreak: "keep-all" }}>
+        <p className="t7 fade-in-up text-center text-[#F0EFE9]/80 max-w-2xl mx-auto mt-8 break-keep" style={{ wordBreak: "keep-all" }}>
           위 프로필은 이너스뮤직 클래식팀의 대표 연주자입니다. 첼로·바이올린·피아노·플룻 등 편성별로{" "}
           <span className="text-[#5BBCB4]">검증된 100인 이상의 연주자 풀</span>을 보유하고 있으며, 예식 인원과 편성 규모에 맞춰 최적의 연주자를 배정합니다.
         </p>

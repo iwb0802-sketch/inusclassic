@@ -83,7 +83,7 @@ export default function HeroSection() {
             <BrandLogo className="h-4" onPhoto />
             <div className="w-10 md:w-12 h-px bg-[rgba(240,239,233,0.10)]" />
           </div>
-          <p className="lbl text-[#F0EFE9]/65 uppercase">
+          <p className="lbl text-[#F0EFE9]/80 uppercase">
             Classical Performance
           </p>
         </div>
@@ -133,8 +133,8 @@ export default function HeroSection() {
         onClick={scrollToNext}
         className="hidden absolute bottom-5 md:bottom-8 left-1/2 -translate-x-1/2 flex-col items-center gap-1.5 md:gap-2 animate-bounce cursor-pointer bg-transparent border-none z-[200]"
       >
-        <span className="lbl text-[#5BBCB4]/40 uppercase">Scroll</span>
-        <ChevronDown className="w-3.5 md:w-4 h-3.5 md:h-4 text-[#5BBCB4]/40" />
+        <span className="lbl text-[#5BBCB4]/85 uppercase">Scroll</span>
+        <ChevronDown className="w-3.5 md:w-4 h-3.5 md:h-4 text-[#5BBCB4]/85" />
       </button>
 
       <style>{`

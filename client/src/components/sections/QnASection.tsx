@@ -91,7 +91,7 @@ export default function QnASection() {
                 <div className="px-6 pb-6 pl-[4.5rem]">
                   <div className="border-l-2 border-[rgba(240,239,233,0.10)] pl-4">
                     {item.a.map((line, j) => (
-                      <p key={j} className={`t7 text-[#F0EFE9]/70 ${line === "" ? "h-3" : ""}`}>
+                      <p key={j} className={`t7 text-[#F0EFE9]/80 ${line === "" ? "h-3" : ""}`}>
                         {line.split(/(\S*\([^)]*\)\S*)/).map((part, k) =>
                           k % 2 === 1 ? (
                             <span key={k} className="inline-block whitespace-nowrap">{part}</span>
@@ -106,7 +106,7 @@ export default function QnASection() {
                         <p className="t7 text-[#c9a96e] mb-1">
                           {item.highlight}
                         </p>
-                        <p className="t7 text-[#F0EFE9]/65">{item.highlightDesc}</p>
+                        <p className="t7 text-[#F0EFE9]/80">{item.highlightDesc}</p>
                       </div>
                     )}
                   </div>

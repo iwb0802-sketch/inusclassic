@@ -44,7 +44,7 @@ export default function ProcessSection() {
                 <p className="t7 text-[#1C1B19] mb-1">
                   {step.title}
                 </p>
-                <p className="t7 text-[#1C1B19]/50">{step.desc}</p>
+                <p className="t7 text-[#1C1B19]/70">{step.desc}</p>
               </div>
             ))}
           </div>
@@ -76,7 +76,7 @@ export default function ProcessSection() {
                         {step.title}
                       </p>
                     </div>
-                    <p className="t7 text-[#1C1B19]/50">{step.desc}</p>
+                    <p className="t7 text-[#1C1B19]/70">{step.desc}</p>
                   </div>
                 </div>
               ))}

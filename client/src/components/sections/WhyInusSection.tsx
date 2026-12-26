@@ -76,7 +76,7 @@ export default function WhyInusSection() {
               >
                 {item.title}
               </h3>
-              <p className="t7 text-[#1C1B19]/60">{item.description}</p>
+              <p className="t7 text-[#1C1B19]/70">{item.description}</p>
               <div className="absolute top-0 right-0 w-6 h-6 border-t border-r border-[#DED9CE] group-hover:border-[#5BBCB4]/60 transition-colors duration-500" />
             </div>
           ))}
@@ -108,7 +108,7 @@ export default function WhyInusSection() {
               >
                 예식의 격식과 안정적인 분위기를 중요하게 생각하신다면
               </p>
-              <p className="t7 text-[#1C1B19]/60">
+              <p className="t7 text-[#1C1B19]/70">
                 격식과 섬세한 분위기를 원하는 예식에 어울리는 연주입니다.
               </p>
             </div>
@@ -141,7 +141,7 @@ export default function WhyInusSection() {
                   >
                     {item.title}
                   </p>
-                  <p className="t7 text-[#1C1B19]/60">{item.desc}</p>
+                  <p className="t7 text-[#1C1B19]/70">{item.desc}</p>
                 </div>
               </div>
             ))}

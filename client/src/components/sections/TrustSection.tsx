@@ -52,7 +52,7 @@ export default function TrustSection() {
                 <StatText value={stat.number} />
               </p>
               <p className="stat-lbl text-[#F0EFE9]/80 mb-1">{stat.label}</p>
-              <p className="stat-lbl text-[#F0EFE9]/65">{stat.sublabel}</p>
+              <p className="stat-lbl text-[#F0EFE9]/80">{stat.sublabel}</p>
             </div>
           ))}
         </div>

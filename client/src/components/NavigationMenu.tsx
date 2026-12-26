@@ -155,7 +155,7 @@ export default function NavigationMenu() {
             }`}
           >
             <p
-              className="text-[#c9a96e] text-xs tracking-[0.4em] uppercase text-center"
+              className="text-[#c9a96e] text-[13px] tracking-[0.36em] uppercase text-center"
               style={{ fontFamily: "var(--font-display-en)" }}
             >
               INUSMUSIC
@@ -192,7 +192,7 @@ export default function NavigationMenu() {
                         className={`w-4 h-4 transition-all duration-300 ${
                           serviceDropdownOpen
                             ? "text-[#5BBCB4] rotate-180"
-                            : "text-[#5BBCB4]/50 group-hover:text-[#5BBCB4]"
+                            : "text-[#5BBCB4]/85 group-hover:text-[#5BBCB4]"
                         }`}
                       />
                       <div className={`absolute bottom-2 left-8 right-8 h-px bg-[#5BBCB4]/60 transition-all duration-300 ${serviceDropdownOpen ? "opacity-100" : "opacity-0 group-hover:opacity-100"}`} />
@@ -226,7 +226,7 @@ export default function NavigationMenu() {
                             onClick={() => setIsOpen(false)}
                           >
                             <span
-                              className="t7 inline-flex items-center gap-1.5 text-[#F0EFE9]/65 group-hover:text-[#5BBCB4] transition-colors duration-300"
+                              className="t7 inline-flex items-center gap-1.5 text-[#F0EFE9]/80 group-hover:text-[#5BBCB4] transition-colors duration-300"
                             >
                               {svc.label}
                               {svc.isNew && (
@@ -275,7 +275,7 @@ export default function NavigationMenu() {
               href="https://pf.kakao.com/_wxovaM/chat"
               target="_blank"
               rel="noopener noreferrer"
-              className="b2 text-[#5BBCB4]/60 uppercase hover:text-[#5BBCB4] transition-colors duration-300"
+              className="b2 text-[#5BBCB4]/85 uppercase hover:text-[#5BBCB4] transition-colors duration-300"
             >
               카카오톡 상담
             </a>

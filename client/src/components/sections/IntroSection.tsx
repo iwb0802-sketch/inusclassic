@@ -60,7 +60,7 @@ export default function IntroSection() {
             </div>
 
             <div className="border-l-2 border-[rgba(240,239,233,0.10)] pl-4">
-              <p className="t7 text-[#F0EFE9]/65 italic">
+              <p className="t7 text-[#F0EFE9]/80 italic">
                 2015년부터 4만 쌍 이상의 예식을 진행하며 쌓은 경험으로, 홀의 규모와 분위기에 맞춰 연주합니다.
               </p>
             </div>

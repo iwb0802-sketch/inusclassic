@@ -151,7 +151,7 @@ export default function SongListSection() {
           >
             클래식 곡 리스트
           </h2>
-          <p className="t7 text-[#1C1B19]/50 max-w-md mx-auto">
+          <p className="t7 text-[#1C1B19]/70 max-w-md mx-auto">
             아래 곡 외에도{" "}
             <br className="sm:hidden" />
             원하시는 곡으로 연주할 수 있습니다.
@@ -235,7 +235,7 @@ export default function SongListSection() {
           >
             연주순서 안내
           </h2>
-          <p className="t7 text-[#1C1B19]/50 max-w-sm mx-auto">
+          <p className="t7 text-[#1C1B19]/70 max-w-sm mx-auto">
             아래는 일반적인 식순입니다.
             <br className="sm:hidden" />
             {" "}예식장 식순이 다르면
@@ -299,7 +299,7 @@ export default function SongListSection() {
                       >
                         {item.title}
                       </h4>
-                      <p className="t7 text-[#1C1B19]/50 max-w-md">
+                      <p className="t7 text-[#1C1B19]/70 max-w-md">
                         {item.desc}
                       </p>
                     </div>

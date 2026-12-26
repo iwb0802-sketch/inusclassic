@@ -9,7 +9,7 @@ import { CLASSIC_UPDATE, byKey } from "@/data/priceUpdate";
 import { CLASSIC, won } from "@/data/priceTable";
 import { usePhase, pick } from "@/lib/pricePhase";
 
-const PU = { accent: "#c9a96e", text: "#F0EFE9", sub: "rgba(240,239,233,0.70)", serif: "var(--font-display-en)" };
+const PU = { accent: "#c9a96e", text: "#F0EFE9", sub: "rgba(240,239,233,0.80)", serif: "var(--font-display-en)" };
 const nextOf = (key: string) => byKey(CLASSIC_UPDATE, key)!;
 
 /** 악기 편성 — 항목 단위로만 줄바꿈 */
@@ -71,7 +71,7 @@ export default function PricingSection() {
         <div className="fade-in-up text-center mb-16">
           <div className="flex items-center justify-center gap-2 mb-4">
             <div className="w-8 h-px bg-[rgba(240,239,233,0.10)]" />
-            <span className="text-[#c9a96e] text-xs tracking-[0.3em] uppercase" style={{ fontFamily: "var(--font-display-en)" }}>
+            <span className="text-[#c9a96e] text-[13px] tracking-[0.28em] uppercase" style={{ fontFamily: "var(--font-display-en)" }}>
               INUS MUSIC
             </span>
             <div className="w-8 h-px bg-[rgba(240,239,233,0.10)]" />
@@ -97,7 +97,7 @@ export default function PricingSection() {
 
         {/* 기본 구성 안내 - 기존 독립 섹션(483px)에서 흡수 */}
         <div className="fade-in-up max-w-3xl mx-auto mb-14">
-          <p className="t8 caps text-center text-[#F0EFE9]/65 uppercase mb-4">
+          <p className="t8 caps text-center text-[#F0EFE9]/80 uppercase mb-4">
             Ensemble · 기본 구성 안내
           </p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
@@ -115,7 +115,7 @@ export default function PricingSection() {
                 >
                   {comp.name}
                 </p>
-                <p className="t7 text-[#F0EFE9]/65 break-keep"><Instruments items={comp.instruments} /></p>
+                <p className="t7 text-[#F0EFE9]/80 break-keep"><Instruments items={comp.instruments} /></p>
               </div>
             ))}
           </div>
@@ -146,10 +146,10 @@ export default function PricingSection() {
                 >
                   {item.name}
                 </p>
-                <p className="t7 text-[#F0EFE9]/65 mb-4">{item.desc}</p>
+                <p className="t7 text-[#F0EFE9]/80 mb-4">{item.desc}</p>
                 <p className="n2 !whitespace-nowrap text-[#c9a96e]">
                   {item.price}
-                <span className="text-[#F0EFE9]/65"><span className="won">원</span></span></p>
+                <span className="text-[#F0EFE9]/80"><span className="won">원</span></span></p>
                 <PriceDelta {...PU} compact now={nextOf(item.key).now} next={nextOf(item.key).next} />
               </div>
             ))}
@@ -166,7 +166,7 @@ export default function PricingSection() {
               >
                 <div className="flex items-center gap-4">
                   <span
-                    className="t7 text-[#c9a96e]/40 w-5"
+                    className="t7 text-[#c9a96e]/85 w-5"
                   >
                     {String(i + 1).padStart(2, "0")}
                   </span>
@@ -174,13 +174,13 @@ export default function PricingSection() {
                     <p className="t7 text-[#F0EFE9]">
                       {item.name}
                     </p>
-                    <p className="t7 text-[#F0EFE9]/65">{item.desc}</p>
+                    <p className="t7 text-[#F0EFE9]/80">{item.desc}</p>
                   </div>
                 </div>
                 <div className="text-right">
                   <p className="n3 text-[#c9a96e]">
                     {item.price}
-                  <span className="text-[#F0EFE9]/65">원</span></p>
+                  <span className="text-[#F0EFE9]/80">원</span></p>
                   <PriceDelta {...PU} variant="right" className="mt-2" now={nextOf(item.key).now} next={nextOf(item.key).next} />
                 </div>
               </div>
@@ -207,7 +207,7 @@ export default function PricingSection() {
                 Orchestra Edition
               </h3>
               <p
-                className="t7 text-[#F0EFE9]/65 break-keep"
+                className="t7 text-[#F0EFE9]/80 break-keep"
                 style={{ wordBreak: "keep-all" }}
               >
                 풍성한 선율을 완성하는<br className="sm:hidden" /> 이너스뮤직의 프리미엄 풀 편성
@@ -230,12 +230,12 @@ export default function PricingSection() {
                   >
                     Orchestra Edition
                   </p>
-                  <p className="t7 text-[#F0EFE9]/65 mb-5 break-keep" style={{ wordBreak: "keep-all" }}>
+                  <p className="t7 text-[#F0EFE9]/80 mb-5 break-keep" style={{ wordBreak: "keep-all" }}>
                     <Instruments items={item.instruments} />
                   </p>
                   <p className="n2 text-[#c9a96e]">
                     {item.price}
-                  <span className="text-[#F0EFE9]/65"><span className="won">원</span></span></p>
+                  <span className="text-[#F0EFE9]/80"><span className="won">원</span></span></p>
                   <PriceDelta {...PU} now={nextOf(item.key).now} next={nextOf(item.key).next} className="mx-auto max-w-[220px]" />
                   <PianoCareTag accent="#c9a96e" className="mt-6" />
                 </div>
@@ -273,12 +273,12 @@ export default function PricingSection() {
                   오케스트라 에디션을 대표하는<br className="sm:hidden" /> 최상위 시그니처 편성
                 </p>
                 <div className="relative mx-auto mb-5 h-px w-12 bg-[rgba(240,239,233,0.10)]" />
-                <p className="t7 relative text-[#F0EFE9]/75 mb-6 break-keep max-w-md mx-auto" style={{ wordBreak: "keep-all" }}>
+                <p className="t7 relative text-[#F0EFE9]/80 mb-6 break-keep max-w-md mx-auto" style={{ wordBreak: "keep-all" }}>
                   <Instruments items={signature.instruments} />
                 </p>
                 <p className="n1 relative text-[#c9a96e]">
                   {signature.price}
-                <span className="text-[#F0EFE9]/65"><span className="won">원</span></span></p>
+                <span className="text-[#F0EFE9]/80"><span className="won">원</span></span></p>
                 <PriceDelta {...PU} now={nextOf(signature.key).now} next={nextOf(signature.key).next} className="mx-auto max-w-[220px]" />
                 <PianoCareTag accent="#c9a96e" className="relative mt-7" />
               </div>
@@ -318,7 +318,7 @@ export default function PricingSection() {
               <p className="t3 text-[#F0EFE9] mb-3">
                 트럼펫 연주자 추가
               </p>
-              <p className="t7 text-[#F0EFE9]/65 break-keep max-w-md mx-auto" style={{ wordBreak: "keep-all" }}>
+              <p className="t7 text-[#F0EFE9]/80 break-keep max-w-md mx-auto" style={{ wordBreak: "keep-all" }}>
                 신랑 입장과 행진처럼 예식의 시작과 끝을 알리는 순간에<br className="sm:hidden" /> 트럼펫의 밝고 힘 있는 음색을 더합니다.
               </p>
             </div>
@@ -332,13 +332,13 @@ export default function PricingSection() {
               <div className="grid grid-cols-[1.25fr_1fr_1fr] gap-x-3 items-center py-4">
                 <span className="t7 text-[#F0EFE9]/80 break-keep">트럼펫 연주자 1인</span>
                 <span className="n3 text-right text-[#F0EFE9] whitespace-nowrap">
-                  +300,000<span className="text-[#F0EFE9]/65">원</span>
+                  +300,000<span className="text-[#F0EFE9]/80">원</span>
                 </span>
                 <span className="n3 text-right text-[#c9a96e] whitespace-nowrap">
-                  +100,000<span className="text-[#F0EFE9]/65">원</span>
+                  +100,000<span className="text-[#F0EFE9]/80">원</span>
                 </span>
               </div>
-              <p className="t7 text-[#F0EFE9]/65 pt-4 border-t border-[rgba(240,239,233,0.10)] text-center break-keep" style={{ wordBreak: "keep-all" }}>
+              <p className="t7 text-[#F0EFE9]/80 pt-4 border-t border-[rgba(240,239,233,0.10)] text-center break-keep" style={{ wordBreak: "keep-all" }}>
                 * 기존 클래식 상품 구성에<br className="sm:hidden" /> 연주자를 추가할 경우의 금액입니다.
               </p>
             </div>
@@ -363,7 +363,7 @@ export default function PricingSection() {
                 <span className="n3 text-[#c9a96e] flex-shrink-0">1인당 <span className="t7">30,000</span>원 추가</span>
               </div>
             </div>
-            <p className="n3 text-[#F0EFE9]/65 mt-6 text-center">
+            <p className="n3 text-[#F0EFE9]/80 mt-6 text-center">
               * 연장 진행 시 인당 총 80,000원
             </p>
           </div>
