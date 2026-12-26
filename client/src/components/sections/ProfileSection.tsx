@@ -343,7 +343,7 @@ export default function ProfileSection() {
         {/* 100인 이상 보유 안내 문장 */}
         <p className="t7 fade-in-up text-center text-[#F0EFE9]/80 max-w-2xl mx-auto mt-8 break-keep" style={{ wordBreak: "keep-all" }}>
           위 프로필은 이너스뮤직 클래식팀의 대표 연주자입니다. 첼로·바이올린·피아노·플룻 등 편성별로{" "}
-          <span className="text-[#5BBCB4]">검증된 100인 이상의 연주자 풀</span>을 보유하고 있으며, 예식 인원과 편성 규모에 맞춰 최적의 연주자를 배정합니다.
+          <span className="text-[#5BBCB4]">검증된 100인 이상의 연주자&nbsp;풀</span>을 보유하고 있으며, 예식 인원과 편성 규모에 맞춰 최적의 연주자를 배정합니다.
         </p>
       </div>
     </section>

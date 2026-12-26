@@ -38,7 +38,7 @@ export default function WhyInusSection() {
   const checks = [
     { icon: ShieldCheck, title: "전속 계약 진행", desc: "No-show 걱정 없는 안정적인 계약 체결" },
     { icon: Clock, title: "이중 체크 시스템", desc: "예식 2시간 전 준비 확인 · 1시간 전 도착 확인" },
-    { icon: Users, title: "예비 인력 대기", desc: "100명+ 연주자 풀에서 즉시 대체 가능" },
+    { icon: Users, title: "예비 인력 대기", desc: "100명+ 연주자\u00A0풀에서 즉시 대체 가능" },
   ];
 
   return (

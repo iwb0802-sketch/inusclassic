@@ -10,7 +10,7 @@ export default function ProcessSection() {
     { icon: CreditCard, num: "02", title: "계약", desc: "일정 확정과 계약" },
     { icon: Music, num: "03", title: "선곡", desc: "곡 리스트 발송과 선곡 상담" },
     { icon: CheckCircle, num: "04", title: "최종 확인", desc: "예식 4~5일 전 안심전화로 곡과 진행 확인" },
-    { icon: PartyPopper, num: "05", title: "예식 진행", desc: "예식 50분 전 도착, 리허설 후 연주" },
+    { icon: PartyPopper, num: "05", title: "예식 진행", desc: "예식 50분 전 도착, 리허설\u00A0후\u00A0연주" },
   ];
 
   return (
