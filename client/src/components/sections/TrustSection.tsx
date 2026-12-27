@@ -19,7 +19,7 @@ export default function TrustSection() {
   const stats = [
     { number: "SINCE 2015", label: "10년 이상 축적된", sublabel: "웨딩 진행 경험" },
     { number: "5,000+", label: "누적 후기", sublabel: "실제 고객이 남긴 신뢰의 기록" },
-    { number: "40,000+", label: "쌍 이상 진행", sublabel: "오랜 시간 축적된 운영 노하우" },
+    { number: "40,000+", label: "쌍 이상 진행", sublabel: "오랜 시간 축적된 운영 노하우", basis: "2015년부터 이너스뮤직이 진행한 예식 기준" },
   ];
 
   return (
@@ -53,6 +53,7 @@ export default function TrustSection() {
               </p>
               <p className="stat-lbl text-[#F0EFE9]/80 mb-1">{stat.label}</p>
               <p className="stat-lbl text-[#F0EFE9]/80">{stat.sublabel}</p>
+              {"basis" in stat && stat.basis && <p className="stat-basis mt-2">{stat.basis}</p>}
             </div>
           ))}
         </div>
