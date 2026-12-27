@@ -6,6 +6,7 @@
  */
 import { useState, useEffect, useCallback, useRef } from "react";
 import { ChevronDown } from "lucide-react";
+import { MyWeddingButton, MyWeddingCard } from "@/components/brand/MyWeddingNav";
 
 const serviceDropdownItems = [
   { label: "메인홈페이지", href: "https://www.inusmusic.com/" },
@@ -124,6 +125,13 @@ export default function NavigationMenu() {
         />
       </button>
 
+      {/* PC: 나의 예식 준비 현황 (햄버거 왼쪽 16px, ≥1024px) */}
+      <MyWeddingButton
+        className={`fixed top-[26px] right-[80px] z-[60] transition-all duration-500 ${
+          scrolled && !isOpen ? "mw-btn--scrolled" : ""
+        }`}
+      />
+
       {/* 풀스크린 메뉴 오버레이 */}
       <div
         className={`fixed inset-0 z-50 transition-all duration-500 ease-out ${
@@ -161,6 +169,15 @@ export default function NavigationMenu() {
               INUSMUSIC
             </p>
             <div className="w-8 h-px bg-[rgba(240,239,233,0.10)] mx-auto mt-3" />
+          </div>
+
+          {/* 모바일(≤1023px): 나의 예식 준비 현황 카드 */}
+          <div
+            className={`w-full max-w-[22rem] px-5 transition-all duration-500 delay-100 lg:hidden ${
+              isOpen ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
+            }`}
+          >
+            <MyWeddingCard />
           </div>
 
           {/* 메뉴 아이템 */}
