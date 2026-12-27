@@ -77,7 +77,7 @@ export default function EventSection() {
                 href="https://blog.naver.com/inusmusics/220652958346"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="b2 inline-flex items-center gap-1 mt-4 text-[#8A6F3E] hover:text-[#6F5830] transition-colors duration-300 border-b border-[#DED9CE] pb-0.5"
+                className="tx-y b2 inline-flex items-center gap-1 mt-4 text-[#8A6F3E] hover:text-[#6F5830] transition-colors duration-300 border-b border-[#DED9CE] pb-0.5"
               >
                 자세히 알아보기
               </a>

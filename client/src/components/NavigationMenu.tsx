@@ -155,10 +155,10 @@ export default function NavigationMenu() {
         />
 
         {/* 메뉴 콘텐츠 */}
-        <div className="relative z-10 h-full flex flex-col items-center justify-center">
+        <div className="relative z-10 h-full flex flex-col items-center overflow-y-auto overscroll-contain py-16">
           {/* 브랜드 */}
           <div
-            className={`mb-12 transition-all duration-500 delay-100 ${
+            className={`shrink-0 mt-auto mb-12 transition-all duration-500 delay-100 ${
               isOpen ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
             }`}
           >
@@ -173,7 +173,7 @@ export default function NavigationMenu() {
 
           {/* 모바일(≤1023px): 나의 예식 준비 현황 카드 */}
           <div
-            className={`w-full max-w-[22rem] px-5 transition-all duration-500 delay-100 lg:hidden ${
+            className={`shrink-0 w-full max-w-[22rem] px-5 transition-all duration-500 delay-100 lg:hidden ${
               isOpen ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
             }`}
           >
@@ -181,7 +181,7 @@ export default function NavigationMenu() {
           </div>
 
           {/* 메뉴 아이템 */}
-          <nav className="flex flex-col items-center gap-1" ref={dropdownRef}>
+          <nav className="shrink-0 flex flex-col items-center gap-1" ref={dropdownRef}>
             {menuItems.map((item, i) => (
               <div key={item.target} className="relative">
                 {item.hasDropdown ? (
@@ -283,7 +283,7 @@ export default function NavigationMenu() {
 
           {/* 하단 연락처 */}
           <div
-            className={`mt-14 text-center transition-all duration-500 delay-500 ${
+            className={`shrink-0 mt-14 mb-auto text-center transition-all duration-500 delay-500 ${
               isOpen ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
             }`}
           >
@@ -292,7 +292,7 @@ export default function NavigationMenu() {
               href="https://pf.kakao.com/_wxovaM/chat"
               target="_blank"
               rel="noopener noreferrer"
-              className="b2 text-[#5BBCB4]/85 uppercase hover:text-[#5BBCB4] transition-colors duration-300"
+              className="tx-y inline-block b2 text-[#5BBCB4]/85 uppercase hover:text-[#5BBCB4] transition-colors duration-300"
             >
               카카오톡 상담
             </a>

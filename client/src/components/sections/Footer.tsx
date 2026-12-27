@@ -17,11 +17,11 @@ export default function Footer() {
         <div className="gold-divider w-12 mx-auto mb-6" />
 
         <div className="t7 flex items-center justify-center gap-4 mb-6">
-          <a href="https://pf.kakao.com/_wxovaM/chat" target="_blank" rel="noopener noreferrer" className="text-[#F0EFE9]/80 hover:text-[#5BBCB4] transition-colors">
+          <a href="https://pf.kakao.com/_wxovaM/chat" target="_blank" rel="noopener noreferrer" className="tx-y text-[#F0EFE9]/80 hover:text-[#5BBCB4] transition-colors">
             카카오톡 상담
           </a>
           <span className="text-[#F0EFE9]/15">|</span>
-          <a href="tel:02-423-2772" className="text-[#F0EFE9]/80 hover:text-[#5BBCB4] transition-colors">
+          <a href="tel:02-423-2772" className="tx-y text-[#F0EFE9]/80 hover:text-[#5BBCB4] transition-colors">
             02-423-2772
           </a>
         </div>

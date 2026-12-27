@@ -78,30 +78,34 @@ export default function ReviewSection() {
             <button
               onClick={prevSlide}
               aria-label="이전 후기"
-              className="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/80 hover:bg-white border border-[#DED9CE] flex items-center justify-center transition-all duration-200 "
+              className="tx absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/80 hover:bg-white border border-[#DED9CE] flex items-center justify-center transition-all duration-200 "
             >
               <ChevronLeft className="w-5 h-5 text-[#1C1B19]" />
             </button>
             <button
               onClick={nextSlide}
               aria-label="다음 후기"
-              className="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/80 hover:bg-white border border-[#DED9CE] flex items-center justify-center transition-all duration-200 "
+              className="tx absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/80 hover:bg-white border border-[#DED9CE] flex items-center justify-center transition-all duration-200 "
             >
               <ChevronRight className="w-5 h-5 text-[#1C1B19]" />
             </button>
           </div>
 
           {/* Dots indicator */}
-          <div className="flex justify-center gap-2 mt-6">
+          <div className="flex justify-center items-center mt-3">
             {reviewImages.map((_, i) => (
               <button
                 key={i}
                 aria-label={`후기 ${i + 1}번`}
                 onClick={() => setCurrent(i)}
-                className={`w-2 h-2 rounded-full transition-all duration-300 ${
-                  i === current ? "bg-[#5BBCB4] w-6 text-[#0D0E12]" : "bg-[#C9A96E]/25"
-                }`}
-              />
+                className="h-11 px-2 flex items-center justify-center"
+              >
+                <span
+                  className={`block w-2 h-2 rounded-full transition-all duration-300 ${
+                    i === current ? "bg-[#5BBCB4] w-6 text-[#0D0E12]" : "bg-[#C9A96E]/25"
+                  }`}
+                />
+              </button>
             ))}
           </div>
         </div>
@@ -117,7 +121,7 @@ export default function ReviewSection() {
               href="http://musicin.godohosting.com/bbs/board.php?bo_table=forum"
               target="_blank"
               rel="noopener noreferrer"
-              className="b1 inline-flex items-center gap-2 px-6 py-3 border border-[#DED9CE] text-[#8A6F3E] hover:bg-[#C9A96E] hover:text-[#0D0E12] transition-all duration-500"
+              className="min-h-[44px] b1 inline-flex items-center gap-2 px-6 py-3 border border-[#DED9CE] text-[#8A6F3E] hover:bg-[#C9A96E] hover:text-[#0D0E12] transition-all duration-500"
             >
               실제 고객 후기 전체보기
               <ExternalLink className="w-3.5 h-3.5" />

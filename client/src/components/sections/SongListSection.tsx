@@ -188,7 +188,7 @@ export default function SongListSection() {
                 <button
                   key={key}
                   onClick={() => setActiveTab(i)}
-                  className="b1 px-5 py-2.5 transition-all duration-300"
+                  className="b1 px-5 py-2.5 min-h-[44px] transition-all duration-300"
                   style={{
                     background:
                       activeTab === i
