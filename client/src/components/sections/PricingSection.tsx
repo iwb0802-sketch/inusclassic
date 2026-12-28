@@ -286,13 +286,38 @@ export default function PricingSection() {
           </div>
         </div>
 
+        {/* Reception Pricing - 피로연 연주 */}
+        <div className="fade-in-up max-w-3xl mx-auto mb-20" style={{ transitionDelay: "200ms" }}>
+          <h3 className="t4 text-center text-[#F0EFE9] uppercase mb-10">피로연 연주 금액안내</h3>
+          <div className="border border-[rgba(240,239,233,0.10)] p-6 md:p-10">
+            <div className="space-y-6">
+              <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center border-b border-[rgba(240,239,233,0.10)] pb-5 gap-2">
+                <span className="t7 text-[#F0EFE9]/80 break-keep">
+                  사진 촬영 종료 후부터<br className="sm:hidden" /> 내빈 인사 전까지 연주<br />
+                  본식 편성 연주자 기준 금액입니다.
+                </span>
+                <span className="n3 text-[#c9a96e] flex-shrink-0">1인당 <span className="t7">50,000</span>원 추가</span>
+              </div>
+              <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-2">
+                <span className="t7 text-[#F0EFE9]/80 break-keep">
+                  내빈 인사까지 연장 시
+                </span>
+                <span className="n3 text-[#c9a96e] flex-shrink-0">1인당 <span className="t7">30,000</span>원 추가</span>
+              </div>
+            </div>
+            <p className="n3 text-[#F0EFE9]/80 mt-6 text-center">
+              * 연장 진행 시 인당 총 80,000원
+            </p>
+          </div>
+        </div>
+
         {/* Hotel Wedding Collection - 클래식 본식 + 재즈 피로연 */}
         <div className="mb-24 md:mb-28">
           <HotelPackage accent="#c9a96e" revealClass="fade-in-up" />
         </div>
 
         {/* 악기 구성 커스텀 + 특수 악기 추가 옵션 */}
-        <div className="fade-in-up max-w-4xl mx-auto mb-20" style={{ transitionDelay: "150ms" }}>
+        <div className="fade-in-up max-w-4xl mx-auto" style={{ transitionDelay: "150ms" }}>
           <h3 className="t4 text-center text-[#F0EFE9] uppercase mb-10">악기 구성 커스텀</h3>
           <div className="border border-[rgba(240,239,233,0.10)] p-6 md:p-10">
             <div className="text-center">
@@ -362,30 +387,6 @@ export default function PricingSection() {
                 </p>
               </div>
             </div>
-          </div>
-        </div>
-
-        {/* Reception Pricing - 피로연 연주 */}
-        <div className="fade-in-up max-w-3xl mx-auto" style={{ transitionDelay: "200ms" }}>
-          <h3 className="t4 text-center text-[#F0EFE9] uppercase mb-10">피로연 연주 금액안내</h3>
-          <div className="border border-[rgba(240,239,233,0.10)] p-6 md:p-10">
-            <div className="space-y-6">
-              <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center border-b border-[rgba(240,239,233,0.10)] pb-5 gap-2">
-                <span className="t7 text-[#F0EFE9]/80 break-keep">
-                  사진 촬영 종료 후부터<br className="sm:hidden" /> 내빈 인사 전까지 연주
-                </span>
-                <span className="n3 text-[#c9a96e] flex-shrink-0">1인당 <span className="t7">50,000</span>원 추가</span>
-              </div>
-              <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-2">
-                <span className="t7 text-[#F0EFE9]/80 break-keep">
-                  내빈 인사까지 연장 시
-                </span>
-                <span className="n3 text-[#c9a96e] flex-shrink-0">1인당 <span className="t7">30,000</span>원 추가</span>
-              </div>
-            </div>
-            <p className="n3 text-[#F0EFE9]/80 mt-6 text-center">
-              * 연장 진행 시 인당 총 80,000원
-            </p>
           </div>
         </div>
 
