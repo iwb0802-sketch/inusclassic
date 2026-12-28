@@ -37,6 +37,11 @@ export const CLASSIC: Record<string, Pair> = {
   /** 동결 옵션 */
   trumpet: [300000, 300000],
   trumpetPart2: [100000, 100000],
+  /** 특수 악기(2026·2027 동일가 · 동결) */
+  harp: [700000, 700000],
+  harpPart2: [200000, 200000],
+  tubularBell: [900000, 900000],
+  tubularBellPart2: [200000, 200000],
   reception: [50000, 50000],
   extend: [30000, 30000],
 };

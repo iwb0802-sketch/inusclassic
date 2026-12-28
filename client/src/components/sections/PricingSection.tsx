@@ -291,7 +291,7 @@ export default function PricingSection() {
           <HotelPackage accent="#c9a96e" revealClass="fade-in-up" />
         </div>
 
-        {/* 악기 구성 커스텀 + 트럼펫 추가 옵션 */}
+        {/* 악기 구성 커스텀 + 특수 악기 추가 옵션 */}
         <div className="fade-in-up max-w-4xl mx-auto mb-20" style={{ transitionDelay: "150ms" }}>
           <h3 className="t4 text-center text-[#F0EFE9] uppercase mb-10">악기 구성 커스텀</h3>
           <div className="border border-[rgba(240,239,233,0.10)] p-6 md:p-10">
@@ -313,13 +313,14 @@ export default function PricingSection() {
               <p
                 className="lbl text-[#c9a96e] uppercase mb-2"
               >
-                Trumpet Option
+                Special Instrument
               </p>
               <p className="t3 text-[#F0EFE9] mb-3">
-                트럼펫 연주자 추가
+                특수 악기 추가
               </p>
               <p className="t7 text-[#F0EFE9]/80 break-keep max-w-md mx-auto" style={{ wordBreak: "keep-all" }}>
-                신랑 입장과 행진처럼 예식의 시작과 끝을 알리는 순간에<br className="sm:hidden" /> 트럼펫의 밝고 힘 있는 음색을 더합니다.
+                예식의 중요한 순간에<br className="sm:hidden" /> 어울리는 악기를 더할 수 있습니다.<br />
+                기존 클래식 편성에<br className="sm:hidden" /> 연주자 1인이 추가되는 구성입니다.
               </p>
             </div>
 
@@ -329,18 +330,37 @@ export default function PricingSection() {
                 <span className="text-right">본식 추가 금액</span>
                 <span className="text-right">2부 추가 시</span>
               </div>
-              <div className="grid grid-cols-[1.25fr_1fr_1fr] gap-x-3 items-center py-4">
-                <span className="t7 text-[#F0EFE9]/80 break-keep">트럼펫 연주자 1인</span>
-                <span className="n3 text-right text-[#F0EFE9] whitespace-nowrap">
-                  +300,000<span className="text-[#F0EFE9]/80">원</span>
-                </span>
-                <span className="n3 text-right text-[#c9a96e] whitespace-nowrap">
-                  +100,000<span className="text-[#F0EFE9]/80">원</span>
-                </span>
+              {[
+                { name: "트럼펫 연주자 1인", desc: ["신랑 입장과 행진에", "밝고 힘 있는 음색을 더합니다."], main: "+300,000", second: "+100,000" },
+                { name: "하프 연주자 1인", desc: ["식전 로비 연주와 본식 앙상블에", "맑고 우아한 울림을 더합니다."], main: `+${P("harp")}`, second: `+${P("harpPart2")}` },
+                { name: "튜블러벨 연주자 1인", desc: ["본식 앙상블에", "종소리의 웅장한 울림을 더합니다."], main: `+${P("tubularBell")}`, second: `+${P("tubularBellPart2")}` },
+              ].map((r) => (
+                <div key={r.name} className="py-4 border-b border-[rgba(240,239,233,0.10)]">
+                  <div className="grid grid-cols-[1.25fr_1fr_1fr] gap-x-3 items-center">
+                    <span className="t7 text-[#F0EFE9]/80 break-keep">{r.name}</span>
+                    <span className="n3 text-right text-[#F0EFE9] whitespace-nowrap">
+                      {r.main}<span className="text-[#F0EFE9]/80">원</span>
+                    </span>
+                    <span className="n3 text-right text-[#c9a96e] whitespace-nowrap">
+                      {r.second}<span className="text-[#F0EFE9]/80">원</span>
+                    </span>
+                  </div>
+                  <p className="mt-1.5 text-[13px] leading-[1.6] text-[#F0EFE9]/80 break-keep" style={{ wordBreak: "keep-all" }}>
+                    {r.desc[0]}<br className="sm:hidden" /> {r.desc[1]}
+                  </p>
+                </div>
+              ))}
+              <div className="t7 pt-4 text-[#F0EFE9]/80 text-center break-keep space-y-1.5" style={{ wordBreak: "keep-all" }}>
+                <p>
+                  ※ 기존 클래식 상품 구성에<br className="sm:hidden" /> 연주자를 추가할 경우의 금액입니다.
+                </p>
+                <p>
+                  ※ 하프와 튜블러벨은<br className="sm:hidden" /> 연주자 일정을 확인한 뒤 예약이 확정됩니다.
+                </p>
+                <p>
+                  ※ 하프와 튜블러벨은 악기 크기가 커서,<br className="sm:hidden" /> 예식장 반입과 설치 가능 여부를<br className="sm:hidden" /> 상담 시 함께 확인합니다.
+                </p>
               </div>
-              <p className="t7 text-[#F0EFE9]/80 pt-4 border-t border-[rgba(240,239,233,0.10)] text-center break-keep" style={{ wordBreak: "keep-all" }}>
-                * 기존 클래식 상품 구성에<br className="sm:hidden" /> 연주자를 추가할 경우의 금액입니다.
-              </p>
             </div>
           </div>
         </div>
