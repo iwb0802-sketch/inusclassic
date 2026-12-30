@@ -4,6 +4,7 @@
  */
 import { PriceNotice, PriceDelta } from "@/components/brand/PriceUpdate";
 import PianoCareTag from "@/components/brand/PianoCareTag";
+import { VatNotice } from "@/components/brand/VatNotice";
 import HotelPackage from "@/components/brand/HotelPackage";
 import { CLASSIC_UPDATE, byKey } from "@/data/priceUpdate";
 import { CLASSIC, won } from "@/data/priceTable";
@@ -186,6 +187,7 @@ export default function PricingSection() {
               </div>
             ))}
           </div>
+          <VatNotice color="rgba(240,239,233,0.80)" className="mt-8" />
         </div>
 
         {/* Orchestra Edition - 프리미엄 풀 편성 라인업 */}
